@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Internship, Robotics Electronic Design Engineer, Optimus (Summer 2027)",
-"company": "Tesla",
+"title": "Applied AI/ML Research Scientist Intern",
+"company": "Marvell Technology",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -27627,6 +27627,72 @@
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4493841136": {
+"first_seen": "2026-11-28",
+"title": "FPGA Engineer (Security Focus) - Intern",
+"company": "Lockheed Martin",
+"desc": ""
+},
+"https://go.vansh.nyc/1M3": {
+"first_seen": "2026-11-28",
+"title": "Design Verification Engineer Intern",
+"company": "Intel",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/c1da7cf4-0967-4b1e-af0d-b3385ffd568c": {
+"first_seen": "2026-11-28",
+"title": "Electrical Engineer Co-op",
+"company": "Rolls-Royce",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/bdb4d71e-ffa0-4119-82dc-329b157e1ba7": {
+"first_seen": "2026-11-28",
+"title": "Electrical Engineering Co-op",
+"company": "Nottingham Spirk",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/fd3e9177-7896-4fd9-b1be-1b218e16640d": {
+"first_seen": "2026-11-28",
+"title": "Process Engineer Co-op",
+"company": "Howmet Aerospace",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/d9e4aaa1-0fee-45e3-8fc1-bff676865980": {
+"first_seen": "2026-11-28",
+"title": "Electrical Power and Transmission Engineer Co-op Intern",
+"company": "Salas O'Brien",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/0633bf98-d327-47c9-9a70-27207a69b76b": {
+"first_seen": "2026-11-28",
+"title": "Electrical Co-op",
+"company": "Salas O'Brien",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/1422af82-12d4-4f1d-9c29-6e4668a5f96a": {
+"first_seen": "2026-11-28",
+"title": "Instrumentation and Controls Co-op",
+"company": "Salas O'Brien",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/194bd951-f930-49b9-a454-84e4b82c35ad": {
+"first_seen": "2026-11-28",
+"title": "Electrical Designer Co-op",
+"company": "Salas O'Brien",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/37a20c80-9a0b-49df-aab5-5da0410a0c25": {
+"first_seen": "2026-11-28",
+"title": "Electrical Co-op",
+"company": "Salas O'Brien",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/4c2f8d26-78ce-43ea-bde1-f1b3e00c0f46": {
+"first_seen": "2026-11-28",
+"title": "Electrical Maintenance Co-op",
+"company": "Alcon",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4493844009": {
 "first_seen": "2026-11-28",
 "title": "FPGA Engineer (Security Focus) - Intern",
 "company": "Lockheed Martin",
