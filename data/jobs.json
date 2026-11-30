@@ -34,23 +34,6 @@
   "last_seen": "2026-11-30"
  },
  {
-  "company": "ASML",
-  "title": "Internship - Electrical Engineer",
-  "location": "Wilton, CT, USA",
-  "url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Electrical-Engineer_J-00358102",
-  "posted": "Posted 7 Days Ago",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "electrical engineer",
-  "tier": "big",
-  "sources": [
-   "workday"
-  ],
-  "first_seen": "2026-11-23",
-  "last_seen": "2026-11-30"
- },
- {
   "company": "AbbVie",
   "title": "Validation Engineer Co-op",
   "location": "Worcester, MA, USA",
@@ -198,7 +181,6 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -216,7 +198,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-20",
@@ -234,7 +215,6 @@
   "hw": "firmware",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-14",
@@ -252,7 +232,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-15",
@@ -270,7 +249,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-07",
@@ -356,7 +334,6 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -391,7 +368,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-06",
@@ -1880,6 +1856,23 @@
  },
  {
   "company": "Draper",
+  "title": "Electronics/Microelectronics Packaging & Manufacturing Technician Intern (Summer 2027)",
+  "location": "St. Petersburg, FL",
+  "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/St-Petersburg-FL/Electronics-Microelectronics-Packaging---Manufacturing-Technician-Intern--Summer-2027-_JR002563",
+  "posted": "Posted Today",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electronics",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30"
+ },
+ {
+  "company": "Draper",
   "title": "GNC Systems Engineering Co-Op (Spring 2027)",
   "location": "Cambridge, MA",
   "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/GNC-Systems-Engineering-Co-Op--Spring-2027-_JR003131",
@@ -1995,6 +1988,23 @@
    "workday"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-11-30"
+ },
+ {
+  "company": "Emerson",
+  "title": "Advanced Manufacturing Engineering Co-op - Spring 2027",
+  "location": "Elyria, OH, United States",
+  "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014747",
+  "posted": "2026-11-30",
+  "deadline": "",
+  "term": "spring",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "big",
+  "sources": [
+   "oracle_hcm"
+  ],
+  "first_seen": "2026-11-30",
   "last_seen": "2026-11-30"
  },
  {
@@ -3328,7 +3338,7 @@
   "title": "Firmware Intern \u2013 Summer 2027",
   "location": "Boston, MA",
   "url": "https://boards.greenhouse.io/lightmatter/jobs/5492829008?gh_jid=5492829008",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -3692,8 +3702,7 @@
   "hw": "electrical",
   "tier": "startup",
   "sources": [
-   "greenhouse",
-   "jobspy:linkedin"
+   "greenhouse"
   ],
   "first_seen": "2026-11-05",
   "last_seen": "2026-11-30"
@@ -3803,6 +3812,23 @@
  {
   "company": "Moog",
   "title": "Intern, Electrical Engineering",
+  "location": "Buffalo, NY",
+  "url": "https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Buffalo-NY/Intern--Electrical-Engineering_R-26-21567",
+  "posted": "Posted Today",
+  "deadline": "",
+  "term": "spring",
+  "rank": "A",
+  "hw": "electrical engineering",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-11-21",
+  "last_seen": "2026-11-30"
+ },
+ {
+  "company": "Moog",
+  "title": "Intern, Electrical Engineering",
   "location": "Torrance, CA",
   "url": "https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Torrance-CA/Intern--Electrical-Engineering_R-26-19827",
   "posted": "Posted 5 Days Ago",
@@ -3822,7 +3848,7 @@
   "title": "Electrical Engineering Intern (Summer 2027)",
   "location": "San Jose, CA",
   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5255112007",
-  "posted": "2026-10-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -4296,6 +4322,23 @@
  },
  {
   "company": "RTX",
+  "title": "Manufacturing Engineering Ops Co-Op (Spring/Summer 2027)",
+  "location": "US-FL-MELBOURNE-308 ~ 1100 W Hibiscus Blvd ~ BLDG 308",
+  "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-FL-MELBOURNE-308--1100-W-Hibiscus-Blvd--BLDG-308/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01886463",
+  "posted": "Posted Today",
+  "deadline": "",
+  "term": "spring",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-11-06",
+  "last_seen": "2026-11-30"
+ },
+ {
+  "company": "RTX",
   "title": "Semiconductor Foundry Intern (Summer 2027)",
   "location": "US-MA-ANDOVER-AR2 ~ 362 Lowell St ~ AR2 PLYMOUTH BLDG",
   "url": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-ANDOVER-AR2--362-Lowell-St--AR2-PLYMOUTH-BLDG/Semiconductor-Foundry-Intern--Summer-2027-_01875840",
@@ -4348,8 +4391,8 @@
  {
   "company": "Rocket Lab",
   "title": "Electrical Engineering Intern Summer 2027",
-  "location": "Pasadena, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+  "location": "Long Beach, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
   "posted": "2026-11-02",
   "deadline": "",
   "term": "summer",
@@ -4365,8 +4408,8 @@
  {
   "company": "Rocket Lab",
   "title": "Electrical Engineering Intern Summer 2027",
-  "location": "Long Beach, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
+  "location": "Pasadena, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
   "posted": "2026-11-02",
   "deadline": "",
   "term": "summer",
@@ -4510,7 +4553,6 @@
   "hw": "maybe",
   "tier": "startup",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-25",
@@ -4528,8 +4570,7 @@
   "hw": "electrical engineering",
   "tier": "big",
   "sources": [
-   "greenhouse",
-   "internlist:coop"
+   "greenhouse"
   ],
   "first_seen": "2026-11-10",
   "last_seen": "2026-11-30"
@@ -5165,23 +5206,6 @@
  },
  {
   "company": "Skydio",
-  "title": "UX Product Design Intern - Winter 2027",
-  "location": "San Mateo, California, United States",
-  "url": "https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1",
-  "posted": "2026-11-06",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "maybe",
-  "tier": "startup",
-  "sources": [
-   "ashby"
-  ],
-  "first_seen": "2026-11-06",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Skydio",
   "title": "Wireless Hardware Engineer Intern - Summer 2027",
   "location": "San Mateo, California, United States",
   "url": "https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea",
@@ -5229,23 +5253,6 @@
    "successfactors"
   ],
   "first_seen": "2026-09-21",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Skyworks",
-  "title": "Analog Design Winter/Spring Co-Op (Jan-June '27)",
-  "location": "Andover, MA, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Analog-Design-WinterSpring-Co-Op-%28Jan-June-&apos;27%29/78282-en_US",
-  "posted": "2026-08-25",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "analog",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-09-18",
   "last_seen": "2026-11-30"
  },
  {
@@ -5335,23 +5342,6 @@
  },
  {
   "company": "Skyworks",
-  "title": "BAW/SAW RF Lap Summer/Fall Co-Op (June-Dec '27)",
-  "location": "Irvine, CA, USA    ",
-  "url": "https://careers.skyworksinc.com/job/BAWSAW-RF-Lap-SummerFall-Co-Op-%28June-Dec-&apos;27%29/78483-en_US",
-  "posted": "2026-09-24",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "rf",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-11-05",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Skyworks",
   "title": "Characterization Engineering Summer/Fall Co-Op (June-Dec '27)",
   "location": "Newbury Park, CA, USA    ",
   "url": "https://careers.skyworksinc.com/job/Characterization-Engineering-SummerFall-Co-Op-%28June-Dec-&apos;27%29/78514-en_US",
@@ -5365,57 +5355,6 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Skyworks",
-  "title": "Characterization Engineering Winter/Spring Co-Op (Jan-Jun '27)",
-  "location": "Newbury Park, CA, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Characterization-Engineering-WinterSpring-Co-Op-%28Jan-Jun-&apos;27%29/78360-en_US",
-  "posted": "2026-09-08",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "characterization",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-09-18",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Skyworks",
-  "title": "Compound semiconductor TCAD (GaAs and GaN) Engineering Winter/Spring Co-op (Jan-June '27)",
-  "location": "Newbury Park, CA, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Compound-semiconductor-TCAD-%28GaAs-and-GaN%29-Engineering-WinterSpring-Co-op-%28Jan-June-&apos;27%29/78286-en_US",
-  "posted": "2026-08-28",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "semiconductor",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-09-18",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Skyworks",
-  "title": "Digital IC Design Co-op (Winter/Spring 2027)",
-  "location": "Cedar Rapids, IA, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Digital-IC-Design-Co-op-%28WinterSpring-2027%29/78613-en_US",
-  "posted": "2026-10-08",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "ic design",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-10-08",
   "last_seen": "2026-11-30"
  },
  {
@@ -5552,6 +5491,23 @@
    "successfactors"
   ],
   "first_seen": "2026-11-23",
+  "last_seen": "2026-11-30"
+ },
+ {
+  "company": "Skyworks",
+  "title": "Product Engineering Winter/Spring Co-Op (Jan-June '27)",
+  "location": "Irvine, CA, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Product-Engineering-WinterSpring-Co-Op-%28Jan-June-&apos;27%29/79116-en_US",
+  "posted": "2026-11-19",
+  "deadline": "",
+  "term": "spring",
+  "rank": "A",
+  "hw": "product engineering",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-11-19",
   "last_seen": "2026-11-30"
  },
  {
@@ -5726,23 +5682,6 @@
  },
  {
   "company": "Skyworks",
-  "title": "RF Front-End EM Design Co-Op (Summer/Fall 2027)",
-  "location": "Newbury Park, CA, USA    ",
-  "url": "https://careers.skyworksinc.com/job/RF-Front-End-EM-Design-Co-Op-%28SummerFall-2027%29/78165-en_US",
-  "posted": "2026-08-14",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "rf",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-11-05",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Skyworks",
   "title": "RF Front-End Engineer Summer/Fall Co-Op (June-Dec '27)",
   "location": "San Jose, CA, USA    ",
   "url": "https://careers.skyworksinc.com/job/RF-Front-End-Engineer-SummerFall-Co-Op-%28June-Dec-&apos;27%29/78506-en_US",
@@ -5883,23 +5822,6 @@
   "location": "Woburn, MA, USA    ",
   "url": "https://careers.skyworksinc.com/job/RF-Test-Engineering-Co-Op-%28January-&apos;27-June-&apos;27%29/78333-en_US",
   "posted": "2026-09-02",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "rf,test engineering",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-09-18",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Skyworks",
-  "title": "RF Test Engineering Tech Co-Op (Winter/Spring 2027)",
-  "location": "San Jose, CA, USA    ",
-  "url": "https://careers.skyworksinc.com/job/RF-Test-Engineering-Tech-Co-Op-%28WinterSpring-2027%29/78170-en_US",
-  "posted": "2026-08-13",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -6134,23 +6056,6 @@
  },
  {
   "company": "Skyworks",
-  "title": "Test Engineering Co-Op (Summer/Fall 2027)",
-  "location": "Newbury Park, CA, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Co-Op-%28SummerFall-2027%29/78214-en_US",
-  "posted": "2026-08-14",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "test engineering",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-11-05",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Skyworks",
   "title": "Test Engineering Intern (May-Aug '27)",
   "location": "Austin, TX, USA    ",
   "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern-%28May-Aug-&apos;27%29/78228-en_US",
@@ -6331,7 +6236,6 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -6349,7 +6253,6 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
@@ -6446,7 +6349,7 @@
   "title": "Aerodynamics & Analysis Engineering Internship - Summer 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010632003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6463,7 +6366,7 @@
   "title": "Avionics Engineering Internship - Summer 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010158003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6480,7 +6383,7 @@
   "title": "Biologics Formulation Research Internship - Spring 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824834003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -6497,7 +6400,7 @@
   "title": "Construction Management Internship \u2013 Spring 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8041944003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -6514,7 +6417,7 @@
   "title": "Cybersecurity Internship - Summer 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8005821003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6531,7 +6434,7 @@
   "title": "Environmental Health & Safety (EHS) Internship - Spring 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824783003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -6548,7 +6451,7 @@
   "title": "Environmental Health & Safety (EHS) Internship \u2013 Summer 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7527870003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6565,7 +6468,7 @@
   "title": "Flight Software Internship - Spring 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824815003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -6582,7 +6485,7 @@
   "title": "Flight Software Internship - Summer 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6599,7 +6502,7 @@
   "title": "Formulation Science Internship - Summer 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8005846003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6616,7 +6519,7 @@
   "title": "Guidance, Navigation & Controls (GNC) Internship - Spring 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824781003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -6633,7 +6536,7 @@
   "title": "Guidance, Navigation & Controls (GNC) Internship - Summer 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7865601003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6650,7 +6553,7 @@
   "title": "Manufacturing Engineering Internship - Spring 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824767003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -6667,7 +6570,7 @@
   "title": "Manufacturing Engineering Internship - Summer 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6684,7 +6587,7 @@
   "title": "Mechanisms & Payload Internship - Summer 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010168003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6701,7 +6604,7 @@
   "title": "Mission Operations Internship - Summer 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010682003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6718,7 +6621,7 @@
   "title": "Pharmaceutical Lab Internship (Crystallization) Summer 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8040897003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6735,7 +6638,7 @@
   "title": "Propulsion Engineering Internship - Spring 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824765003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -6752,7 +6655,7 @@
   "title": "Site Reliability Internship - Spring 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824814003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -6769,7 +6672,7 @@
   "title": "Site Reliability Internship - Summer 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6786,7 +6689,7 @@
   "title": "Structures Engineering Internship - Spring 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824817003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -6803,7 +6706,7 @@
   "title": "Structures Engineering Internship - Summer 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010167003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -6820,7 +6723,7 @@
   "title": "Supply Chain Internship - Spring 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824827003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -6837,7 +6740,7 @@
   "title": "Vehicle Integration & Test Internship - Spring 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824772003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -6854,7 +6757,7 @@
   "title": "Vehicle Integration & Test Internship - Summer 2027",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010170003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -7000,23 +6903,6 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Zipline",
-  "title": "Civil and Structural Engineer Intern (Summer 2027)",
-  "location": "South San Francisco, California, USA",
-  "url": "https://www.zipline.com/open-roles/7920472003?gh_jid=7920472003",
-  "posted": "2026-11-25",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "maybe",
-  "tier": "startup",
-  "sources": [
-   "greenhouse"
-  ],
-  "first_seen": "2026-11-05",
   "last_seen": "2026-11-30"
  },
  {
@@ -7327,23 +7213,6 @@
  },
  {
   "company": "Zipline",
-  "title": "Operations Experience Intern (Summer 2027)",
-  "location": "South San Francisco, California, USA",
-  "url": "https://www.zipline.com/open-roles/7920615003?gh_jid=7920615003",
-  "posted": "2026-11-25",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "maybe",
-  "tier": "startup",
-  "sources": [
-   "greenhouse"
-  ],
-  "first_seen": "2026-11-05",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Zipline",
   "title": "Software Systems Validation Intern (Summer 2027)",
   "location": "South San Francisco, California, USA",
   "url": "https://www.zipline.com/open-roles/7894335003?gh_jid=7894335003",
@@ -7357,23 +7226,6 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Zipline",
-  "title": "Strategic Engagements & Events Intern (Spring 2027)",
-  "location": "South San Francisco, California, USA",
-  "url": "https://www.zipline.com/open-roles/7857023003?gh_jid=7857023003",
-  "posted": "2026-11-25",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "maybe",
-  "tier": "startup",
-  "sources": [
-   "greenhouse"
-  ],
-  "first_seen": "2026-09-18",
   "last_seen": "2026-11-30"
  },
  {
@@ -7613,23 +7465,6 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "onsemi",
-  "title": "Spring 2027 - Semiconductor AI Specialist Intern",
-  "location": "Gresham, OR, United States",
-  "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506918",
-  "posted": "2026-10-23",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "semiconductor",
-  "tier": "big",
-  "sources": [
-   "oracle_hcm"
-  ],
-  "first_seen": "2026-10-14",
   "last_seen": "2026-11-30"
  },
  {
@@ -8457,23 +8292,6 @@
  },
  {
   "company": "Bose",
-  "title": "Electrical Engineering Co-op \u2014 FPGA and Audio Research Platforms",
-  "location": "US, MA - Framingham",
-  "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Electrical-Engineering-Co-op---FPGA-and-Audio-Research-Platforms_R29366",
-  "posted": "Posted 27 Days Ago",
-  "deadline": "",
-  "term": "coop-unspecified",
-  "rank": "B",
-  "hw": "electrical engineering,fpga",
-  "tier": "big",
-  "sources": [
-   "workday"
-  ],
-  "first_seen": "2026-11-03",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Bose",
   "title": "Electrical Engineering Co-op, FPGA and Audio Research Platforms",
   "location": "Framingham, MA",
   "url": "https://go.vansh.nyc/1dW?s=z",
@@ -8922,23 +8740,6 @@
   "title": "Industrial Engineering Co-Op",
   "location": "Billerica, MA",
   "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Industrial-Engineering-Co-Op_REQ-14462",
-  "posted": "Posted 30+ Days Ago",
-  "deadline": "",
-  "term": "coop-unspecified",
-  "rank": "B",
-  "hw": "maybe",
-  "tier": "big",
-  "sources": [
-   "workday"
-  ],
-  "first_seen": "2026-09-18",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Entegris",
-  "title": "Manufacturing Engineer Co-Op",
-  "location": "Bedford, MA",
-  "url": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Bedford-MA/Manufacturing-Engineer-Co-Op_REQ-14484",
   "posted": "Posted 30+ Days Ago",
   "deadline": "",
   "term": "coop-unspecified",
@@ -9878,7 +9679,7 @@
   "title": "Harness Design Co-Op",
   "location": "San Jose, CA",
   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5304452007",
-  "posted": "2026-11-20",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "coop-unspecified",
   "rank": "B",
@@ -11443,6 +11244,23 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-11-30"
+ },
+ {
+  "company": "ASML",
+  "title": "Internship - Electrical Engineer",
+  "location": "Wilton, CT, USA",
+  "url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Electrical_J-00358224",
+  "posted": "Posted Today",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electrical engineer",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-11-30",
   "last_seen": "2026-11-30"
  },
  {
@@ -13430,7 +13248,6 @@
   "hw": "eda,electrical",
   "tier": "big",
   "sources": [
-   "github:vanshb03-summer",
    "workday"
   ],
   "first_seen": "2026-10-28",
@@ -14407,23 +14224,6 @@
  },
  {
   "company": "Intel",
-  "title": "Design Verification Intern 2027",
-  "location": "4 Locations",
-  "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Colorado-Fort-Collins/Design-Verification-Intern-2027_JR0287646",
-  "posted": "Posted 6 Days Ago",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "design verification",
-  "tier": "big",
-  "sources": [
-   "workday"
-  ],
-  "first_seen": "2026-11-26",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Intel",
   "title": "Intel Foundry/PCC Semiconductor Manufacturing Student Technician \u2013 ICE Program",
   "location": "US, Oregon, Hillsboro",
   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Intel-Foundry-PCC-Semiconductor-Manufacturing-Student-Technician---ICE-Program_JR0288600",
@@ -14638,7 +14438,6 @@
   "hw": "firmware",
   "tier": "big",
   "sources": [
-   "github:vanshb03-summer",
    "workday"
   ],
   "first_seen": "2026-11-17",
@@ -16231,7 +16030,7 @@
   "title": "Intern, Optical Packaging and Characterization Engineer",
   "location": "Milpitas, California",
   "url": "https://www.psiquantum.com/apply?gh_jid=7761881003",
-  "posted": "2026-11-12",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -17503,6 +17302,23 @@
  },
  {
   "company": "Skydio",
+  "title": "UX Product Design Intern",
+  "location": "San Mateo, California, United States",
+  "url": "https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1",
+  "posted": "2026-11-06",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "maybe",
+  "tier": "startup",
+  "sources": [
+   "ashby"
+  ],
+  "first_seen": "2026-11-06",
+  "last_seen": "2026-11-30"
+ },
+ {
+  "company": "Skydio",
   "title": "Wireless Hardware Engineer Intern",
   "location": "San Mateo, CA",
   "url": "https://go.vansh.nyc/i?s=y",
@@ -17516,23 +17332,6 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Skyworks",
-  "title": "Analog Design Engineering Intern",
-  "location": "San Jose, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Analog-Design-Engineering-Intern/78771-en_US",
-  "posted": "2026-10-29",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "analog",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-10-29",
   "last_seen": "2026-11-30"
  },
  {
@@ -17554,10 +17353,10 @@
  },
  {
   "company": "Skyworks",
-  "title": "Analog Design Intern",
-  "location": "Chandler, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Analog-Design-Intern/78718-en_US",
-  "posted": "2026-10-27",
+  "title": "Analog Design Engineering Intern",
+  "location": "San Jose, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Analog-Design-Engineering-Intern/78771-en_US",
+  "posted": "2026-10-29",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -17566,7 +17365,7 @@
   "sources": [
    "successfactors"
   ],
-  "first_seen": "2026-10-27",
+  "first_seen": "2026-10-29",
   "last_seen": "2026-11-30"
  },
  {
@@ -17584,6 +17383,23 @@
    "successfactors"
   ],
   "first_seen": "2026-09-17",
+  "last_seen": "2026-11-30"
+ },
+ {
+  "company": "Skyworks",
+  "title": "Analog Design Intern",
+  "location": "Chandler, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Analog-Design-Intern/78718-en_US",
+  "posted": "2026-10-27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "analog",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-10-27",
   "last_seen": "2026-11-30"
  },
  {
@@ -17624,8 +17440,8 @@
   "company": "Skyworks",
   "title": "Characterization Engineering Intern",
   "location": "Greensboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Characterization-Engineering-Intern/78713-en_US",
-  "posted": "2026-10-27",
+  "url": "https://careers.skyworksinc.com/job/Characterization-Engineering-Intern/78726-en_US",
+  "posted": "2026-10-28",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -17634,24 +17450,7 @@
   "sources": [
    "successfactors"
   ],
-  "first_seen": "2026-10-27",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Skyworks",
-  "title": "Electrical Design Engineering Intern",
-  "location": "Richardson, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Electrical-Design-Engineering-Intern/78710-en_US",
-  "posted": "2026-10-27",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "electrical",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-11-04",
+  "first_seen": "2026-10-28",
   "last_seen": "2026-11-30"
  },
  {
@@ -17708,23 +17507,6 @@
  {
   "company": "Skyworks",
   "title": "Product Engineering Intern",
-  "location": "Hillsboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Product-Engineering-Intern/78779-en_US",
-  "posted": "2026-10-28",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "product engineering",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-10-28",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Skyworks",
-  "title": "Product Engineering Intern",
   "location": "Greensboro, USA    ",
   "url": "https://careers.skyworksinc.com/job/Product-Engineering-Intern/78778-en_US",
   "posted": "2026-10-28",
@@ -17741,19 +17523,19 @@
  },
  {
   "company": "Skyworks",
-  "title": "RF Design Engineering Intern",
-  "location": "Richardson, USA    ",
-  "url": "https://careers.skyworksinc.com/job/RF-Design-Engineering-Intern/78790-en_US",
-  "posted": "2026-10-27",
+  "title": "Product Engineering Intern",
+  "location": "Hillsboro, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Product-Engineering-Intern/78779-en_US",
+  "posted": "2026-10-28",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
-  "hw": "rf",
+  "hw": "product engineering",
   "tier": "big",
   "sources": [
    "successfactors"
   ],
-  "first_seen": "2026-10-27",
+  "first_seen": "2026-10-28",
   "last_seen": "2026-11-30"
  },
  {
@@ -17788,23 +17570,6 @@
    "successfactors"
   ],
   "first_seen": "2026-11-02",
-  "last_seen": "2026-11-30"
- },
- {
-  "company": "Skyworks",
-  "title": "RFIC Design Intern",
-  "location": "Chelmsford, USA    ",
-  "url": "https://careers.skyworksinc.com/job/RFIC-Design-Intern/78765-en_US",
-  "posted": "2026-10-29",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "rfic",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-10-29",
   "last_seen": "2026-11-30"
  },
  {
@@ -17896,8 +17661,8 @@
   "company": "Skyworks",
   "title": "Test Engineering Intern",
   "location": "Greensboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/79007-en_US",
-  "posted": "2026-10-29",
+  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78746-en_US",
+  "posted": "2026-10-28",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -17906,7 +17671,7 @@
   "sources": [
    "successfactors"
   ],
-  "first_seen": "2026-10-29",
+  "first_seen": "2026-10-28",
   "last_seen": "2026-11-30"
  },
  {
@@ -18185,8 +17950,8 @@
   "company": "Texas Instruments",
   "title": "Analog Design Eng Intern (GaN Device)",
   "location": "Santa Clara, CA, United States",
-  "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020327",
-  "posted": "2026-11-19",
+  "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016345",
+  "posted": "2026-11-13",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -18195,7 +17960,7 @@
   "sources": [
    "oracle_hcm"
   ],
-  "first_seen": "2026-11-20",
+  "first_seen": "2026-11-13",
   "last_seen": "2026-11-30"
  },
  {
@@ -18832,7 +18597,7 @@
   "title": "University Recruiter",
   "location": "El Segundo, California, United States",
   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8016066003",
-  "posted": "2026-11-25",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -18849,7 +18614,7 @@
   "title": "Emerging Talent - Electrical Engineering Internship",
   "location": "Long Beach, California, United States",
   "url": "https://boards.greenhouse.io/vast/jobs/4711401006?gh_jid=4711401006",
-  "posted": "2026-11-23",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -18866,7 +18631,7 @@
   "title": "Emerging Talent - Manufacturing Engineering Internship",
   "location": "Long Beach, California, United States",
   "url": "https://boards.greenhouse.io/vast/jobs/4711403006?gh_jid=4711403006",
-  "posted": "2026-11-23",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -18883,7 +18648,7 @@
   "title": "Emerging Talent - Mechanical/Aerospace Engineering Internship",
   "location": "Long Beach, California, United States",
   "url": "https://boards.greenhouse.io/vast/jobs/4711400006?gh_jid=4711400006",
-  "posted": "2026-11-23",
+  "posted": "2026-11-30",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
