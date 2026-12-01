@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Applied AI/ML Research Scientist Intern",
-"company": "Marvell Technology",
+"title": "Modeling Engineer Summer/Fall Co-Op (June-Dec '27)",
+"company": "Skyworks Solutions",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -13216,7 +13216,7 @@
 },
 "https://simplify.jobs/jobs/click/9630872e-9c92-43fe-be5c-1bfdaf5e8f05": {
 "first_seen": "2026-10-10",
-"title": "Electrical Engineering Co-op",
+"title": "Electrical Engineer Co-op",
 "company": "Trane Technologies",
 "desc": ""
 },
@@ -27804,6 +27804,102 @@
 "first_seen": "2026-11-30",
 "title": "Advanced Manufacturing Engineering Co-op - Spring 2027",
 "company": "Emerson",
+"desc": ""
+},
+"https://go.vansh.nyc/1Mn": {
+"first_seen": "2026-11-30",
+"title": "Firmware Engineering Intern",
+"company": "Trimble",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496377912": {
+"first_seen": "2026-11-30",
+"title": "Electrical Hardware Engineer (Electronic Control Unit) Co-Op - 2027",
+"company": "Nexteer Automotive",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494553167": {
+"first_seen": "2026-11-30",
+"title": "Technical Co-op \u2013 Electrical Engineering",
+"company": "Blue Ventis",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496509935": {
+"first_seen": "2026-11-30",
+"title": "Co-Op - Humanoid Robotics (Electrical Engineering) - 2027",
+"company": "Schaeffler",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494555742": {
+"first_seen": "2026-11-30",
+"title": "Electrical Engineering Intern",
+"company": "Robynex Automation",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496393833": {
+"first_seen": "2026-11-30",
+"title": "Intern, Electric Engineer, Electronic Hardware",
+"company": "Yazaki North America",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496520806": {
+"first_seen": "2026-11-30",
+"title": "Electrical Engineer Intern - Communications - Summer 2027",
+"company": "OTTO Engineering, Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496221714": {
+"first_seen": "2026-11-30",
+"title": "Electronics Engineering Intern - Spring 2027",
+"company": "Seasats",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496371654": {
+"first_seen": "2026-11-30",
+"title": "Embedded Systems Hardware Intern - Spring 2027 - Applied Embedded Systems Division/ELSYS",
+"company": "Georgia Tech Research Institute",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496244222": {
+"first_seen": "2026-11-30",
+"title": "QTM Intern",
+"company": "Cadence",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496533983": {
+"first_seen": "2026-11-30",
+"title": "Technical Services Printed Electronics Intern",
+"company": "Henkel",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496533438": {
+"first_seen": "2026-11-30",
+"title": "Intern - Product Engineering",
+"company": "Lattice Semiconductor",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494557660": {
+"first_seen": "2026-11-30",
+"title": "Metrology Engineer Co-op/Intern - Undergraduate (Winter/Spring 2027)",
+"company": "Applied Materials",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496397694": {
+"first_seen": "2026-11-30",
+"title": "Intern, Electrical or Computer Engineer, Test System Development",
+"company": "Yazaki North America",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494802125": {
+"first_seen": "2026-11-30",
+"title": "Reliability Engineering Internship - Spring 2027",
+"company": "IKO North America",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494587072": {
+"first_seen": "2026-11-30",
+"title": "Characterization Sciences Intern - Summer 2027",
+"company": "Corning Incorporated",
 "desc": ""
 }
 }
