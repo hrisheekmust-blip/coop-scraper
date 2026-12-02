@@ -6,6 +6,12 @@
   "tier": "big"
  },
  {
+  "name": "Cirrus Logic",
+  "ats": "greenhouse",
+  "token": "cirruslogic",
+  "tier": "big"
+ },
+ {
   "name": "Lattice Semiconductor",
   "ats": "greenhouse",
   "token": "lattice",
@@ -201,12 +207,6 @@
   "name": "Epirus",
   "ats": "greenhouse",
   "token": "epirus",
-  "tier": "big"
- },
- {
-  "name": "Shield AI",
-  "ats": "lever",
-  "token": "shieldai",
   "tier": "big"
  },
  {

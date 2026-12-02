@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Hardware Applications Engineering Intern, Physical AI \u2013 Summer 2027",
-"company": "NVIDIA",
+"title": "Electrical Hardware Engineer (Electronic Control Unit) Co-Op - 2027",
+"company": "Nexteer Automotive",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -28038,6 +28038,90 @@
 "first_seen": "2026-12-01",
 "title": "Summer Internship 2027 - Electrical Validation Engineer",
 "company": "PACCAR Technical Center",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/rocketlab/jobs/8217182003": {
+"first_seen": "2026-12-02",
+"title": "RF Design Intern",
+"company": "Rocket Lab",
+"desc": ""
+},
+"https://go.vansh.nyc/1OF": {
+"first_seen": "2026-12-02",
+"title": "FPGA Design Intern",
+"company": "Rivian",
+"desc": ""
+},
+"https://go.vansh.nyc/1Oc": {
+"first_seen": "2026-12-02",
+"title": "SOC Analyst Intern",
+"company": "Motorola",
+"desc": ""
+},
+"https://go.vansh.nyc/1AJ": {
+"first_seen": "2026-12-02",
+"title": "Firmware Intern",
+"company": "KLA",
+"desc": ""
+},
+"https://go.vansh.nyc/1Ou": {
+"first_seen": "2026-12-02",
+"title": "Perception Software Engineering Intern, Hardware Test",
+"company": "Shield",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/3cc97c77-7385-4ee4-a4ef-3a33c3142014": {
+"first_seen": "2026-12-02",
+"title": "Electronics Co-op",
+"company": "Regal Rexnord",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/5d607597-6609-4b4d-abf5-e84deaada46b": {
+"first_seen": "2026-12-02",
+"title": "Reliability Lab Co-op",
+"company": "Regal Rexnord",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497287956": {
+"first_seen": "2026-12-02",
+"title": "UIUC Research Park Intern - FPGA Design",
+"company": "Rivian",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497267116": {
+"first_seen": "2026-12-02",
+"title": "Internship, Electrical Engineer, Energy Engineering (Winter/Spring 2027)",
+"company": "Tesla",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494894839": {
+"first_seen": "2026-12-02",
+"title": "Electrical Engineering Summer Intern",
+"company": "Seagate Technology",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496604626": {
+"first_seen": "2026-12-02",
+"title": "Hardware Applications Engineering Intern, Physical AI \u2013 Summer 2027",
+"company": "NVIDIA",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497223821": {
+"first_seen": "2026-12-02",
+"title": "Manufacturing Electrical Engineering Co-Op (Spring/Summer 2027)",
+"company": "Collins Aerospace",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496366250": {
+"first_seen": "2026-12-02",
+"title": "Modeling Engineer Summer/Fall Co-Op (June-Dec '27)",
+"company": "Skyworks Solutions, Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497056629": {
+"first_seen": "2026-12-02",
+"title": "2027 Summer Internship - Electrical Engineering",
+"company": "Mission Critical Group",
 "desc": ""
 }
 }

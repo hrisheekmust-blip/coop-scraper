@@ -211,7 +211,7 @@
    {
     "ats": "successfactors_csb",
     "base": "https://careers.skyworksinc.com",
-    "n": 291
+    "n": 271
    }
   ],
   "tried": [
@@ -224,7 +224,7 @@
    {
     "ats": "successfactors_csb",
     "base": "https://careers.skyworksinc.com",
-    "n": 291
+    "n": 271
    }
   ]
  },
@@ -275,25 +275,18 @@
   ]
  },
  "Cirrus Logic": {
-  "ok": [],
+  "ok": [
+   {
+    "ats": "greenhouse",
+    "token": "cirruslogic",
+    "n": 14
+   }
+  ],
   "tried": [
    {
-    "ats": "phenom",
-    "tried": "https://careers.cirrus.com",
-    "n": -1,
-    "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
-   },
-   {
-    "ats": "successfactors_csb",
-    "tried": "https://careers.cirrus.com",
-    "n": -1,
-    "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
-   },
-   {
-    "ats": "eightfold",
-    "tried": "https://careers.cirrus.com",
-    "n": -1,
-    "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    "ats": "greenhouse",
+    "token": "cirruslogic",
+    "n": 14
    }
   ]
  },
@@ -417,14 +410,14 @@
    {
     "ats": "greenhouse",
     "token": "lattice",
-    "n": 8
+    "n": 2
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "lattice",
-    "n": 8
+    "n": 2
    }
   ]
  },
@@ -571,14 +564,14 @@
    {
     "ats": "smartrecruiters",
     "slug": "westerndigital",
-    "n": 345
+    "n": 348
    }
   ],
   "tried": [
    {
     "ats": "smartrecruiters",
     "slug": "westerndigital",
-    "n": 345
+    "n": 348
    }
   ]
  },
@@ -587,7 +580,7 @@
    {
     "ats": "successfactors_csb",
     "base": "https://seagatecareers.com",
-    "n": 201
+    "n": 202
    }
   ],
   "tried": [
@@ -600,7 +593,7 @@
    {
     "ats": "successfactors_csb",
     "base": "https://seagatecareers.com",
-    "n": 201
+    "n": 202
    }
   ]
  },
@@ -702,20 +695,20 @@
    {
     "ats": "phenom",
     "tried": "https://careers.entegris.com",
-    "n": 0,
-    "err": ""
+    "n": -1,
+    "err": "HTTPError: HTTP Error 429: Too Many Requests"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://careers.entegris.com",
-    "n": 0,
-    "err": ""
+    "n": -1,
+    "err": "HTTPError: HTTP Error 429: Too Many Requests"
    },
    {
     "ats": "eightfold",
     "tried": "https://careers.entegris.com",
-    "n": 0,
-    "err": ""
+    "n": -1,
+    "err": "HTTPError: HTTP Error 429: Too Many Requests"
    }
   ]
  },
@@ -931,14 +924,14 @@
    {
     "ats": "phenom",
     "base": "https://jobs.baesystems.com",
-    "n": 337
+    "n": 351
    }
   ],
   "tried": [
    {
     "ats": "phenom",
     "base": "https://jobs.baesystems.com",
-    "n": 337
+    "n": 351
    }
   ]
  },
@@ -947,14 +940,14 @@
    {
     "ats": "icims",
     "base": "https://careers-gdms.icims.com",
-    "n": 65
+    "n": 52
    }
   ],
   "tried": [
    {
     "ats": "icims",
     "base": "https://careers-gdms.icims.com",
-    "n": 65
+    "n": 52
    }
   ]
  },
@@ -1103,19 +1096,19 @@
     "ats": "phenom",
     "tried": "https://jobs.dell.com",
     "n": -1,
-    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "err": "HTTPError: HTTP Error 500: Internal Server Error"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://jobs.dell.com",
     "n": -1,
-    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "err": "TimeoutError: The read operation timed out"
    },
    {
     "ats": "eightfold",
     "tried": "https://jobs.dell.com",
     "n": -1,
-    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "err": "TimeoutError: The read operation timed out"
    }
   ]
  },
@@ -1124,14 +1117,14 @@
    {
     "ats": "greenhouse",
     "token": "hp",
-    "n": 25
+    "n": 27
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "hp",
-    "n": 25
+    "n": 27
    }
   ]
  },
@@ -1324,14 +1317,14 @@
    {
     "ats": "smartrecruiters",
     "slug": "navitas",
-    "n": 48
+    "n": 53
    }
   ],
   "tried": [
    {
     "ats": "smartrecruiters",
     "slug": "navitas",
-    "n": 48
+    "n": 53
    }
   ]
  },
@@ -1480,19 +1473,19 @@
     "ats": "phenom",
     "tried": "https://www.nokia.com/about-us/careers",
     "n": -1,
-    "err": "JSONDecodeError: Expecting value: line 2 column 1 (char 1)"
+    "err": "HTTPError: HTTP Error 308: Permanent Redirect"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://www.nokia.com/about-us/careers",
     "n": -1,
-    "err": "JSONDecodeError: Expecting value: line 2 column 1 (char 1)"
+    "err": "HTTPError: HTTP Error 308: Permanent Redirect"
    },
    {
     "ats": "eightfold",
     "tried": "https://www.nokia.com/about-us/careers",
     "n": -1,
-    "err": "JSONDecodeError: Expecting value: line 2 column 1 (char 1)"
+    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
    }
   ]
  },
@@ -1547,14 +1540,14 @@
    {
     "ats": "smartrecruiters",
     "slug": "aristanetworks",
-    "n": 240
+    "n": 220
    }
   ],
   "tried": [
    {
     "ats": "smartrecruiters",
     "slug": "aristanetworks",
-    "n": 240
+    "n": 220
    }
   ]
  },
@@ -1694,14 +1687,14 @@
    {
     "ats": "smartrecruiters",
     "slug": "wabtec",
-    "n": 774
+    "n": 697
    }
   ],
   "tried": [
    {
     "ats": "smartrecruiters",
     "slug": "wabtec",
-    "n": 774
+    "n": 697
    }
   ]
  },
@@ -1710,14 +1703,14 @@
    {
     "ats": "greenhouse",
     "token": "formlabs",
-    "n": 238
+    "n": 286
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "formlabs",
-    "n": 238
+    "n": 286
    }
   ]
  },
@@ -1730,14 +1723,14 @@
    {
     "ats": "greenhouse",
     "token": "markforged",
-    "n": 4
+    "n": 1
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "markforged",
-    "n": 4
+    "n": 1
    }
   ]
  },
@@ -1773,14 +1766,14 @@
    {
     "ats": "phenom",
     "base": "https://jobs.thermofisher.com",
-    "n": 90
+    "n": 155
    }
   ],
   "tried": [
    {
     "ats": "phenom",
     "base": "https://jobs.thermofisher.com",
-    "n": 90
+    "n": 155
    }
   ]
  },
@@ -1797,14 +1790,14 @@
    {
     "ats": "greenhouse",
     "token": "toast",
-    "n": 329
+    "n": 282
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "toast",
-    "n": 329
+    "n": 282
    }
   ]
  },
@@ -1817,14 +1810,14 @@
    {
     "ats": "greenhouse",
     "token": "lightmatter",
-    "n": 58
+    "n": 89
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "lightmatter",
-    "n": 58
+    "n": 89
    }
   ]
  },
@@ -1876,14 +1869,14 @@
    {
     "ats": "ashby",
     "token": "whoop",
-    "n": 134
+    "n": 105
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "whoop",
-    "n": 134
+    "n": 105
    }
   ]
  },
@@ -1920,14 +1913,14 @@
    {
     "ats": "ashby",
     "token": "cerebras",
-    "n": 116
+    "n": 108
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "cerebras",
-    "n": 116
+    "n": 108
    }
   ]
  },
@@ -1940,14 +1933,14 @@
    {
     "ats": "ashby",
     "token": "etched",
-    "n": 123
+    "n": 118
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "etched",
-    "n": 123
+    "n": 118
    }
   ]
  },
@@ -1956,14 +1949,14 @@
    {
     "ats": "ashby",
     "token": "d-matrix",
-    "n": 41
+    "n": 38
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "d-matrix",
-    "n": 41
+    "n": 38
    }
   ]
  },
@@ -1972,14 +1965,14 @@
    {
     "ats": "ashby",
     "token": "matx",
-    "n": 41
+    "n": 38
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "matx",
-    "n": 41
+    "n": 38
    }
   ]
  },
@@ -1988,14 +1981,14 @@
    {
     "ats": "greenhouse",
     "token": "tenstorrent",
-    "n": 126
+    "n": 144
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "tenstorrent",
-    "n": 126
+    "n": 144
    }
   ]
  },
@@ -2028,14 +2021,14 @@
    {
     "ats": "ashby",
     "token": "axelera",
-    "n": 12
+    "n": 16
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "axelera",
-    "n": 12
+    "n": 16
    }
   ]
  },
@@ -2044,14 +2037,14 @@
    {
     "ats": "ashby",
     "token": "fractile",
-    "n": 25
+    "n": 20
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "fractile",
-    "n": 25
+    "n": 20
    }
   ]
  },
@@ -2112,14 +2105,14 @@
    {
     "ats": "lever",
     "token": "eliyan",
-    "n": 21
+    "n": 23
    }
   ],
   "tried": [
    {
     "ats": "lever",
     "token": "eliyan",
-    "n": 21
+    "n": 23
    }
   ]
  },
@@ -2140,14 +2133,14 @@
    {
     "ats": "lever",
     "token": "lumotive",
-    "n": 11
+    "n": 9
    }
   ],
   "tried": [
    {
     "ats": "lever",
     "token": "lumotive",
-    "n": 11
+    "n": 9
    }
   ]
  },
@@ -2252,14 +2245,14 @@
    {
     "ats": "smartrecruiters",
     "slug": "kioxia",
-    "n": 22
+    "n": 33
    }
   ],
   "tried": [
    {
     "ats": "smartrecruiters",
     "slug": "kioxia",
-    "n": 22
+    "n": 33
    }
   ]
  },
@@ -2376,14 +2369,14 @@
    {
     "ats": "ashby",
     "token": "rain",
-    "n": 36
+    "n": 47
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "rain",
-    "n": 36
+    "n": 47
    }
   ]
  },
@@ -2472,32 +2465,20 @@
    {
     "ats": "greenhouse",
     "token": "epirus",
-    "n": 40
+    "n": 46
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "epirus",
-    "n": 40
+    "n": 46
    }
   ]
  },
  "Shield AI": {
-  "ok": [
-   {
-    "ats": "lever",
-    "token": "shieldai",
-    "n": 655
-   }
-  ],
-  "tried": [
-   {
-    "ats": "lever",
-    "token": "shieldai",
-    "n": 655
-   }
-  ]
+  "ok": [],
+  "tried": []
  },
  "Applied Research Laboratory (Penn State)": {
   "ok": [],
@@ -2545,7 +2526,7 @@
     "ats": "eightfold",
     "tried": "https://sandia.jobs",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "HTTPError: HTTP Error 504: Gateway Time-out"
    }
   ]
  },
@@ -2577,14 +2558,14 @@
    {
     "ats": "smartrecruiters",
     "slug": "llnl",
-    "n": 181
+    "n": 180
    }
   ],
   "tried": [
    {
     "ats": "smartrecruiters",
     "slug": "llnl",
-    "n": 181
+    "n": 180
    }
   ]
  },
@@ -2593,14 +2574,14 @@
    {
     "ats": "phenom",
     "base": "https://www.jpl.jobs",
-    "n": 13
+    "n": 16
    }
   ],
   "tried": [
    {
     "ats": "phenom",
     "base": "https://www.jpl.jobs",
-    "n": 13
+    "n": 16
    }
   ]
  },
@@ -2663,14 +2644,14 @@
    {
     "ats": "ashby",
     "token": "ultra",
-    "n": 2
+    "n": 3
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "ultra",
-    "n": 2
+    "n": 3
    }
   ]
  },
@@ -2718,14 +2699,14 @@
    {
     "ats": "lever",
     "token": "palantir",
-    "n": 301
+    "n": 303
    }
   ],
   "tried": [
    {
     "ats": "lever",
     "token": "palantir",
-    "n": 301
+    "n": 303
    }
   ]
  },
@@ -2758,14 +2739,14 @@
    {
     "ats": "greenhouse",
     "token": "machindustries",
-    "n": 163
+    "n": 188
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "machindustries",
-    "n": 163
+    "n": 188
    }
   ]
  }
