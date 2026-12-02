@@ -1,184 +1,185 @@
 fetching ATS boards…
-  SpaceX                       greenhouse      3250 jobs  1.2s
-  Astera Labs                  greenhouse       178 jobs  0.1s
+  SpaceX                       greenhouse      3282 jobs  1.3s
+  Astera Labs                  greenhouse       178 jobs  0.2s
   Lightmatter                  greenhouse        89 jobs  0.1s
-  Tenstorrent                  greenhouse       146 jobs  0.1s
-  Anduril                      greenhouse      2597 jobs  11.1s
+  Tenstorrent                  greenhouse       144 jobs  0.2s
+  Anduril                      greenhouse      2621 jobs  1.5s
   Hudson River Trading         greenhouse        86 jobs  0.1s
   Jump Trading                 greenhouse        82 jobs  0.1s
   DRW                          greenhouse       147 jobs  0.1s
-  IMC                          greenhouse       148 jobs  0.1s
-  Optiver                      greenhouse       147 jobs  0.2s
-  Zipline                      greenhouse       306 jobs  0.1s
-  Relativity Space             greenhouse       399 jobs  0.3s
-  PsiQuantum                   greenhouse       103 jobs  0.1s
-  IonQ                         greenhouse        98 jobs  0.1s
-  Samsara                      greenhouse       307 jobs  0.2s
-  Waymo                        greenhouse       353 jobs  0.1s
-  Nuro                         greenhouse       106 jobs  0.1s
-  Lucid Motors                 greenhouse       514 jobs  0.6s
-  Epirus                       greenhouse        46 jobs  0.1s
-  Astranis                     greenhouse       163 jobs  0.1s
-  Vast                         greenhouse       204 jobs  0.1s
-  Ursa Major                   greenhouse       134 jobs  0.3s
-  Muon Space                   greenhouse       123 jobs  0.1s
-  Rocket Lab                   greenhouse       552 jobs  0.4s
-  Apptronik                    greenhouse        86 jobs  0.1s
-  Figure AI                    greenhouse       101 jobs  0.1s
+  IMC                          greenhouse       146 jobs  0.2s
+  Optiver                      greenhouse       148 jobs  0.2s
+  Zipline                      greenhouse       310 jobs  0.2s
+  Relativity Space             greenhouse       401 jobs  0.3s
+  PsiQuantum                   greenhouse       109 jobs  0.2s
+  IonQ                         greenhouse        99 jobs  0.2s
+  Samsara                      greenhouse       294 jobs  0.2s
+  Waymo                        greenhouse       355 jobs  0.2s
+  Nuro                         greenhouse       105 jobs  0.1s
+  Lucid Motors                 greenhouse       513 jobs  0.5s
+  Epirus                       greenhouse        46 jobs  0.2s
+  Astranis                     greenhouse       161 jobs  0.2s
+  Vast                         greenhouse       204 jobs  0.2s
+  Ursa Major                   greenhouse       136 jobs  0.2s
+  Muon Space                   greenhouse       123 jobs  0.2s
+  Rocket Lab                   greenhouse       559 jobs  0.4s
+  Apptronik                    greenhouse        87 jobs  0.1s
+  Figure AI                    greenhouse       100 jobs  0.1s
   Agility Robotics             greenhouse        67 jobs  0.1s
-  SambaNova                    greenhouse        90 jobs  0.1s
-  Varda Space                  greenhouse       133 jobs  0.1s
-  Oura                         greenhouse        96 jobs  0.1s
+  SambaNova                    greenhouse        94 jobs  0.2s
+  Varda Space                  greenhouse       132 jobs  0.2s
+  Oura                         greenhouse        97 jobs  0.1s
   Anello Photonics             greenhouse         6 jobs  0.1s
   Vannevar Labs                greenhouse        35 jobs  0.1s
-  Kodiak                       greenhouse        47 jobs  0.1s
-  Motional                     greenhouse        75 jobs  0.1s
+  Kodiak                       greenhouse        46 jobs  0.1s
+  Motional                     greenhouse        75 jobs  0.2s
   Torc Robotics                greenhouse        48 jobs  0.1s
-  Planet Labs                  greenhouse       102 jobs  0.1s
-  Scale AI                     greenhouse       159 jobs  0.1s
-  Anthropic                    greenhouse       630 jobs  0.3s
+  Planet Labs                  greenhouse       116 jobs  0.2s
+  Scale AI                     greenhouse       160 jobs  0.2s
+  Anthropic                    greenhouse       636 jobs  0.4s
   May Mobility                 greenhouse        34 jobs  0.1s
-  Glydways                     greenhouse        13 jobs  0.0s
+  Glydways                     greenhouse        11 jobs  0.1s
   Butterfly Network            greenhouse        15 jobs  0.1s
-  Rigetti                      lever             10 jobs  1.0s
-  Eliyan                       lever             23 jobs  0.6s
-  Atom Computing               lever             42 jobs  0.8s
-  Shield AI                    lever              0 jobs  0.3s
-  Zoox                         lever            246 jobs  1.4s
-  Aeva                         lever             51 jobs  7.2s
-  Hermeus                      lever             80 jobs  0.8s
-  Dexterity                    lever             10 jobs  1.0s
-  Pickle Robot                 lever             13 jobs  0.6s
-  Waabi                        lever             79 jobs  1.6s
-  Etched                       ashby            117 jobs  0.0s
-  d-Matrix                     ashby             38 jobs  0.0s
-  MatX                         ashby             39 jobs  0.0s
-  Cerebras                     ashby            119 jobs  0.0s
-  WHOOP                        ashby            103 jobs  0.0s
-  Specter                      ashby             36 jobs  0.0s
-  Saronic                      ashby            312 jobs  0.0s
-  Axelera AI                   ashby             16 jobs  0.0s
-  Lambda                       ashby             98 jobs  0.0s
-  Skydio                       ashby            187 jobs  0.0s
-  Form Energy                  ashby            206 jobs  0.0s
-  Quadric                      ashby             17 jobs  0.0s
-  Physical Intelligence        ashby             45 jobs  0.0s
-  1X                           ashby            116 jobs  0.0s
-  Impulse Space                ashby              2 jobs  0.0s
-  Applied Intuition            ashby            329 jobs  0.1s
-  OpenAI                       ashby            862 jobs  0.1s
-  Wayve                        ashby            152 jobs  0.0s
-  Pliant                       ashby             28 jobs  0.0s
-  NVIDIA                       workday          137 jobs  9.6s
-  Intel                        workday           95 jobs  5.9s
-  Analog Devices               workday          111 jobs  4.7s
-  Marvell                      workday           70 jobs  3.1s
-  NXP                          workday        FAILED HTTPError: HTTP Error 422: Unprocessable Entity
-  Microchip                    workday           72 jobs  4.2s
-  Wolfspeed                    workday           89 jobs  3.2s
-  Silicon Labs                 workday           64 jobs  3.0s
-  Broadcom                     workday          435 jobs  9.6s
-  Allegro MicroSystems         workday           55 jobs  3.6s
-  Monolithic Power Systems     workday           81 jobs  2.3s
-  Blue Origin                  workday          132 jobs  6.2s
-  Draper                       workday           72 jobs  4.9s
-  Boston Dynamics              workday           59 jobs  2.8s
-  KLA                          workday          113 jobs  6.0s
-  Applied Materials            workday          132 jobs  6.9s
-  Cadence                      workday          110 jobs  4.6s
-  Cisco                        workday          692 jobs  18.8s
-  Samsung Semiconductor        workday          128 jobs  10.2s
-  Texas Instruments            oracle_hcm       528 jobs  10.4s
-  onsemi                       oracle_hcm       376 jobs  7.2s
-  Skyworks                     successfactors_csb   267 jobs  7.2s
+  Rigetti                      lever             10 jobs  0.2s
+  Eliyan                       lever             23 jobs  0.2s
+  Atom Computing               lever             43 jobs  0.3s
+  Shield AI                    lever              0 jobs  0.1s
+  Zoox                         lever            245 jobs  1.1s
+  Aeva                         lever             52 jobs  0.2s
+  Hermeus                      lever             78 jobs  0.2s
+  Dexterity                    lever             10 jobs  0.2s
+  Pickle Robot                 lever             13 jobs  0.1s
+  Waabi                        lever             79 jobs  0.2s
+  Etched                       ashby            118 jobs  0.1s
+  d-Matrix                     ashby             38 jobs  0.1s
+  MatX                         ashby             38 jobs  0.2s
+  Cerebras                     ashby            108 jobs  0.1s
+  WHOOP                        ashby            105 jobs  0.1s
+  Specter                      ashby             36 jobs  0.1s
+  Saronic                      ashby            313 jobs  0.1s
+  Axelera AI                   ashby             16 jobs  0.1s
+  Lambda                       ashby            101 jobs  0.1s
+  Skydio                       ashby            187 jobs  0.1s
+  Form Energy                  ashby            201 jobs  0.1s
+  Quadric                      ashby             17 jobs  0.1s
+  Physical Intelligence        ashby             45 jobs  0.1s
+  1X                           ashby            120 jobs  0.1s
+  Impulse Space                ashby              2 jobs  0.1s
+  Applied Intuition            ashby            328 jobs  0.1s
+  OpenAI                       ashby            865 jobs  0.1s
+  Wayve                        ashby            152 jobs  0.3s
+  Pliant                       ashby             29 jobs  0.2s
+  NVIDIA                       workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Intel                        workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Analog Devices               workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Marvell                      workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  NXP                          workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Microchip                    workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Wolfspeed                    workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Silicon Labs                 workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Broadcom                     workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Allegro MicroSystems         workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Monolithic Power Systems     workday           81 jobs  2.2s
+  Blue Origin                  workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Draper                       workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Boston Dynamics              workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  KLA                          workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Applied Materials            workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Cadence                      workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Cisco                        workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Samsung Semiconductor        workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Texas Instruments            oracle_hcm       526 jobs  10.3s
+  onsemi                       oracle_hcm       379 jobs  7.2s
+  Skyworks                     successfactors_csb   270 jobs  18.5s
   Teradyne                     successfactors_csb FAILED HTTPError: HTTP Error 401: 401
   Infineon                     eightfold      FAILED HTTPError: HTTP Error 403: FORBIDDEN
-  AMD                          icims              0 jobs  0.5s
-  Amazon                       amazon            25 jobs  2.4s
+  AMD                          icims              0 jobs  1.2s
+  Amazon                       amazon            24 jobs  2.7s
   Micron                       eightfold      FAILED HTTPError: HTTP Error 403: FORBIDDEN
   Qualcomm                     eightfold      FAILED HTTPError: HTTP Error 403: FORBIDDEN
-  Keysight                     icims              0 jobs  0.5s
-  Western Digital              smartrecruiters   349 jobs  1.0s
+  Keysight                     icims              0 jobs  1.3s
+  Western Digital              smartrecruiters   348 jobs  1.2s
   Lam Research                 eightfold      FAILED HTTPError: HTTP Error 403: FORBIDDEN
   Qorvo                        successfactors_csb FAILED HTTPError: HTTP Error 401: 401
-  Renesas                      smartrecruiters   949 jobs  2.3s
-  GlobalFoundries              workday           71 jobs  4.6s
-  Arm                          icims              0 jobs  0.6s
-  Rambus                       icims              0 jobs  0.8s
-  Ambarella                    workday           42 jobs  1.2s
-  MaxLinear                    icims              0 jobs  0.4s
-  Semtech                      workday           67 jobs  3.2s
+  Renesas                      smartrecruiters   888 jobs  2.4s
+  GlobalFoundries              workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Arm                          icims              0 jobs  1.3s
+  Rambus                       icims              0 jobs  1.4s
+  Ambarella                    workday           42 jobs  1.9s
+  MaxLinear                    icims              0 jobs  1.5s
+  Semtech                      workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   Vicor                        successfactors_csb FAILED HTTPError: HTTP Error 401: 401
-  Lumentum                     workday           89 jobs  4.0s
-  MKS Instruments              workday           73 jobs  3.0s
-  Entegris                     workday           77 jobs  3.7s
-  ASML                         workday          590 jobs  33.1s
-  FormFactor                   workday           76 jobs  3.8s
-  Onto Innovation              workday          217 jobs  6.3s
+  Lumentum                     workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  MKS Instruments              workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Entegris                     workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  ASML                         workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  FormFactor                   workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Onto Innovation              workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   MIT Lincoln Laboratory       successfactors_csb FAILED HTTPError: HTTP Error 401: 401
-  RTX                          workday         1015 jobs  27.9s
+  RTX                          workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   Lockheed Martin              eightfold      FAILED HTTPError: HTTP Error 403: FORBIDDEN
-  Northrop Grumman             workday          709 jobs  22.7s
-  Boeing                       workday          147 jobs  7.2s
-  GE Aerospace                 workday          508 jobs  16.1s
-  Bose                         workday           61 jobs  2.6s
-  iRobot                       workday        FAILED HTTPError: HTTP Error 422: Unprocessable Entity
-  Dell                         workday        FAILED HTTPError: HTTP Error 422: Unprocessable Entity
-  HP                           workday          104 jobs  8.5s
-  SiFive                       workday           76 jobs  3.0s
+  Northrop Grumman             workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Boeing                       workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  GE Aerospace                 workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Bose                         workday           60 jobs  3.4s
+  iRobot                       workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Dell                         workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  HP                           workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  SiFive                       workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   Groq                         greenhouse     FAILED HTTPError: HTTP Error 404: Not Found
-  Ciena                        workday           67 jobs  4.7s
-  Garmin                       icims              0 jobs  0.6s
-  Sonos                        workday           52 jobs  1.8s
+  Ciena                        workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Garmin                       icims              0 jobs  1.1s
+  Sonos                        workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   Eaton                        eightfold      FAILED HTTPError: HTTP Error 403: FORBIDDEN
-  Waters Corporation           icims              0 jobs  0.4s
-  Symbotic                     workday        FAILED HTTPError: HTTP Error 422: Unprocessable Entity
-  Commonwealth Fusion Systems  lever            136 jobs  0.9s
-  ChipAgents                   ashby             21 jobs  0.1s
+  Waters Corporation           icims              0 jobs  1.3s
+  Symbotic                     workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Commonwealth Fusion Systems  lever            135 jobs  0.2s
+  ChipAgents                   ashby             21 jobs  0.2s
   Atomic Semi                  ashby          FAILED HTTPError: HTTP Error 404: Not Found
-  Empower Semiconductor        workday           40 jobs  3.7s
-  Movandi                      smartrecruiters     1 jobs  0.2s
-  Nexperia                     workday           80 jobs  5.2s
-  SK hynix America             greenhouse        51 jobs  0.1s
-  nEye Systems                 lever             17 jobs  0.8s
+  Empower Semiconductor        workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Movandi                      smartrecruiters     1 jobs  0.3s
+  Nexperia                     workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  SK hynix America             greenhouse        50 jobs  0.1s
+  nEye Systems                 lever             17 jobs  0.3s
   QuEra                        greenhouse        81 jobs  0.1s
-  Alphawave Semi               workday            0 jobs  1.3s
-  Ambiq                        greenhouse        38 jobs  0.1s
+  Alphawave Semi               workday            0 jobs  2.1s
+  Ambiq                        greenhouse        37 jobs  0.1s
   Tetramem                     smartrecruiters     6 jobs  0.2s
-  Leidos                       workday          149 jobs  11.5s
-  Curtiss-Wright               workday          100 jobs  3.4s
-  Moog                         workday          468 jobs  14.3s
-  Teledyne FLIR                workday           95 jobs  3.7s
-  Honeywell                    oracle_hcm       748 jobs  19.9s
-  Juniper Networks             oracle_hcm         0 jobs  1.1s
-  Emerson                      oracle_hcm       572 jobs  17.3s
-  Nokia                        oracle_hcm       236 jobs  6.2s
-  Lattice Semiconductor        greenhouse         2 jobs  0.2s
-  Seagate                      successfactors_csb   203 jobs  5.8s
-  BAE Systems                  phenom           363 jobs  1.2s
-  General Dynamics Mission Systems icims             52 jobs  0.9s
-  Navitas Semiconductor        smartrecruiters    51 jobs  0.3s
-  Arista Networks              smartrecruiters   219 jobs  0.6s
+  Leidos                       workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Curtiss-Wright               workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Moog                         workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Teledyne FLIR                workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  Honeywell                    oracle_hcm       748 jobs  24.5s
+  Juniper Networks             oracle_hcm         0 jobs  2.7s
+  Emerson                      oracle_hcm       586 jobs  17.2s
+  Nokia                        oracle_hcm       238 jobs  7.6s
+  Cirrus Logic                 greenhouse        14 jobs  0.2s
+  Lattice Semiconductor        greenhouse         2 jobs  0.1s
+  Seagate                      successfactors_csb   204 jobs  11.7s
+  BAE Systems                  phenom           351 jobs  2.1s
+  General Dynamics Mission Systems icims             52 jobs  2.8s
+  Navitas Semiconductor        smartrecruiters    53 jobs  0.4s
+  Arista Networks              smartrecruiters   220 jobs  0.7s
   Analog Devices Maxim         smartrecruiters     3 jobs  0.2s
-  Wabtec                       smartrecruiters   695 jobs  0.8s
-  Formlabs                     greenhouse       285 jobs  0.1s
+  Wabtec                       smartrecruiters   701 jobs  1.4s
+  Formlabs                     greenhouse       286 jobs  0.2s
   Markforged                   greenhouse         1 jobs  0.1s
-  Thermo Fisher Scientific     phenom           161 jobs  0.8s
-  Toast                        greenhouse       286 jobs  0.2s
-  Rapid Micro Biosystems       lever              9 jobs  0.7s
-  Fractile                     ashby             20 jobs  0.0s
-  Extropic                     ashby             10 jobs  0.1s
-  Normal Computing             ashby             38 jobs  0.0s
-  Lumotive                     lever              9 jobs  0.6s
-  Substrate                    ashby              7 jobs  0.0s
-  Kioxia America               smartrecruiters    36 jobs  0.2s
-  Rain AI                      ashby             46 jobs  0.0s
-  Lawrence Livermore National Laboratory smartrecruiters   179 jobs  0.2s
-  NASA JPL                     phenom            14 jobs  0.4s
+  Thermo Fisher Scientific     phenom           154 jobs  1.4s
+  Toast                        greenhouse       282 jobs  0.2s
+  Rapid Micro Biosystems       lever              9 jobs  0.2s
+  Fractile                     ashby             20 jobs  0.1s
+  Extropic                     ashby             10 jobs  0.2s
+  Normal Computing             ashby             37 jobs  0.0s
+  Lumotive                     lever              9 jobs  4.0s
+  Substrate                    ashby              7 jobs  0.1s
+  Kioxia America               smartrecruiters    33 jobs  0.2s
+  Rain AI                      ashby             47 jobs  0.1s
+  Lawrence Livermore National Laboratory smartrecruiters   179 jobs  0.3s
+  NASA JPL                     phenom            16 jobs  1.4s
   Ultra Electronics            ashby              3 jobs  0.1s
-  Palantir                     lever            299 jobs  1.8s
-  Mach Industries              greenhouse       189 jobs  0.2s
-openings: 12 | sheet.csv: 1204 {'CHIP': 342, 'HARDWARE': 345, 'MAYBE': 250, 'ADJACENT': 267} {'APPLY NOW': 136, 'APPLY': 364, 'SOON': 9, 'WATCH': 695} | watchlist: 98 | events: 7
+  Palantir                     lever            302 jobs  0.3s
+  Mach Industries              greenhouse       188 jobs  0.2s
+openings: 13 | sheet.csv: 1080 {'CHIP': 308, 'HARDWARE': 313, 'MAYBE': 226, 'ADJACENT': 233} {'APPLY NOW': 143, 'APPLY': 316, 'WATCH': 612, 'SOON': 9} | watchlist: 106 | events: 7
 
-raw=30592 kept=1096 new=0 rejected=29945
-rank: {'A': 446, 'B': 210, 'C': 440}  reject reasons: {'not intern': 27890, 'no hardware keyword': 1104, 'excluded title': 424, 'software only': 374, 'non-US': 135, 'phd/ms only': 16, 'fall only': 2}
+raw=23190 kept=971 new=0 rejected=22681
+rank: {'A': 404, 'B': 182, 'C': 385}  reject reasons: {'not intern': 21404, 'no hardware keyword': 693, 'software only': 262, 'excluded title': 260, 'non-US': 54, 'phd/ms only': 8}
