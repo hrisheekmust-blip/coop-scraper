@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Electrical Hardware Engineer (Electronic Control Unit) Co-Op - 2027",
-"company": "Nexteer Automotive",
+"title": "Manufacturing Electrical Engineering Co-Op (Spring/Summer 2027)",
+"company": "Collins Aerospace",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -28122,6 +28122,30 @@
 "first_seen": "2026-12-02",
 "title": "2027 Summer Internship - Electrical Engineering",
 "company": "Mission Critical Group",
+"desc": ""
+},
+"https://go.vansh.nyc/1OV": {
+"first_seen": "2026-12-02",
+"title": "ArcGIS Product Engineering Intern",
+"company": "Esri",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495126510": {
+"first_seen": "2026-12-02",
+"title": "Test Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)",
+"company": "Teradyne",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495988291": {
+"first_seen": "2026-12-02",
+"title": "Electronics/Microelectronics Packaging & Manufacturing Technician Intern (Summer 2027)",
+"company": "Draper",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495132202": {
+"first_seen": "2026-12-02",
+"title": "ATR Electrical Engineering Intern - Summer 2027",
+"company": "Idaho National Laboratory",
 "desc": ""
 }
 }

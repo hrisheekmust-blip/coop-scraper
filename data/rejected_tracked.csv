@@ -60,16 +60,16 @@ Jump Trading,Campus Quantitative Researcher (M1/M2 Intern),London; Paris,no hard
 Jump Trading,Campus Quantitative Researcher (Off-Cycle - Winter/Spring 2027 Intern) ,Hong Kong; Shanghai,no hardware keyword,https://www.jumptrading.com/hr/job?gh_jid=8027898
 Jump Trading,"Campus Quantitative Researcher, PhD (Intern)",Chicago; New York,no hardware keyword,https://www.jumptrading.com/hr/job?gh_jid=8049938
 Jump Trading,"Campus Quantitative Researcher, UG/MS (Intern)",Chicago; New York,no hardware keyword,https://www.jumptrading.com/hr/job?gh_jid=7982648
-Jump Trading,Campus Quantitative Trader (Intern),Singapore,no hardware keyword,https://www.jumptrading.com/hr/job?gh_jid=8027941
-Jump Trading,Campus Quantitative Trader (Intern),Chicago; New York,no hardware keyword,https://www.jumptrading.com/hr/job?gh_jid=7848371
 Jump Trading,Campus Quantitative Trader (Intern),London; Amsterdam,no hardware keyword,https://www.jumptrading.com/hr/job?gh_jid=8050772
 Jump Trading,Campus Quantitative Trader (Intern),Hong Kong; Shanghai,no hardware keyword,https://www.jumptrading.com/hr/job?gh_jid=8027922
-Jump Trading,Campus Systems Engineer (Intern),Chicago,no hardware keyword,https://www.jumptrading.com/hr/job?gh_jid=8007788
+Jump Trading,Campus Quantitative Trader (Intern),Chicago; New York,no hardware keyword,https://www.jumptrading.com/hr/job?gh_jid=7848371
+Jump Trading,Campus Quantitative Trader (Intern),Singapore,no hardware keyword,https://www.jumptrading.com/hr/job?gh_jid=8027941
 Jump Trading,Campus Systems Engineer (Intern),Singapore,no hardware keyword,https://www.jumptrading.com/hr/job?gh_jid=8027952
 Jump Trading,Campus Systems Engineer (Intern),London; Amsterdam,no hardware keyword,https://www.jumptrading.com/hr/job?gh_jid=8000323
+Jump Trading,Campus Systems Engineer (Intern),Chicago,no hardware keyword,https://www.jumptrading.com/hr/job?gh_jid=8007788
 Jump Trading,Campus UI Software Engineer (Intern),Chicago,excluded title,https://www.jumptrading.com/hr/job?gh_jid=8003019
-DRW,Quantitative Research Intern,"Chicago, New York City",no hardware keyword,https://job-boards.greenhouse.io/drweng/jobs/7818540
 DRW,Quantitative Research Intern,London,no hardware keyword,https://job-boards.greenhouse.io/drweng/jobs/7957756
+DRW,Quantitative Research Intern,"Chicago, New York City",no hardware keyword,https://job-boards.greenhouse.io/drweng/jobs/7818540
 DRW,Quantitative Research Intern ,Singapore,no hardware keyword,https://job-boards.greenhouse.io/drweng/jobs/8014915
 DRW,Quantitative Trading Analyst Intern,London,no hardware keyword,https://job-boards.greenhouse.io/drweng/jobs/7957243
 DRW,Quantitative Trading Analyst Intern,"Chicago, Illinois",no hardware keyword,https://job-boards.greenhouse.io/drweng/jobs/7668776
@@ -110,8 +110,8 @@ PsiQuantum,"Intern, System Architecture","Brisbane, Queensland, Australia; Dares
 Samsara,Account Development Representative Intern - Atlanta,"Atlanta, Georgia, United States",no hardware keyword,https://www.samsara.com/company/careers/roles/8103119?gh_jid=8103119
 Samsara,Account Development Representative Intern - Atlanta,"Atlanta, Georgia, United States",no hardware keyword,https://www.samsara.com/company/careers/roles/8325057?gh_jid=8325057
 Samsara,Account Development Representative Intern - Atlanta,"Atlanta, Georgia, United States",no hardware keyword,https://www.samsara.com/company/careers/roles/8325373?gh_jid=8325373
-Samsara,Account Development Representative Intern - Phoenix,"Phoenix, Arizona, United States",no hardware keyword,https://www.samsara.com/company/careers/roles/8325371?gh_jid=8325371
 Samsara,Account Development Representative Intern - Phoenix,"Phoenix, Arizona, United States",no hardware keyword,https://www.samsara.com/company/careers/roles/8099799?gh_jid=8099799
+Samsara,Account Development Representative Intern - Phoenix,"Phoenix, Arizona, United States",no hardware keyword,https://www.samsara.com/company/careers/roles/8325371?gh_jid=8325371
 Samsara,Account Development Representative Intern - Phoenix,"Phoenix, Arizona, United States",no hardware keyword,https://www.samsara.com/company/careers/roles/8319784?gh_jid=8319784
 Samsara,Account Development Representative Intern - Phoenix,"Phoenix, Arizona, United States",no hardware keyword,https://www.samsara.com/company/careers/roles/8325056?gh_jid=8325056
 Samsara,Product Design (Mechanical Engineering) Co-Op,San Francisco - SF9,excluded title,https://www.samsara.com/company/careers/roles/8214590?gh_jid=8214590
@@ -124,8 +124,8 @@ Waymo,"2027 Summer Intern, MBA, Salesforce Product Owner","Los Angeles, Californ
 Waymo,"2027 Summer Intern, MBA, Strategic Finance","San Francisco, California, United States",excluded title,https://careers.withwaymo.com/jobs?gh_jid=8197014
 Waymo,"2027 Summer Intern, MS/PhD, Conflict Behavior","Mountain View, California",no hardware keyword,https://careers.withwaymo.com/jobs?gh_jid=8210138
 Waymo,"2027 Summer Intern, MS/PhD, Depot Automation","San Francisco, California",no hardware keyword,https://careers.withwaymo.com/jobs?gh_jid=8350687
-Waymo,"2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations","Mountain View, CA, USA",software only,https://careers.withwaymo.com/jobs?gh_jid=8243556
 Waymo,"2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations","San Francisco, CA, USA",software only,https://careers.withwaymo.com/jobs?gh_jid=8304574
+Waymo,"2027 Summer Intern, MS/PhD, Machine Learning, Driver Refinement Foundations","Mountain View, CA, USA",software only,https://careers.withwaymo.com/jobs?gh_jid=8243556
 Waymo,"2027 Summer Intern, MS/PhD, Machine Learning Engineer","San Francisco, CA, USA",software only,https://careers.withwaymo.com/jobs?gh_jid=8223735
 Waymo,"2027 Summer Intern, MS/PhD, Machine Learning, Planning/Prediction","Mountain View, CA, USA",software only,https://careers.withwaymo.com/jobs?gh_jid=8279620
 Waymo,"2027 Summer Intern, MS/PhD, ML Systems & Behavior Discovery","Mountain View, CA, USA",software only,https://careers.withwaymo.com/jobs?gh_jid=8257159
@@ -204,38 +204,38 @@ Rocket Lab,Export Compliance Intern Spring 2027,"Long Beach, CA",no hardware key
 Rocket Lab,Flight Software Intern Summer 2027,"Littleton, CO",software only,https://job-boards.greenhouse.io/rocketlab/jobs/7989722003
 Rocket Lab,Fluid Component Intern Summer 2027,"Long Beach, CA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7990365003
 Rocket Lab,Fluid Systems Intern Summer 2027,"Long Beach, CA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7986794003
-Rocket Lab,Government Operations Intern Spring 2027,"Littleton, CO",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/8001399003
 Rocket Lab,Government Operations Intern Spring 2027,"Washington, DC",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7992752003
-Rocket Lab,Government Operations Intern Summer 2027,"Littleton, CO",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/8001401003
+Rocket Lab,Government Operations Intern Spring 2027,"Littleton, CO",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/8001399003
 Rocket Lab,Government Operations Intern Summer 2027,"Washington, DC",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7992754003
+Rocket Lab,Government Operations Intern Summer 2027,"Littleton, CO",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/8001401003
 Rocket Lab,Ground Systems Engineering Intern,"Auckland, NZ",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7821140003
-Rocket Lab,Ground Systems Engineering Intern Summer 2027,"Stennis Space Center, MS",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/8007202003
 Rocket Lab,Ground Systems Engineering Intern Summer 2027,"Middle River, MD",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/8042092003
+Rocket Lab,Ground Systems Engineering Intern Summer 2027,"Stennis Space Center, MS",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/8007202003
 Rocket Lab,Indirect Procurement Intern Summer 2027,"Long Beach, CA",excluded title,https://job-boards.greenhouse.io/rocketlab/jobs/7989063003
-Rocket Lab,Manufacturing Engineering Intern Summer 2027,"Wallops Island, VA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7996623003
-Rocket Lab,Manufacturing Engineering Intern Summer 2027,"Long Beach, CA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7984564003
 Rocket Lab,Manufacturing Engineering Intern Summer 2027,"Middle River, MD",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7988835003
-Rocket Lab,Mechanical Engineering Intern Summer 2027,"Long Beach, CA",excluded title,https://job-boards.greenhouse.io/rocketlab/jobs/7991448003
+Rocket Lab,Manufacturing Engineering Intern Summer 2027,"Long Beach, CA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7984564003
+Rocket Lab,Manufacturing Engineering Intern Summer 2027,"Wallops Island, VA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7996623003
 Rocket Lab,Mechanical Engineering Intern Summer 2027,"Silver Spring, MD",excluded title,https://job-boards.greenhouse.io/rocketlab/jobs/7989904003
 Rocket Lab,Mechanical Engineering Intern Summer 2027,"Toronto, CAN",excluded title,https://job-boards.greenhouse.io/rocketlab/jobs/7991769003
+Rocket Lab,Mechanical Engineering Intern Summer 2027,"Long Beach, CA",excluded title,https://job-boards.greenhouse.io/rocketlab/jobs/7991448003
 Rocket Lab,People & Culture Intern Summer 2027,"Long Beach, CA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7990245003
 Rocket Lab,Propulsion Analyst Intern Spring 2027,"Long Beach, CA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7986824003
 Rocket Lab,Propulsion Analyst Intern Summer 2027,"Long Beach, CA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7986820003
 Rocket Lab,Quality Engineering Intern Spring 2027,"Toronto, CAN",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/8205829003
 Rocket Lab,R&D Engineering Intern Summer 2027,"Albuquerque, NM",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7996576003
-Rocket Lab,Security Analyst Intern Spring 2027,"Long Beach, CA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7986954003
 Rocket Lab,Security Analyst Intern Spring 2027,"Albuquerque, NM",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7986872003
-Rocket Lab,Security Analyst Intern Summer 2027,"Albuquerque, NM",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7986874003
+Rocket Lab,Security Analyst Intern Spring 2027,"Long Beach, CA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7986954003
 Rocket Lab,Security Analyst Intern Summer 2027,"Middle River, MD",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7986963003
+Rocket Lab,Security Analyst Intern Summer 2027,"Albuquerque, NM",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7986874003
 Rocket Lab,Supply Chain Intern,"Long Beach, CA",excluded title,https://job-boards.greenhouse.io/rocketlab/jobs/7984786003
-Rocket Lab,Supply Chain Intern Spring 2027,"Middle River, MD",excluded title,https://job-boards.greenhouse.io/rocketlab/jobs/7990069003
 Rocket Lab,Supply Chain Intern Spring 2027,"Tucson, AZ",excluded title,https://job-boards.greenhouse.io/rocketlab/jobs/7990378003
+Rocket Lab,Supply Chain Intern Spring 2027,"Middle River, MD",excluded title,https://job-boards.greenhouse.io/rocketlab/jobs/7990069003
+Rocket Lab,Supply Chain Intern Summer 2027,"Middle River, MD",excluded title,https://job-boards.greenhouse.io/rocketlab/jobs/7990063003
 Rocket Lab,Supply Chain Intern Summer 2027,"Long Beach, CA",excluded title,https://job-boards.greenhouse.io/rocketlab/jobs/7984568003
 Rocket Lab,Supply Chain Intern Summer 2027,"Silver Spring, MD",excluded title,https://job-boards.greenhouse.io/rocketlab/jobs/7999237003
-Rocket Lab,Supply Chain Intern Summer 2027,"Middle River, MD",excluded title,https://job-boards.greenhouse.io/rocketlab/jobs/7990063003
+Rocket Lab,Systems Engineering Intern Summer 2027,"Pasadena, CA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7990138003
 Rocket Lab,Systems Engineering Intern Summer 2027,"Chantilly, VA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7990272003
 Rocket Lab,Systems Engineering Intern Summer 2027,"Tucson, AZ",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7990270003
-Rocket Lab,Systems Engineering Intern Summer 2027,"Pasadena, CA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7990138003
 Rocket Lab,Talent Acquisition Partner II - University Recruiting (Temporary),"Long Beach, CA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/8019697003
 Rocket Lab,Total Rewards Intern Summer 2027,"Long Beach, CA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/8208976003
 Rocket Lab,Turbomachinery Intern Summer 2027,"Long Beach, CA",no hardware keyword,https://job-boards.greenhouse.io/rocketlab/jobs/7987208003
@@ -400,7 +400,6 @@ Texas Instruments,Sales Engineering Intern,Italy,excluded title,https://edbz.fa.
 Texas Instruments,Sales Engineering Intern m/f/d,Germany,excluded title,https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25003677
 onsemi,Spring 2027 Human Resources Intern,"Scottsdale, AZ, United States",excluded title,https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507300
 onsemi,Spring 2027 - AI & Data Analytics Intern,"Scottsdale, AZ, United States",software only,https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507010
-onsemi,Intern for Product Engineering,"Seremban, Negeri Sembilan, Malaysia",non-US,https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507199
 onsemi,DESIGN ENGINEER - Intern,"Bratislavsky kraj, Slovakia",no hardware keyword,https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506967
 onsemi,Spring 2027 - Top Drain TFET for HV AND GPU enabled atomistic simulations Internship,"Gresham, OR, United States",no hardware keyword,https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2503967
 onsemi,Masters Thesis student,"Kista, Stockholm, Sweden",no hardware keyword,https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506759
@@ -446,14 +445,14 @@ Skyworks,Applications Engineering Intern,"Richardson, USA    ",no hardware keywo
 Skyworks,Talent Acquisition Intern,"Bangalore, KA, IND    ",no hardware keyword,https://careers.skyworksinc.com/job/Talent-Acquisition-Intern/78377-en_US
 Skyworks,IC Circuit Design Intern,"Singapore, SGP    ",non-US,https://careers.skyworksinc.com/job/IC-Circuit-Design-Intern/78567-en_US
 Skyworks,Factory Automation (Software) Intern,"Singapore, SGP    ",software only,https://careers.skyworksinc.com/job/Factory-Automation-%28Software%29-Intern/79170-en_US
-Skyworks,Process Engineering Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Process-Engineering-Intern/78783-en_US
+Skyworks,Factory Automation (Software) Intern,"Singapore, SGP    ",software only,https://careers.skyworksinc.com/job/Factory-Automation-%28Software%29-Intern/79155-en_US
 Skyworks,Process Engineering Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Process-Engineering-Intern/78798-en_US
 Skyworks,Software Engineering Intern,"Greensboro, USA    ",software only,https://careers.skyworksinc.com/job/Software-Engineering-Intern/78795-en_US
-Skyworks,Factory Automation (Software) Intern,"Singapore, SGP    ",software only,https://careers.skyworksinc.com/job/Factory-Automation-%28Software%29-Intern/79155-en_US
+Skyworks,Process Engineering Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Process-Engineering-Intern/78783-en_US
 Skyworks,Visual Inspection (VI) Process Engineering Intern,"Singapore, SGP    ",no hardware keyword,https://careers.skyworksinc.com/job/Visual-Inspection-%28VI%29-Process-Engineering-Intern/78605-en_US
 Skyworks,Audio Systems Engineering Intern-Summer 2027,"Hillsboro, OR, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Audio-Systems-Engineering-Intern-Summer-2027/78225-en_US
-Skyworks,Filter Design Intern,"Apopka, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Filter-Design-Intern/78714-en_US
 Skyworks,Quality Engineering Intern (Quality Metric),"Singapore, SGP    ",no hardware keyword,https://careers.skyworksinc.com/job/Quality-Engineering-Intern-%28Quality-Metric%29/78591-en_US
+Skyworks,Filter Design Intern,"Apopka, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Filter-Design-Intern/78714-en_US
 Skyworks,AI Engineering Summer Intern (May-Aug '27),"Newbury Park, CA, USA    ",software only,https://careers.skyworksinc.com/job/AI-Engineering-Summer-Intern-%28May-Aug-&apos;27%29/78595-en_US
 Skyworks,Product Test Engineering Intern,"Singapore, SGP    ",non-US,https://careers.skyworksinc.com/job/Product-Test-Engineering-Intern/78559-en_US
 Skyworks,Global Sourcing Process Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Global-Sourcing-Process-Intern/78756-en_US
@@ -467,9 +466,9 @@ Skyworks,Manufacturing Digital Transformation & AI Summer Intern (May-Aug '27),"
 Skyworks,Intern,"Austin, TX, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Intern/78441-en_US
 Skyworks,Intern,"Austin, TX, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Intern/78463-en_US
 Skyworks,Component Engineering Summer/Fall Co-Op (June - Dec '27),"Irvine, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Component-Engineering-SummerFall-Co-Op-%28June-Dec-&apos;27%29/79185-en_US
-Skyworks,"Business Analyst Co-Op - AI, Python & Automation","Ottawa, ON, CAN    ",excluded title,https://careers.skyworksinc.com/job/Business-Analyst-Co-Op-AI%2C-Python-&amp;-Automation/78404-en_US
-Skyworks,Sourcing Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Sourcing-Intern/78753-en_US
 Skyworks,Sourcing Intern,"Singapore, SGP    ",no hardware keyword,https://careers.skyworksinc.com/job/Sourcing-Intern/78579-en_US
+Skyworks,Sourcing Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Sourcing-Intern/78753-en_US
+Skyworks,"Business Analyst Co-Op - AI, Python & Automation","Ottawa, ON, CAN    ",excluded title,https://careers.skyworksinc.com/job/Business-Analyst-Co-Op-AI%2C-Python-&amp;-Automation/78404-en_US
 Skyworks,Product Line Winter/Spring Co-Op (Jan - June '27),"Newbury Park, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Product-Line-WinterSpring-Co-Op-%28Jan-June-&apos;27%29/79108-en_US
 Skyworks,High-Speed Optoelectronics Co-Design PhD Intern - Summer 2027,"Irvine, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/High-Speed-Optoelectronics-Co-Design-PhD-Intern-Summer-2027/79135-en_US
 Skyworks,Co-Op,"Austin, TX, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Co-Op/78449-en_US
@@ -478,22 +477,23 @@ Skyworks,Optical Interconnect System Architecture & Link Optimization PhD Intern
 Skyworks,Integration Engineering Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Integration-Engineering-Intern/78794-en_US
 Skyworks,Design Engineering Intern,"Hillsboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Design-Engineering-Intern/78715-en_US
 Skyworks,Modeling Engineering Intern,"Barcelona, ESP    ",no hardware keyword,https://careers.skyworksinc.com/job/Modeling-Engineering-Intern/78707-en_US
-Skyworks,Application Engineering Intern,"Barcelona, ESP    ",no hardware keyword,https://careers.skyworksinc.com/job/Application-Engineering-Intern/78762-en_US
-Skyworks,Software Engineer Intern,"Bend, USA    ",software only,https://careers.skyworksinc.com/job/Software-Engineer-Intern/78780-en_US
-Skyworks,Research Engineering Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Research-Engineering-Intern/78747-en_US
-Skyworks,Product Management Intern,"Greensboro, USA    ",excluded title,https://careers.skyworksinc.com/job/Product-Management-Intern/78723-en_US
-Skyworks,Facilities Engineering Intern,"Greensboro, USA    ",excluded title,https://careers.skyworksinc.com/job/Facilities-Engineering-Intern/78764-en_US
-Skyworks,Applications Engineering Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Applications-Engineering-Intern/78789-en_US
 Skyworks,Process Engineering Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Process-Engineering-Intern/78799-en_US
-Skyworks,Packaging Engineering Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Packaging-Engineering-Intern/78793-en_US
 Skyworks,Industrial Engineering Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Industrial-Engineering-Intern/78744-en_US
+Skyworks,Research Scientist Intern,"Richardson, USA    ",software only,https://careers.skyworksinc.com/job/Research-Scientist-Intern/78801-en_US
 Skyworks,Process Engineering Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Process-Engineering-Intern/78787-en_US
-Skyworks,Filter Design Intern,"Apopka, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Filter-Design-Intern/78721-en_US
+Skyworks,SOI Design Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/SOI-Design-Intern/78752-en_US
+Skyworks,SOI Design Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/SOI-Design-Intern/78725-en_US
 Skyworks,Data Analytics Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Data-Analytics-Intern/78719-en_US
-Skyworks,Product Management Intern,"Greensboro, USA    ",excluded title,https://careers.skyworksinc.com/job/Product-Management-Intern/78722-en_US
-Skyworks,Process Engineering Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Process-Engineering-Intern/78742-en_US
-Skyworks,AI Engineering Intern,"Barcelona, ESP    ",software only,https://careers.skyworksinc.com/job/AI-Engineering-Intern/78703-en_US
 Skyworks,Lithography Process Intern,"Singapore, SGP    ",no hardware keyword,https://careers.skyworksinc.com/job/Lithography-Process-Intern/78557-en_US
+Skyworks,Packaging Engineering Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Packaging-Engineering-Intern/78793-en_US
+Skyworks,Application Engineering Intern,"Barcelona, ESP    ",no hardware keyword,https://careers.skyworksinc.com/job/Application-Engineering-Intern/78762-en_US
+Skyworks,AI Engineering Intern,"Barcelona, ESP    ",software only,https://careers.skyworksinc.com/job/AI-Engineering-Intern/78703-en_US
+Skyworks,Application Engineering Intern,"Apopka, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Application-Engineering-Intern/78761-en_US
+Skyworks,Software Engineer Intern,"Richardson, USA    ",software only,https://careers.skyworksinc.com/job/Software-Engineer-Intern/78751-en_US
+Skyworks,Software Engineer Intern,"Bend, USA    ",software only,https://careers.skyworksinc.com/job/Software-Engineer-Intern/78780-en_US
+Skyworks,Facilities Engineering Intern,"Greensboro, USA    ",excluded title,https://careers.skyworksinc.com/job/Facilities-Engineering-Intern/78764-en_US
+Skyworks,Process Engineering Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Process-Engineering-Intern/78742-en_US
+Skyworks,Product Management Intern,"Greensboro, USA    ",excluded title,https://careers.skyworksinc.com/job/Product-Management-Intern/78722-en_US
 Skyworks,Device Engineering Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Device-Engineering-Intern/78781-en_US
 Skyworks,PDK Development Winter/Spring Co-Op (Jan-June '27),"Austin, TX, USA    ; Hillsboro, OR, USA    ; Irvine, CA, USA    ; Maitland, FL, USA    ; Newbury Park, CA, USA    ; San Jose, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/PDK-Development-WinterSpring-Co-Op-%28Jan-June-&apos;27%29/78490-en_US
 Skyworks,Supplier Quality Management Intern,"Singapore, SGP    ",no hardware keyword,https://careers.skyworksinc.com/job/Supplier-Quality-Management-Intern/78602-en_US
@@ -505,9 +505,9 @@ Skyworks,Device and Process Development Intern,"Richardson, USA    ",no hardware
 Skyworks,Manufacturing Quality Engineer Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Manufacturing-Quality-Engineer-Intern/78763-en_US
 Skyworks,Sourcing Business Analyst Intern,"Greensboro, USA    ",excluded title,https://careers.skyworksinc.com/job/Sourcing-Business-Analyst-Intern/78755-en_US
 Skyworks,Data Engineering Summer/Fall Co-Op (June - Dec '27),"Irvine, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Data-Engineering-SummerFall-Co-Op-%28June-Dec-&apos;27%29/78285-en_US
-Skyworks,Process Engineering Intern (SAW Process),"Singapore, SGP    ",no hardware keyword,https://careers.skyworksinc.com/job/Process-Engineering-Intern-%28SAW-Process%29/78592-en_US
 Skyworks,Software Engineer Winter/Spring Co-Op (Jan - June'27),"Austin, TX, USA    ",software only,https://careers.skyworksinc.com/job/Software-Engineer-WinterSpring-Co-Op-%28Jan-June&apos;27%29/79160-en_US
-Skyworks,Audio AI Engineering Intern-Summer 2027,"Hillsboro, OR, USA    ",software only,https://careers.skyworksinc.com/job/Audio-AI-Engineering-Intern-Summer-2027/78172-en_US
+Skyworks,Process Engineering Intern (SAW Process),"Singapore, SGP    ",no hardware keyword,https://careers.skyworksinc.com/job/Process-Engineering-Intern-%28SAW-Process%29/78592-en_US
+Skyworks,Data Engineering Summer Intern (May-Aug '27),"Irvine, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Data-Engineering-Summer-Intern-%28May-Aug-&apos;27%29/78258-en_US
 Skyworks,Acoustic Filter Design Summer/Fall Co-Op (June-Dec '27),"Irvine, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Acoustic-Filter-Design-SummerFall-Co-Op-%28June-Dec-&apos;27%29/78518-en_US
 Skyworks,RF & Semiconductor Test Engineering Co-Op (Jan-Dec 2027),"Ottawa, ON, CAN    ",non-US,https://careers.skyworksinc.com/job/RF-&amp;-Semiconductor-Test-Engineering-Co-Op-%28Jan-Dec-2027%29/78405-en_US
 Skyworks,Quality Systems Data Analyst Winter/Spring Co-Op,"Woburn, MA, USA    ",excluded title,https://careers.skyworksinc.com/job/Quality-Systems-Data-Analyst-WinterSpring-Co-Op/78511-en_US
@@ -528,17 +528,16 @@ Skyworks,Filter Design Engineer Co-op (Summer/Fall 2027),,no hardware keyword,ht
 Skyworks,Product Development Assembly/Tuning Co-Op (Summer/Fall 2027),"San Jose, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Product-Development-AssemblyTuning-Co-Op-%28SummerFall-2027%29/78169-en_US
 Skyworks,RFIC Design | 12-month Co-op (May '27 - April '28),"Ottawa, ON, CAN    ",non-US,https://careers.skyworksinc.com/job/RFIC-Design-12-month-Co-op-%28May-&apos;27-April-&apos;28%29/78401-en_US
 Skyworks,RF/EM Design Co-Op,"Ottawa, ON, CAN    ",non-US,https://careers.skyworksinc.com/job/RFEM-Design-Co-Op/78395-en_US
-Skyworks,RFIC Design Co-Op (Jan-Dec 2027),"Ottawa, ON, CAN    ",non-US,https://careers.skyworksinc.com/job/RFIC-Design-Co-Op-%28Jan-Dec-2027%29/78205-en_US
 Skyworks,Product Engineering Co-Op (Jan-Dec 2027),"Ottawa, ON, CAN    ",non-US,https://careers.skyworksinc.com/job/Product-Engineering-Co-Op-%28Jan-Dec-2027%29/78462-en_US
+Skyworks,RFIC Design Co-Op (Jan-Dec 2027),"Ottawa, ON, CAN    ",non-US,https://careers.skyworksinc.com/job/RFIC-Design-Co-Op-%28Jan-Dec-2027%29/78205-en_US
 Skyworks,BAW Engineering Summer/Fall Co-Op (June - Dec '27),"Irvine, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/BAW-Engineering-SummerFall-Co-Op-%28June-Dec-&apos;27%29/79128-en_US
 Skyworks,Product Development - Assembly and Tuning Summer/Fall Co-Op (June-Dec '27),"Newbury Park, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Product-Development-Assembly-and-Tuning-SummerFall-Co-Op-%28June-Dec-&apos;27%29/79050-en_US
 Skyworks,Product Development - Assembly and Tuning Summer/Fall Co-Op (June-Dec '27),"Newbury Park, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Product-Development-Assembly-and-Tuning-SummerFall-Co-Op-%28June-Dec-&apos;27%29/79091-en_US
-Skyworks,Research Scientist Intern,"Richardson, USA    ",software only,https://careers.skyworksinc.com/job/Research-Scientist-Intern/78801-en_US
-Skyworks,SOI Design Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/SOI-Design-Intern/78752-en_US
-Skyworks,SOI Design Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/SOI-Design-Intern/78725-en_US
-Skyworks,Application Engineering Intern,"Apopka, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Application-Engineering-Intern/78761-en_US
-Skyworks,Software Engineer Intern,"Richardson, USA    ",software only,https://careers.skyworksinc.com/job/Software-Engineer-Intern/78751-en_US
-Skyworks,Data Engineering Summer Intern (May-Aug '27),"Irvine, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Data-Engineering-Summer-Intern-%28May-Aug-&apos;27%29/78258-en_US
+Skyworks,Audio AI Engineering Intern-Summer 2027,"Hillsboro, OR, USA    ",software only,https://careers.skyworksinc.com/job/Audio-AI-Engineering-Intern-Summer-2027/78172-en_US
+Skyworks,Filter Design Intern,"Apopka, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Filter-Design-Intern/78721-en_US
+Skyworks,Research Engineering Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Research-Engineering-Intern/78747-en_US
+Skyworks,Product Management Intern,"Greensboro, USA    ",excluded title,https://careers.skyworksinc.com/job/Product-Management-Intern/78723-en_US
+Skyworks,Applications Engineering Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Applications-Engineering-Intern/78789-en_US
 Amazon,"Data Center Infrastructure Engineer Intern, Summer 2027 - East","US, VA, Herndon",no hardware keyword,https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east
 Amazon,"Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast","US, OR, Umatilla",no hardware keyword,https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast
 Amazon,"Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast","US, TX, Austin",no hardware keyword,https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast
@@ -615,10 +614,10 @@ Commonwealth Fusion Systems,Intern - Structural Engineer - Summer 2027,"Devens, 
 Commonwealth Fusion Systems,Intern - Systems Engineer - Summer 2027,"Devens, MA",no hardware keyword,https://jobs.lever.co/cfsenergy/32e62a79-eff5-4a58-83fd-51a60eb57707
 QuEra,Japan Internship ,"Tsukuba, Japan",no hardware keyword,https://job-boards.greenhouse.io/queracomputinginc/jobs/5155817008
 Honeywell,Chemical Engineering Intern (Master's Level),"Allentown, PA, United States",excluded title,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158483
+Honeywell,Intern (Bachelor's) Contracts,"Praha, Czech Republic",no hardware keyword,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163308
 Honeywell,Intern Bachelors AI,"Bengaluru, Karnataka, India",software only,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161176
 Honeywell,Strategic Planning MBA Intern (Houston or Muncie),"Muncie, IN, United States",no hardware keyword,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160508
 Honeywell,Mechanical Engineer Intern,"CMX, Mexico",excluded title,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160712
-Honeywell,Intern (Master's)- HR,"Bengaluru, Karnataka, India",excluded title,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163262
 Honeywell,Intern (Master's)- HR,"Pune, Maharashtra, India",excluded title,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163263
 Honeywell,Intern Bachelors Software Eng,"Bengaluru, Karnataka, India",software only,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163224
 Honeywell,Project Controls PP&C Intern  (Masters level),"Rosemont, IL, United States",no hardware keyword,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160311
@@ -651,8 +650,8 @@ Honeywell,Customer Experience Specialist with French - Intern (m/f/d),"Katowice,
 Honeywell,Cust Experience Specialist - Intern (m/f/d),"Katowice, Slaskie, Poland",no hardware keyword,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159040
 Honeywell,Customer Experience Specialist - Intern (m/f/d),"Katowice, Slaskie, Poland",excluded title,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160594
 Honeywell,Customer Experience Specialist - Intern (m/f/d),"Katowice, Slaskie, Poland",excluded title,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160595
-Honeywell,Customer Experience Specialist - Intern (m/f/d),"Katowice, Slaskie, Poland",excluded title,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/162223
 Honeywell,Intern Bachelors Engineer Support (m/f/d),"Stara Tura, Nove Mesto nad Vahom, Slovakia",no hardware keyword,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159049
+Honeywell,Customer Experience Specialist - Intern (m/f/d),"Katowice, Slaskie, Poland",excluded title,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/162223
 Honeywell,Customer Experience Specialist with German - Intern (m/f/d),"Katowice, Slaskie, Poland",excluded title,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160593
 Honeywell,Customer Experience Specialist with German - Intern (m/f/d),"Katowice, Slaskie, Poland",excluded title,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160596
 Honeywell,Customer Experience Specialist with German - Intern (m/f/d),"Katowice, Slaskie, Poland",excluded title,https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161193
@@ -885,11 +884,16 @@ Seagate,Process Engineering Intern,"Samut Prakan, THA, ",no hardware keyword,htt
 Seagate,Process Engineering Intern,"Samut Prakan, THA, ",no hardware keyword,https://seagatecareers.com/job/Process-Engineering-Intern/14900-en_US
 Seagate,Process Engineering Intern,"Nakhon Ratchasima, THA, ",no hardware keyword,https://seagatecareers.com/job/Process-Engineering-Intern/14936-en_US
 Seagate,Tooling Development Intern,"Nakhon Ratchasima, THA, ",no hardware keyword,https://seagatecareers.com/job/Tooling-Development-Intern/13662-en_US
+Seagate,Maintenance Engineering Intern,,no hardware keyword,https://seagatecareers.com/job/Maintenance-Engineering-Intern/15006-en_US
+Seagate,Maintenance Engineering Intern,,no hardware keyword,https://seagatecareers.com/job/Maintenance-Engineering-Intern/15007-en_US
 Seagate,Talent Acquisition Intern,,no hardware keyword,https://seagatecareers.com/job/Talent-Acquisition-Intern/15690-en_US
 Seagate,IE (Industrial Engineer) Intern,,no hardware keyword,https://seagatecareers.com/job/IE-%28Industrial-Engineer%29-Intern/15085-en_US
 Seagate,Drive Test Engineeirng Intern,,no hardware keyword,https://seagatecareers.com/job/Drive-Test-Engineeirng-Intern/15223-en_US
 Seagate,HSA Automation Engineering Intern,,no hardware keyword,https://seagatecareers.com/job/HSA-Automation-Engineering-Intern/15204-en_US
 Seagate,IE (Industrial Engineer) Intern,,no hardware keyword,https://seagatecareers.com/job/IE-%28Industrial-Engineer%29-Intern/15086-en_US
+Seagate,HSA Process Development Intern,,no hardware keyword,https://seagatecareers.com/job/HSA-Process-Development-Intern/15219-en_US
+Seagate,HSA Process Development Intern,,no hardware keyword,https://seagatecareers.com/job/HSA-Process-Development-Intern/15218-en_US
+Seagate,Drive Test Engineeirng Intern,,no hardware keyword,https://seagatecareers.com/job/Drive-Test-Engineeirng-Intern/15224-en_US
 Seagate,Engineer Read Channel -Intern,,no hardware keyword,https://seagatecareers.com/job/Engineer-Read-Channel-Intern/15283-en_US
 Seagate,Engineering Intern - Facility Engineer,,no hardware keyword,https://seagatecareers.com/job/Engineering-Intern-Facility-Engineer/15229-en_US
 Seagate,Mechanical / Chemical Engineering Intern,,excluded title,https://seagatecareers.com/job/Mechanical-Chemical-Engineering-Intern/15549-en_US
@@ -1372,6 +1376,7 @@ Lockheed Martin,Software Development Intern,"Bethesda, MDRockville, MD",software
 Lockheed Martin,Software Engineer Intern,"Mt Laurel Township, NJ",software only,https://go.vansh.nyc/1q0?s=y
 General Dynamics Mission Systems,Systems and Software Development Intern,"San Antonio, TXScottsdale, AZ",software only,https://go.vansh.nyc/1qB?s=y
 General Dynamics Mission Systems,Ontology and Semantic Engineering Intern,"Chantilly, VAPittsfield, MAScottsdale, AZ",no hardware keyword,https://go.vansh.nyc/1pS?s=y
+Cirrus Logic,Applied AI Engineering Intern,"Austin, TX",software only,https://go.vansh.nyc/1pL?s=y
 General Dynamics Mission Systems,Software Engineer Intern,"Manassas, VA",software only,https://go.vansh.nyc/1pI?s=y
 General Dynamics Mission Systems,Full-Stack Software Engineer Intern,"Chantilly, VAPittsfield, MAScottsdale, AZ",software only,https://go.vansh.nyc/1om?s=y
 General Dynamics Mission Systems,Full-Stack Application Development Intern,"Chantilly, VAPittsfield, MAScottsdale, AZ",software only,https://go.vansh.nyc/1on?s=y
@@ -1953,23 +1958,24 @@ GlobalFoundries,University Intern,Singapore,no hardware keyword,https://simplify
 Marvell,DSP System Engineer Intern,"Pavia, Italy",no hardware keyword,https://simplify.jobs/jobs/click/167a0a6d-213a-45d2-83a8-6f7cbdfcd011
 Amazon,Robotics Software Development Engineer Intern,"Toronto, ON, Canada",software only,https://simplify.jobs/jobs/click/c8e728ae-e3f6-4d76-ba53-12cbbd824df0
 Symbotic,Co-op - Robot Perception,"Wilmington, MA, USA",no hardware keyword,https://www.indeed.com/viewjob?jk=9734f5ad138f16b5
+Muon Space,Harness Design Co-Op,"San Jose, CA, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4496552808
 Garmin,Design Engineering Intern,"Yarmouth, ME, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4481296882
 Texas Instruments,Systems Engineering Intern - Edge AI,"Dallas, TX, USA",software only,https://www.linkedin.com/jobs/view/4496230507
-Cadence,QTM Intern,"San Jose, CA, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4496244222
 Intel,Process Integ and Yield Eng PhD Intern Grade 029,"Hillsboro, OR, USA",phd/ms only,https://www.linkedin.com/jobs/view/4480298788
-RTX,Spectrum Dominance Intern (Summer 2027),"Arlington, VA, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4496542455
-Muon Space,Harness Design Co-Op,"San Jose, CA, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4496552808
-Thermo Fisher Scientific,Packaging Engineering Co-op,"Rochester, NY, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4478682115
-onsemi,Spring 2027 - AI & Data Analytics Intern,"Scottsdale, AZ, USA",software only,https://www.linkedin.com/jobs/view/4489416248
-Applied Materials,"2027 Spring System Data Scientist /Analyst Co-op, MS or Phd - Gloucester, MA","Gloucester, MA, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4494557661
-Emerson,Advanced Manufacturing Engineering Co-op - Spring 2027,"Elyria, OH, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4496382696
 Zoox,PhD Data Scientist Intern [Summer 2027],"Boston, MA, USA",no hardware keyword,https://www.indeed.com/viewjob?jk=46541f108075bd35
 Formlabs,Business Systems Engineer Intern (Summer 2027),"Boston, MA, USA",excluded title,https://www.indeed.com/viewjob?jk=3692df3b27b62178
 Formlabs,Technology Operations Intern (Summer 2027),"Somerville, MA, USA",no hardware keyword,https://www.indeed.com/viewjob?jk=c43c9f62b1ad1c99
-GE Aerospace,"Design Engineering Intern - Bohemia, NY - Summer 2027","Bohemia, NY, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4487996501
-Eaton,Product Design Engineer Intern - Air to Air Refueling,"Davenport, IA, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4494835334
+onsemi,Spring 2027 - AI & Data Analytics Intern,"Scottsdale, AZ, USA",software only,https://www.linkedin.com/jobs/view/4489416248
+Symbotic,Intern- Robot Manipulation,"Wilmington, MA, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4481276979
+Skydio,Systems Engineering Intern,"San Mateo, CA, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4489156087
 Eaton,Co-op: Design Engineer Spring 2027,"Jackson, MS, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4477774767
+Zoox,PhD Data Scientist Intern [Summer 2027],"Foster City, CA, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4496587202
+Wayve,"Intern, Spatial AI","Sunnyvale, CA, USA",software only,https://www.linkedin.com/jobs/view/4497050502
+Skydio,"Autonomy Engineer Intern, Computer Vision / Deep Learning, 2027","San Mateo, CA, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4463351620
 Texas Instruments,Machine Learning Research Engineering Intern - Kilby Labs,"Dallas, TX, USA",software only,https://www.indeed.com/viewjob?jk=432876cb1fb24b25
 Texas Instruments,Systems Engineering Intern - Edge AI,"Dallas, TX, USA",software only,https://www.indeed.com/viewjob?jk=ef0728eaf326ea01
 GlobalFoundries,"Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)","Malta, NY, USA",no hardware keyword,https://www.indeed.com/viewjob?jk=b846748021cbfdc3
-Skydio,Systems Engineering Intern,"San Mateo, CA, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4489156087
+Analog Devices,Advanced Algorithms Research Intern,"Boston, MA, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4487431315
+Applied Materials,"2027 Spring System Data Scientist /Analyst Co-op, MS or Phd - Gloucester, MA","Gloucester, MA, USA",no hardware keyword,https://www.linkedin.com/jobs/view/4494557661
+Intel,Process Integ and Yield Eng PhD Intern Grade 029 new 2027,"Hillsboro, OR, USA",phd/ms only,https://www.linkedin.com/jobs/view/4479621515
+Samsung Semiconductor,"Intern, AI Storage Systems Engineering","San Jose, CA, USA",software only,https://www.linkedin.com/jobs/view/4495152384
