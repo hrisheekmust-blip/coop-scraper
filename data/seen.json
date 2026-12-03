@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Manufacturing Electrical Engineering Co-Op (Spring/Summer 2027)",
-"company": "Collins Aerospace",
+"title": "Test Engineering Co-Op, Spring 2027,",
+"company": "Teradyne",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -28146,6 +28146,234 @@
 "first_seen": "2026-12-02",
 "title": "ATR Electrical Engineering Intern - Summer 2027",
 "company": "Idaho National Laboratory",
+"desc": ""
+},
+"https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016337": {
+"first_seen": "2026-12-03",
+"title": "Systems Engineering Intern -MEMS",
+"company": "Texas Instruments",
+"desc": ""
+},
+"https://careers.skyworksinc.com/job/RF-Module-Design-Engineer-Co-op-%28SummerFall-2027%29/78154-en_US": {
+"first_seen": "2026-12-03",
+"title": "RF Module Design Engineer Co-op (Summer/Fall 2027)",
+"company": "Skyworks",
+"desc": ""
+},
+"https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993": {
+"first_seen": "2026-12-03",
+"title": "Hardware Engineering Intern - Digital",
+"company": "Emerson",
+"desc": ""
+},
+"https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42179": {
+"first_seen": "2026-12-03",
+"title": "Opto-Electronic Subsystems Summer Intern",
+"company": "Nokia",
+"desc": ""
+},
+"https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42146": {
+"first_seen": "2026-12-03",
+"title": "Opto-Electronic Subsystems Intl. Co-op",
+"company": "Nokia",
+"desc": ""
+},
+"https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42004": {
+"first_seen": "2026-12-03",
+"title": "Engineering Support Co-op",
+"company": "Nokia",
+"desc": ""
+},
+"https://seagatecareers.com/job/Magnetic-Recording-HeadWafer-Manufacturing-Intern-Summer-2027/15581-en_US": {
+"first_seen": "2026-12-03",
+"title": "Magnetic Recording Head/Wafer Manufacturing Intern - Summer 2027",
+"company": "Seagate",
+"desc": ""
+},
+"https://careers-gdms.icims.com/jobs/75750/intern-test-engineer/job": {
+"first_seen": "2026-12-03",
+"title": "Intern Test Engineer",
+"company": "General Dynamics Mission Systems",
+"desc": ""
+},
+"https://careers-gdms.icims.com/jobs/76105/linux-automation-intern-%28linux-integration-and-test-engineer%29/job": {
+"first_seen": "2026-12-03",
+"title": "Linux Automation Intern (Linux Integration and Test Engineer)",
+"company": "General Dynamics Mission Systems",
+"desc": ""
+},
+"https://go.vansh.nyc/1Pi": {
+"first_seen": "2026-12-03",
+"title": "Hardware Engineering Intern, Digital",
+"company": "Emerson Electric",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/2c8457a5-c9c9-432d-9628-f655425e35b3": {
+"first_seen": "2026-12-03",
+"title": "CAD Technician Co-op",
+"company": "DGL Consulting Engineers",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497814754": {
+"first_seen": "2026-12-03",
+"title": "Electrical Engineering Intern - Spring 2027 Co-Op",
+"company": "Nucleon",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497688438": {
+"first_seen": "2026-12-03",
+"title": "Electrical Engineer Co-Op",
+"company": "Boston Dynamics",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495437371": {
+"first_seen": "2026-12-03",
+"title": "Electrical Engineering Co-op",
+"company": "Globus Medical",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495413037": {
+"first_seen": "2026-12-03",
+"title": "Electrical Engineer - Intern",
+"company": "Lockheed Martin",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496983467": {
+"first_seen": "2026-12-03",
+"title": "Intern - Firmware Engineer - Spring 2027",
+"company": "Advanced Energy",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496987388": {
+"first_seen": "2026-12-03",
+"title": "GE Vernova Advanced Research Fellow Intern - Power Electronics - Summer 2027",
+"company": "GE Vernova",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496963962": {
+"first_seen": "2026-12-03",
+"title": "Systems Engineering Intern -MEMS",
+"company": "Texas Instruments",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497668441": {
+"first_seen": "2026-12-03",
+"title": "RF Module Design Engineer Co-op (Summer/Fall 2027)",
+"company": "Skyworks Solutions, Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495430593": {
+"first_seen": "2026-12-03",
+"title": "Opto-Electronic Subsystems Intl. Co-op",
+"company": "Nokia",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497664815": {
+"first_seen": "2026-12-03",
+"title": "Research Intern - AI-Assisted Hardware Design and Security",
+"company": "Microsoft",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497666484": {
+"first_seen": "2026-12-03",
+"title": "Research Intern - Crypto Agility for Hardware Root of Trust",
+"company": "Microsoft",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496901950": {
+"first_seen": "2026-12-03",
+"title": "Intern - ASIC Validation",
+"company": "Micron Technology",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497800448": {
+"first_seen": "2026-12-03",
+"title": "Hardware Engineering Intern - Digital",
+"company": "Emerson",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495153000": {
+"first_seen": "2026-12-03",
+"title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
+"company": "Shield",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496904870": {
+"first_seen": "2026-12-03",
+"title": "Intern - ID1 ATE PH PROCESS",
+"company": "Micron Technology",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497628689": {
+"first_seen": "2026-12-03",
+"title": "Summer 2027: AI Engineering Intern",
+"company": "Synopsys Inc",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494884144": {
+"first_seen": "2026-12-03",
+"title": "Reliability Intern, BS - Summer 2027",
+"company": "Marvell Technology",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496998212": {
+"first_seen": "2026-12-03",
+"title": "Optical Packaging Integration Internship \u2013 Summer 2027",
+"company": "Crosslinked",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495445022": {
+"first_seen": "2026-12-03",
+"title": "Opto-Electronic Subsystems Summer Intern",
+"company": "Nokia",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497697018": {
+"first_seen": "2026-12-03",
+"title": "Photonics Technical Content Intern",
+"company": "Vexra Engineering",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494823881": {
+"first_seen": "2026-12-03",
+"title": "Photonics Technical Content Intern",
+"company": "StructaLink Group",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495446094": {
+"first_seen": "2026-12-03",
+"title": "Magnetic Recording Head/Wafer Manufacturing Intern - Summer 2027",
+"company": "Seagate Technology",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497690033": {
+"first_seen": "2026-12-03",
+"title": "Intern, Hardware Engineering (Summer 2027)",
+"company": "Rivet Industries",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497224827": {
+"first_seen": "2026-12-03",
+"title": "2027 Optical Engineer Intern",
+"company": "Anduril Industries",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495435722": {
+"first_seen": "2026-12-03",
+"title": "Product Applications Intern",
+"company": "Analog Devices",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496984024": {
+"first_seen": "2026-12-03",
+"title": "Electrical Engineer Intern \u2013 Power Electronics",
+"company": "Crane Company",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495408795": {
+"first_seen": "2026-12-03",
+"title": "2027 Spring Process Engineer Co-op - Doctorate (Gloucester, MA)",
+"company": "Applied Materials",
 "desc": ""
 }
 }
