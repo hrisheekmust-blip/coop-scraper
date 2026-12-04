@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Test Engineering Co-Op, Spring 2027,",
-"company": "Teradyne",
+"title": "Product Engineering Co-op",
+"company": "Zopec Medical LLC",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -28168,7 +28168,7 @@
 },
 "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42179": {
 "first_seen": "2026-12-03",
-"title": "Opto-Electronic Subsystems Summer Intern",
+"title": "Opto-Electronic Subsystems Intern",
 "company": "Nokia",
 "desc": ""
 },
@@ -28470,6 +28470,114 @@
 "first_seen": "2026-12-03",
 "title": "Electrical/Hardware Engineering Intern",
 "company": "Crosslinked",
+"desc": ""
+},
+"https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016": {
+"first_seen": "2026-12-04",
+"title": "Product/Test Engineer Intern - ATD",
+"company": "Texas Instruments",
+"desc": ""
+},
+"https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158532": {
+"first_seen": "2026-12-04",
+"title": "Solution Development Engineer Co-Op (Atlanta, GA)",
+"company": "Honeywell",
+"desc": ""
+},
+"https://jobs.baesystems.com/global/en/job/133422BR/electronics-test-technician-intern": {
+"first_seen": "2026-12-04",
+"title": "Electronics Test Technician Intern",
+"company": "BAE Systems",
+"desc": ""
+},
+"https://jobs.baesystems.com/global/en/job/133059BR/eclipse-rf-business-and-site-operations-intern-co-op-spring-2027": {
+"first_seen": "2026-12-04",
+"title": "Eclipse RF Business and Site Operations Intern/Co-op (Spring 2027)",
+"company": "BAE Systems",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495710435": {
+"first_seen": "2026-12-04",
+"title": "Hardware & Design Verification Intern, BS - Summer 2027",
+"company": "Marvell Technology",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497195881": {
+"first_seen": "2026-12-04",
+"title": "Electrical Engineering Interns",
+"company": "StructaLink Group",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495192981": {
+"first_seen": "2026-12-04",
+"title": "Electrical Engineer - Intern",
+"company": "Lockheed Martin",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497304570": {
+"first_seen": "2026-12-04",
+"title": "SOC Design Verification Intern (2026 intern)",
+"company": "Intel",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4498268731": {
+"first_seen": "2026-12-04",
+"title": "VLSI CAD and Design Methodologies Intern (AI2569)",
+"company": "SiMa.ai",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4498259466": {
+"first_seen": "2026-12-04",
+"title": "Intern, Electrical Engineering - FPGA Design",
+"company": "Moog Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495451549": {
+"first_seen": "2026-12-04",
+"title": "R&D Software Engineering Internship",
+"company": "Keysight Technologies",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4498165979": {
+"first_seen": "2026-12-04",
+"title": "Intern, Hardware / Systems Engineer",
+"company": "SPX Technologies",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495778214": {
+"first_seen": "2026-12-04",
+"title": "2027 Radio Frequency (RF) Spectrum Engineering Grad Intern",
+"company": "The Aerospace Corporation",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4498262768": {
+"first_seen": "2026-12-04",
+"title": "Photonics Development Co-op",
+"company": "NY Creates",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497671733": {
+"first_seen": "2026-12-04",
+"title": "Test Engineering Intern \u2013 EE Major (ANX0056)",
+"company": "AeroNex Systems",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497305620": {
+"first_seen": "2026-12-04",
+"title": "Product/Test Engineer Intern - ATD",
+"company": "Texas Instruments",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4498218999": {
+"first_seen": "2026-12-04",
+"title": "Student Research Assistant \u2013 Quantum Optics",
+"company": "Superlinear Computing",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495721684": {
+"first_seen": "2026-12-04",
+"title": "Summer Electrical Engineering Internship",
+"company": "Barber-Nichols",
 "desc": ""
 }
 }
