@@ -9508,7 +9508,7 @@
 },
 "https://www.linkedin.com/jobs/view/4473578169": {
 "first_seen": "2026-09-30",
-"title": "PMIC and Power Combo Bench Validation Intern",
+"title": "Preamp Validation Engineer Intern",
 "company": "STMicroelectronics",
 "desc": ""
 },
@@ -26998,7 +26998,7 @@
 },
 "https://sambanova.ai/sambanova-available-positions": {
 "first_seen": "2026-11-25",
-"title": "AI Performance Engineer Intern ",
+"title": "RTL Design Engineer Intern",
 "company": "SambaNova",
 "desc": ""
 },
@@ -28644,6 +28644,48 @@
 "first_seen": "2026-12-05",
 "title": "Test Engineering Summer Intern (May-Aug '27)",
 "company": "Skyworks",
+"desc": ""
+},
+"https://go.vansh.nyc/1SK": {
+"first_seen": "2026-12-05",
+"title": "Digital Firmware Engineer Intern",
+"company": "Tactile Medical",
+"desc": ""
+},
+"https://go.vansh.nyc/1SI": {
+"first_seen": "2026-12-05",
+"title": "Verification Engineer Intern",
+"company": "Ambiq",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/1d516ccd-a875-42a7-83ae-fc48acb96338": {
+"first_seen": "2026-12-05",
+"title": "Electrical Co-op",
+"company": "Amgen",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/66acaea9-6e61-4a59-bb64-f279595296d7": {
+"first_seen": "2026-12-05",
+"title": "Electrical Engineering Co-op",
+"company": "Samsara",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496148140": {
+"first_seen": "2026-12-05",
+"title": "Mixed-Signal and Analog Circuit Design Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA)",
+"company": "Teradyne",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496132835": {
+"first_seen": "2026-12-05",
+"title": "Analog Circuit Design Intern, Summer 2027 (Teradyne, Agoura Hills, CA)",
+"company": "Teradyne",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496140745": {
+"first_seen": "2026-12-05",
+"title": "Electrical Engineer Intern",
+"company": "Coherent Corp.",
 "desc": ""
 }
 }
