@@ -1,33 +1,8 @@
 # New postings — 2026-12-06
 
-24 new of 989 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
+0 new of 987 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
 
-| Rank | Term | Company | Role | Location | Posted | Link |
-|---|---|---|---|---|---|---|
-| B | coop-unspecified | Skyworks | Firmware Co-op | United States | 2026-11-24 | [apply](https://simplify.jobs/jobs/click/119db96f-72b5-430c-ab66-31ab464115ab) |
-| A | spring | Skyworks | Product Engineering Co-op | Irvine, CA, USA | 2026-11-23 | [apply](https://simplify.jobs/jobs/click/5c3db49d-491e-43b3-a425-d1c75196fd9a) |
-| A | spring | Skyworks | Product Engineer Co-op | Irvine, CA, USA | 2026-11-19 | [apply](https://simplify.jobs/jobs/click/52607a44-f391-4173-a57b-3f41287265c9) |
-| B | coop-unspecified | Skyworks | Product Engineer Co-op | San Jose, CA, USA | 2026-10-29 | [apply](https://simplify.jobs/jobs/click/179436de-fb7f-4559-bc11-83d9816e845c) |
-| B | coop-unspecified | Skyworks | RFIC Design Co-op | Thousand Oaks, CA, USA | 2026-10-28 | [apply](https://simplify.jobs/jobs/click/44b874ba-b5fb-4334-8a6f-5189e00cbb42) |
-| A | spring | Skyworks | Product Engineering Co-op | Cedar Rapids, IA, USA | 2026-10-05 | [apply](https://simplify.jobs/jobs/click/4b3da753-8cd1-4948-8840-ecfef6b93102) |
-| B | coop-unspecified | Skyworks | Agentic Mixed-Signal Verification Platform Co-op | United States | 2026-09-24 | [apply](https://simplify.jobs/jobs/click/72fdb581-dddf-4c7d-8c01-c670db763cb4) |
-| A | summer | Skyworks | Analog IC Design Co-op | Cedar Rapids, IA, USA | 2026-09-22 | [apply](https://simplify.jobs/jobs/click/434d58d4-8472-46f6-8d25-2b9b7952ce9d) |
-| B | coop-unspecified | Colgate-Palmolive | Packaging Engineer Intern/Co-op | Topeka, KS, USA | 2026-09-21 | [apply](https://simplify.jobs/jobs/click/6d0f800a-f2b1-4f40-b373-368be6d44c36) |
-| B | coop-unspecified | Skyworks | Product Test Engineer Co-op | United States | 2026-09-21 | [apply](https://simplify.jobs/jobs/click/1bf66123-b5cc-4e7a-bf00-983666df4088) |
-| A | spring | Skyworks | Electronic Design Automation Co-op | United States | 2026-09-21 | [apply](https://simplify.jobs/jobs/click/33d02041-0db7-424c-9628-6f1146eea25e) |
-| A | spring | Skyworks | RF Filter Design / BAW Development Co-op | Andover, MA, USA | 2026-09-15 | [apply](https://simplify.jobs/jobs/click/34d0fa81-5006-4ec9-8a33-cfbed41a37cd) |
-| B | coop-unspecified | Skyworks | Product/Test Engineering Co-op | Milpitas, CA, USA | 2026-09-14 | [apply](https://simplify.jobs/jobs/click/059b7ccd-48a8-4ea4-8211-92f979643e43) |
-| A | spring | Skyworks | Radio Frequency Validation Engineer Co-op | Cedar Rapids, IA, USA | 2026-08-25 | [apply](https://simplify.jobs/jobs/click/6229e215-d629-4958-bb23-857706b6affa) |
-| A | spring | Skyworks | RF Validation Engineer Co-op | United States | 2026-08-13 | [apply](https://simplify.jobs/jobs/click/07229748-4ac6-492b-a3a8-1e02af64312e) |
-| A | spring | Skyworks | Semiconductor Module Design Co-op | Irvine, CA, USA | 2026-08-12 | [apply](https://simplify.jobs/jobs/click/1fb418ad-a3f5-46e2-a656-bc2a9fa86cbc) |
-| B | coop-unspecified | Skyworks | Modeling Engineer Co-op |  | 2026-11-30 | [apply](https://simplify.jobs/jobs/click/20575e72-b731-498c-b543-3fc0b380bb88) |
-| B | coop-unspecified | Skyworks | Analog and RF Circuit Design Co-op |  | 2026-10-14 | [apply](https://simplify.jobs/jobs/click/0bccd60e-3f70-43dc-9a6f-c9f3d9742bdc) |
-| B | coop-unspecified | Skyworks | Product Failure Analysis Co-op |  | 2026-10-05 | [apply](https://simplify.jobs/jobs/click/707321b9-595b-4dfe-bc1c-481c6623d87b) |
-| B | coop-unspecified | Skyworks | PDK Development Co-op |  | 2026-09-24 | [apply](https://simplify.jobs/jobs/click/42f31031-454b-4590-9d4e-24f846232e11) |
-| A | spring | Skyworks | RF Module Design Co-op |  | 2026-08-25 | [apply](https://simplify.jobs/jobs/click/49f3c6ef-793c-4125-98d6-d64a64d17744) |
-| A | spring | Skyworks | Radio Frequency Validation Engineer Co-op |  | 2026-08-24 | [apply](https://simplify.jobs/jobs/click/47eba1f2-1df2-438c-bc6a-1c9b8fbb2d12) |
-| A | spring | Skyworks | RF Design Co-op |  | 2026-08-21 | [apply](https://simplify.jobs/jobs/click/30ef3ea3-00b6-4ef5-8925-ee2daadcd7ad) |
-| A | summer | Crosslinked | Analytical/Metrology Scientist Intern | Billerica, MA, USA | 2026-12-06 | [apply](https://www.linkedin.com/jobs/view/4497764694) |
+_nothing new today_
 
 ## All tracked
 
@@ -903,7 +878,6 @@
 | C | unspecified | Seagate | Recording Head Test Engineering Intern | Samut Prakan, THA,  | 2026-11-17 | [apply](https://seagatecareers.com/job/Recording-Head-Test-Engineering-Intern/14902-en_US) |
 | C | unspecified | Seagate | Test Development Intern |  | 2026-10-21 | [apply](https://seagatecareers.com/job/Test-Development-Intern/15430-en_US) |
 | C | unspecified | Seagate | Wafer Manufacturing Intern | Bloomington, MN, USA,  | 2026-10-30 | [apply](https://seagatecareers.com/job/Wafer-Manufacturing-Intern/15464-en_US) |
-| C | unspecified | Semtech | Test Engineering Intern | TWN - Remote | Posted 5 Days Ago | [apply](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/TWN---Remote/Test-Engineering-Intern_REQ3730) |
 | C | unspecified | SharkNinja | Firmware Engineering Intern, Advanced Development | Needham, MA | Nov 23 | [apply](https://go.vansh.nyc/1HJ?s=y) |
 | C | unspecified | Shield | Perception Software Engineering Intern, Hardware Test | Seattle, WA | Nov 05 | [apply](https://go.vansh.nyc/1Ou?s=y) |
 | C | unspecified | SiMa.ai | VLSI CAD and Design Methodologies Intern (AI2569) | San Jose, CA, USA | 2026-12-04 | [apply](https://www.linkedin.com/jobs/view/4498268731) |
@@ -930,7 +904,6 @@
 | C | unspecified | Skyworks | Characterization Engineering Intern | Greensboro, USA     | 2026-10-28 | [apply](https://careers.skyworksinc.com/job/Characterization-Engineering-Intern/78726-en_US) |
 | C | unspecified | Skyworks | Electrical Engineering Intern | Shenzen, GD, CHN     | 2026-10-15 | [apply](https://careers.skyworksinc.com/job/Electrical-Engineering-Intern/78680-en_US) |
 | C | unspecified | Skyworks | Physical Verification Intern | Greensboro, USA     | 2026-10-26 | [apply](https://careers.skyworksinc.com/job/Physical-Verification-Intern/78759-en_US) |
-| C | unspecified | Skyworks | Product Engineer Intern | Chelmsford, USA     | 2026-10-29 | [apply](https://careers.skyworksinc.com/job/Product-Engineer-Intern/78776-en_US) |
 | C | unspecified | Skyworks | Product Engineering Intern | Greensboro, USA     | 2026-10-28 | [apply](https://careers.skyworksinc.com/job/Product-Engineering-Intern/78778-en_US) |
 | C | unspecified | Skyworks | Product Engineering Intern | Hillsboro, USA     | 2026-10-28 | [apply](https://careers.skyworksinc.com/job/Product-Engineering-Intern/78779-en_US) |
 | C | unspecified | Skyworks | RF/Analog IC Design Intern | Fort Lauderdale, USA     | 2026-10-28 | [apply](https://careers.skyworksinc.com/job/RFAnalog-IC-Design-Intern/78750-en_US) |
@@ -941,7 +914,7 @@
 | C | unspecified | Skyworks | Test Characterization Engineer Intern | Richardson, USA     | 2026-11-02 | [apply](https://careers.skyworksinc.com/job/Test-Characterization-Engineer-Intern/78774-en_US) |
 | C | unspecified | Skyworks | Test Engineering Intern | Chelmsford, USA     | 2026-10-27 | [apply](https://careers.skyworksinc.com/job/Test-Engineering-Intern/78731-en_US) |
 | C | unspecified | Skyworks | Test Engineering Intern | Chandler, USA     | 2026-10-27 | [apply](https://careers.skyworksinc.com/job/Test-Engineering-Intern/78716-en_US) |
-| C | unspecified | Skyworks | Test Engineering Intern | Greensboro, USA     | 2026-10-27 | [apply](https://careers.skyworksinc.com/job/Test-Engineering-Intern/78712-en_US) |
+| C | unspecified | Skyworks | Test Engineering Intern | Greensboro, USA     | 2026-10-29 | [apply](https://careers.skyworksinc.com/job/Test-Engineering-Intern/79007-en_US) |
 | C | unspecified | Skyworks | Test Engineering Intern | Richardson, USA     | 2026-11-04 | [apply](https://careers.skyworksinc.com/job/Test-Engineering-Intern/79036-en_US) |
 | C | unspecified | TASI Measurement | Embedded Engineer Intern | Kent, WA | Nov 20 | [apply](https://go.vansh.nyc/1Fr?s=y) |
 | C | unspecified | TTM Technologies | Electrical Engineering Intern | Syracuse, NY, USA | 2026-12-05 | [apply](https://www.linkedin.com/jobs/view/4465304560) |
