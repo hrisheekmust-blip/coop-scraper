@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Product Engineering Co-op",
-"company": "Zopec Medical LLC",
+"title": "Internship, Power Electronics Engineer, Drive Inverter (Summer 2027)",
+"company": "Tesla",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -29130,6 +29130,18 @@
 "first_seen": "2026-12-06",
 "title": "2027 Summer Internship (US) - Electrical Engineer",
 "company": "Zebra Technologies",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4498005571": {
+"first_seen": "2026-12-07",
+"title": "Intern - YE-Electrical Failure Analysis Engineer",
+"company": "SonicJobs",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4498570181": {
+"first_seen": "2026-12-07",
+"title": "(Electrical Engineering) Intern - Univ/Co-Op Technical (Richland, WA)",
+"company": "Framatome North America",
 "desc": ""
 }
 }
