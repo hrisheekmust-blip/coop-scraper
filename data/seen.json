@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Internship, Power Electronics Engineer, Drive Inverter (Summer 2027)",
-"company": "Tesla",
+"title": "Electrical Engineering Co-op - Spring 2027",
+"company": "Jacobs",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -7415,13 +7415,13 @@
 "https://simplify.jobs/jobs/click/b8127d50-dc6f-46e2-9013-f37a1fa30d70": {
 "first_seen": "2026-09-24",
 "title": "Electrical Test Engineering Co-op",
-"company": "Keenfinity",
+"company": "Keenfinity Group",
 "desc": ""
 },
 "https://simplify.jobs/jobs/click/d4ea9c35-a002-45a1-9581-1b181489a5f6": {
 "first_seen": "2026-09-24",
 "title": "Embedded Firmware Engineer Co-op",
-"company": "Keenfinity",
+"company": "Keenfinity Group",
 "desc": ""
 },
 "https://simplify.jobs/jobs/click/2ba2a51b-ebd7-4d07-a9bf-4d901d1bd243": {
@@ -29190,6 +29190,90 @@
 "first_seen": "2026-12-08",
 "title": "Co-op, Research & Development",
 "company": "Thermo Fisher Scientific",
+"desc": ""
+},
+"https://go.vansh.nyc/1Uq": {
+"first_seen": "2026-12-08",
+"title": "RTL Design Intern",
+"company": "Marvell",
+"desc": ""
+},
+"https://go.vansh.nyc/1Uo": {
+"first_seen": "2026-12-08",
+"title": "Synthesis and STA Intern",
+"company": "Marvell",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/04e3e9c1-a676-4dea-bc69-9934be9b6eaa": {
+"first_seen": "2026-12-08",
+"title": "High frequency PA design Co-op",
+"company": "Skyworks",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499450567": {
+"first_seen": "2026-12-08",
+"title": "Platform Electrical Engineer Co-Op",
+"company": "Boston Dynamics",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499432470": {
+"first_seen": "2026-12-08",
+"title": "Analog Design Intern",
+"company": "Renesas Electronics",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4498653506": {
+"first_seen": "2026-12-08",
+"title": "2027 Summer/Fall Electrical Engineering Intern (R20853)",
+"company": "MKS Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4498651588": {
+"first_seen": "2026-12-08",
+"title": "2027 Summer Electrical Engineering Graduate Intern (R20503)",
+"company": "MKS Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496828108": {
+"first_seen": "2026-12-08",
+"title": "RTL Design Intern, BS - Summer 2027",
+"company": "Marvell Technology",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496807927": {
+"first_seen": "2026-12-08",
+"title": "Bell Labs Platform & ASIC Research Intern",
+"company": "Nokia",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496807998": {
+"first_seen": "2026-12-08",
+"title": "Synthesis and STA Intern, BS - Summer 2027",
+"company": "Marvell Technology",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499285569": {
+"first_seen": "2026-12-08",
+"title": "Hardware Intern",
+"company": "Komatsu",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499433757": {
+"first_seen": "2026-12-08",
+"title": "Test Engineering Summer/Fall Co-Op (June - Dec '27)",
+"company": "Skyworks Solutions, Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4498644233": {
+"first_seen": "2026-12-08",
+"title": "Power Electronics Engineering Internship",
+"company": "Karh",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499432716": {
+"first_seen": "2026-12-08",
+"title": "Product Engineering Summer/Fall Co-Op (Jun-Dec 2027)",
+"company": "Skyworks Solutions, Inc.",
 "desc": ""
 }
 }
