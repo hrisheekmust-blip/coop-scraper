@@ -26974,7 +26974,7 @@
 },
 "https://job-boards.greenhouse.io/queracomputinginc/jobs/5493521008": {
 "first_seen": "2026-11-24",
-"title": "Site Reliability Engineer Co-op",
+"title": "Control Systems & Site Reliability Engineering Co-op",
 "company": "QuEra",
 "desc": ""
 },
@@ -29406,6 +29406,60 @@
 "first_seen": "2026-12-08",
 "title": "AMS Digital Design Engineer Intern",
 "company": "Astera Labs",
+"desc": ""
+},
+"https://jobs.smartrecruiters.com/renesaselectronics/744000166023959": {
+"first_seen": "2026-12-08",
+"title": "Intern, Process Engineer",
+"company": "Renesas",
+"desc": ""
+},
+"https://jobs.smartrecruiters.com/renesaselectronics/744000166001572": {
+"first_seen": "2026-12-08",
+"title": "Mixed-Signal System Design Intern",
+"company": "Renesas",
+"desc": ""
+},
+"https://jobs.smartrecruiters.com/renesaselectronics/744000166001586": {
+"first_seen": "2026-12-08",
+"title": "Mixed-Signal System Design Intern",
+"company": "Renesas",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469543009": {
+"first_seen": "2026-12-08",
+"title": "Analog Summer Intern",
+"company": "Ambiq",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469896009": {
+"first_seen": "2026-12-08",
+"title": "Marketing Summer Intern",
+"company": "Ambiq",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469598009": {
+"first_seen": "2026-12-08",
+"title": "Physical Design Summer Intern",
+"company": "Ambiq",
+"desc": ""
+},
+"https://seagatecareers.com/job/Industrial-Engineering-Intern-%28Wafer-Operations-and-Technology-Planning%29/15562-en_US": {
+"first_seen": "2026-12-08",
+"title": "Industrial Engineering Intern (Wafer Operations and Technology Planning)",
+"company": "Seagate",
+"desc": ""
+},
+"https://seagatecareers.com/job/RF-Electromagnetic-Modeling-Internship-Summer-2027/15676-en_US": {
+"first_seen": "2026-12-08",
+"title": "RF / Electromagnetic Modeling Internship - Summer 2027",
+"company": "Seagate",
+"desc": ""
+},
+"https://jobs.thermofisher.com/global/en/job/R-01366614/sr-co-op-research-development": {
+"first_seen": "2026-12-08",
+"title": "Sr. Co-op, Research & Development",
+"company": "Thermo Fisher Scientific",
 "desc": ""
 }
 }
