@@ -4750,7 +4750,7 @@
 },
 "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010587": {
 "first_seen": "2026-09-18",
-"title": "Project Engineering Co-op - Spring 2027",
+"title": "Project Engineering Co-op - Spring, Summer & Fall 2027 Opportunities",
 "company": "Emerson",
 "desc": ""
 },
@@ -19528,7 +19528,7 @@
 },
 "https://www.zipline.com/open-roles/7985004003": {
 "first_seen": "2026-11-05",
-"title": "Launch & Scale Intern (Summer 2027)",
+"title": "Launch & Scale MBA Intern (Summer 2027)",
 "company": "Zipline",
 "desc": ""
 },
@@ -29148,6 +29148,48 @@
 "first_seen": "2026-12-07",
 "title": "Product Engineering Co-Op (Fall 2027)",
 "company": "Hendrickson",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/vardaspace/jobs/8222826003": {
+"first_seen": "2026-12-08",
+"title": "Supply Chain Internship - Summer 2027",
+"company": "Varda Space",
+"desc": ""
+},
+"https://careers.skyworksinc.com/job/Test-Engineering-SummerFall-Co-Op-%28June-Dec-&apos;27%29/79226-en_US": {
+"first_seen": "2026-12-08",
+"title": "Test Engineering Summer/Fall Co-Op (June - Dec '27)",
+"company": "Skyworks",
+"desc": ""
+},
+"https://careers.skyworksinc.com/job/Engineering-WinterSpring-Co-Op-%28Jan-June-&apos;27%29/79220-en_US": {
+"first_seen": "2026-12-08",
+"title": "Engineering Winter/Spring Co-Op  (Jan - June '27)",
+"company": "Skyworks",
+"desc": ""
+},
+"https://jobs.smartrecruiters.com/renesaselectronics/744000165841319": {
+"first_seen": "2026-12-08",
+"title": "Analog Design Intern",
+"company": "Renesas",
+"desc": ""
+},
+"https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619": {
+"first_seen": "2026-12-08",
+"title": "Optics Mfg Industrial Engineering Intern",
+"company": "Nokia",
+"desc": ""
+},
+"https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797": {
+"first_seen": "2026-12-08",
+"title": "Bell Labs Platform & ASIC Research Intern",
+"company": "Nokia",
+"desc": ""
+},
+"https://jobs.thermofisher.com/global/en/job/R-01366598/co-op-research-development": {
+"first_seen": "2026-12-08",
+"title": "Co-op, Research & Development",
+"company": "Thermo Fisher Scientific",
 "desc": ""
 }
 }
