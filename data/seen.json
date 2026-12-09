@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Electrical Engineering Co-op - Spring 2027",
-"company": "Jacobs",
+"title": "2027 Spring Co-Op, Surgical Development Engineer (Hardware/Electrical Engineering Focus)",
+"company": "Zimmer Biomet",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -29568,6 +29568,102 @@
 "first_seen": "2026-12-09",
 "title": "Structures Engineering Internship - Spring 2027",
 "company": "Varda Space",
+"desc": ""
+},
+"https://go.vansh.nyc/1Vv": {
+"first_seen": "2026-12-09",
+"title": "Physical Design Intern",
+"company": "Ambiq",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/bcd8fe66-ebf3-4099-a4fa-ffc9ac59f4ea": {
+"first_seen": "2026-12-09",
+"title": "Electrical Engineering Co-op",
+"company": "Shield AI",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/9c50a221-76ff-42b7-a5dc-0ed7ed014075": {
+"first_seen": "2026-12-09",
+"title": "Electrical Engineer Co-op",
+"company": "Boston Dynamics",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/67e7edae-7fe8-4790-9c44-d781f180100d": {
+"first_seen": "2026-12-09",
+"title": "Opto-Electronic Subsystem Co-op",
+"company": "Nokia",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/fb12822a-20d7-4fde-8c10-389c8a352ce6": {
+"first_seen": "2026-12-09",
+"title": "Electrical Engineering Co-op",
+"company": "Globus Medical",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/7d7e4aa2-aeb1-4779-a054-59604536f875": {
+"first_seen": "2026-12-09",
+"title": "Test Engineer Co-op",
+"company": "Nidec",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/65d8b973-5347-4a49-a397-efcce10867cb": {
+"first_seen": "2026-12-09",
+"title": "Product Engineering Co-op",
+"company": "Schneider Electric",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500009523": {
+"first_seen": "2026-12-09",
+"title": "Compute Electrical Engineer Co-Op",
+"company": "Boston Dynamics",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500222926": {
+"first_seen": "2026-12-09",
+"title": "Intern - Digital & Logic Design Engineer Spring Intern",
+"company": "Amentum",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497497403": {
+"first_seen": "2026-12-09",
+"title": "2027 Intern-DFT Engineer",
+"company": "MediaTek",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4498087712": {
+"first_seen": "2026-12-09",
+"title": "Global Operations Supplier Process Engineer Co-Op",
+"company": "Dell Technologies",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500091191": {
+"first_seen": "2026-12-09",
+"title": "Physical Design Summer Intern",
+"company": "Ambiq",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497496820": {
+"first_seen": "2026-12-09",
+"title": "Summer Internship - Electrical Engineer",
+"company": "Lux Aeterna",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499012709": {
+"first_seen": "2026-12-09",
+"title": "Electrical Engineering Intern",
+"company": "Banner Engineering",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500078250": {
+"first_seen": "2026-12-09",
+"title": "Electronics Engineer Intern",
+"company": "Frontgrade Technologies",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499891348": {
+"first_seen": "2026-12-09",
+"title": "Mixed-Signal System Design Intern",
+"company": "Renesas Electronics",
 "desc": ""
 }
 }
