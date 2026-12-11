@@ -14836,7 +14836,7 @@
 },
 "https://ursamajor.com/careers": {
 "first_seen": "2026-10-19",
-"title": "2027 Summer Ballistics Analyst Intern",
+"title": "2027 Summer Accounting Intern",
 "company": "Ursa Major",
 "desc": ""
 },
@@ -30048,6 +30048,156 @@
 "first_seen": "2026-12-11",
 "title": "Electrical Engineering Intern",
 "company": "RoboNex 88 Technologies",
+"desc": ""
+},
+"https://careers.skyworksinc.com/job/RF-Design-SummerFall-Co-Op/79201-en_US": {
+"first_seen": "2026-12-11",
+"title": "RF Design Summer/Fall Co-Op",
+"company": "Skyworks",
+"desc": ""
+},
+"https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217": {
+"first_seen": "2026-12-11",
+"title": "Optical Sensing Hardware Dev Co-Op",
+"company": "Nokia",
+"desc": ""
+},
+"https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065": {
+"first_seen": "2026-12-11",
+"title": "Photonic Integrated Circuits Test Coop",
+"company": "Nokia",
+"desc": ""
+},
+"https://go.vansh.nyc/1Yc": {
+"first_seen": "2026-12-11",
+"title": "Embedded Systems Engineer Intern, Wireless Product",
+"company": "Passive Logic",
+"desc": ""
+},
+"https://go.vansh.nyc/1XJ": {
+"first_seen": "2026-12-11",
+"title": "System Test Automation Engineer Intern",
+"company": "ViaSat",
+"desc": ""
+},
+"https://go.vansh.nyc/1XU": {
+"first_seen": "2026-12-11",
+"title": "Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo",
+"company": "Amazon",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/7eacedf3-ea21-4779-b2bf-e5ac2e1d5338": {
+"first_seen": "2026-12-11",
+"title": "Product Engineering Co-op",
+"company": "Skyworks",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/567ace4c-da7b-4e15-8cf4-b67ab2d839d4": {
+"first_seen": "2026-12-11",
+"title": "Instrumentation & Controls Engineer Intern Co-op",
+"company": "Nexus Engineering Group",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499166846": {
+"first_seen": "2026-12-11",
+"title": "Optical Sensing Hardware Dev Co-Op",
+"company": "Nokia",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500195052": {
+"first_seen": "2026-12-11",
+"title": "Electrical Engineering Co-op",
+"company": "Hologic, Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499148973": {
+"first_seen": "2026-12-11",
+"title": "Electrical Engineering Intern",
+"company": "Hadley Lane",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500133729": {
+"first_seen": "2026-12-11",
+"title": "Intern - R&D Electrical Engineer",
+"company": "Coloplast",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500848545": {
+"first_seen": "2026-12-11",
+"title": "Electrical Engineering Intern (Part Time, Spring 2027)",
+"company": "Legrand",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499184137": {
+"first_seen": "2026-12-11",
+"title": "Photonic Integrated Circuits Test Coop",
+"company": "Nokia",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501071140": {
+"first_seen": "2026-12-11",
+"title": "System Test Automation Engineer Intern",
+"company": "Viasat",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501343768": {
+"first_seen": "2026-12-11",
+"title": "Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo",
+"company": "Amazon",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501358144": {
+"first_seen": "2026-12-11",
+"title": "Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo",
+"company": "Amazon",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501303784": {
+"first_seen": "2026-12-11",
+"title": "Summer 2027 Intern - Physical Design Engineering",
+"company": "Sandisk",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4498369392": {
+"first_seen": "2026-12-11",
+"title": "FPGA Engineering Intern",
+"company": "AMETEK",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499794934": {
+"first_seen": "2026-12-11",
+"title": "Intern - Cryogenic Electronics",
+"company": "SLAC National Accelerator Laboratory",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499179080": {
+"first_seen": "2026-12-11",
+"title": "Digital Design Engineering Intern, Summer 2027, (Teradyne, North Reading, MA)",
+"company": "Teradyne",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500107393": {
+"first_seen": "2026-12-11",
+"title": "Strategic Student Program: Software Development Intern (Summer 2027; EDA)",
+"company": "Siemens EDA (Siemens Digital Industries Software)",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500100470": {
+"first_seen": "2026-12-11",
+"title": "Strategic Student Program: Software Development Intern (Summer 2027; EDA HAV)",
+"company": "Siemens EDA (Siemens Digital Industries Software)",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501359130": {
+"first_seen": "2026-12-11",
+"title": "Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo",
+"company": "Amazon",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500460718": {
+"first_seen": "2026-12-11",
+"title": "RISC-V Processing Summer Internship (May-Aug '27)",
+"company": "Skyworks Solutions, Inc.",
 "desc": ""
 }
 }
