@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "2027 Spring Co-Op, Surgical Development Engineer (Hardware/Electrical Engineering Focus)",
-"company": "Zimmer Biomet",
+"title": "Electrical Engineering Co-op",
+"company": "Hologic",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -29926,7 +29926,7 @@
 },
 "https://www.linkedin.com/jobs/view/4500493140": {
 "first_seen": "2026-12-10",
-"title": "Intern, EGSE (Electrical Ground Support Equipment) Engineer",
+"title": "Intern, EGSE (Electrical Ground Support Equipment) Engineering",
 "company": "Intuitive Machines",
 "desc": ""
 },
@@ -30198,6 +30198,84 @@
 "first_seen": "2026-12-11",
 "title": "RISC-V Processing Summer Internship (May-Aug '27)",
 "company": "Skyworks Solutions, Inc.",
+"desc": ""
+},
+"https://go.vansh.nyc/1YF": {
+"first_seen": "2026-12-12",
+"title": "GPU-Accelerated Design Analysis & Verification Intern",
+"company": "Synopsys",
+"desc": ""
+},
+"https://go.vansh.nyc/1Yt": {
+"first_seen": "2026-12-12",
+"title": "SOC AI Cybersecurity Intern",
+"company": "SAIC",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501537179": {
+"first_seen": "2026-12-12",
+"title": "RF Design Summer/Fall Co-Op",
+"company": "Skyworks Solutions, Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501522839": {
+"first_seen": "2026-12-12",
+"title": "RFIC Design | 6-month Summer/Fall Co-op (June '27 - Dec '27)",
+"company": "Skyworks Solutions, Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500143292": {
+"first_seen": "2026-12-12",
+"title": "Intern - Design Engineer",
+"company": "Micron Technology",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501343559": {
+"first_seen": "2026-12-12",
+"title": "Summer 2027: Hardware-Assisted Verification & Agentic AI Intern",
+"company": "Synopsys Inc",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501508804": {
+"first_seen": "2026-12-12",
+"title": "Test Engineering Intern \u2013 EE Major (CLY0055)",
+"company": "Clyvra",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499523205": {
+"first_seen": "2026-12-12",
+"title": "Optical Engineer Intern",
+"company": "Molex",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501064805": {
+"first_seen": "2026-12-12",
+"title": "Silicon Photonics Engineering Intern (Summer 2027)",
+"company": "Tektronix",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501039654": {
+"first_seen": "2026-12-12",
+"title": "Metrology Intern",
+"company": "Diamond Foundry",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4491729308": {
+"first_seen": "2026-12-12",
+"title": "Internship - Optical Engineering, Non Product Metrology",
+"company": "ASML",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500518856": {
+"first_seen": "2026-12-12",
+"title": "Electrical Engineering Intern",
+"company": "Atoms",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500154032": {
+"first_seen": "2026-12-12",
+"title": "Intern - DRAM Product Engineer",
+"company": "Micron Technology",
 "desc": ""
 }
 }
