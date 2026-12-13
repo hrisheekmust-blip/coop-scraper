@@ -612,7 +612,7 @@
 "company": "Ahlstrom",
 "role": "Maintenance Electrical Engineering Co-op",
 "link": "https://www.linkedin.com/jobs/view/4457995391",
-"attempted": 1795392935,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4457995391",
 "portal": "linkedin",
 "fields": null,
@@ -5854,7 +5854,7 @@
 "company": "Hermeus",
 "role": "Environmental, Health, and Safety (EHS) Intern - 2027",
 "link": "https://jobs.lever.co/hermeus/7a0408e7-700c-4206-85d6-62f71f625652",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.lever.co/hermeus/7a0408e7-700c-4206-85d6-62f71f625652/apply",
 "portal": "lever",
 "fields": [
@@ -6423,14 +6423,14 @@
 }
 ],
 "error": "",
-"fetched": "2026-12-05T02:01Z",
+"fetched": "2026-12-13T02:43Z",
 "closed": false
 },
 "195882dc93ad64e6": {
 "company": "Hermeus",
 "role": "Flight Operations & Airworthiness Engineering Intern - Spring/Summer/Fall 2027",
 "link": "https://jobs.lever.co/hermeus/944918b0-17ca-46ec-9413-5acd7086addf",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.lever.co/hermeus/944918b0-17ca-46ec-9413-5acd7086addf/apply",
 "portal": "lever",
 "fields": [
@@ -6999,7 +6999,7 @@
 }
 ],
 "error": "",
-"fetched": "2026-12-05T02:01Z",
+"fetched": "2026-12-13T02:43Z",
 "closed": false
 },
 "ef1cfe38495c4f52": {
@@ -22737,7 +22737,7 @@
 "company": "Zipline",
 "role": "System Test Automation Intern (Spring 2027)",
 "link": "https://www.zipline.com/open-roles/7893946003?gh_jid=7893946003",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/flyzipline/jobs/7893946003",
 "portal": "greenhouse",
 "error": "",
@@ -22962,7 +22962,7 @@
 "eeo": true
 }
 ],
-"fetched": "2026-12-05T02:01Z",
+"fetched": "2026-12-13T02:43Z",
 "closed": false
 },
 "4b7fffec1cac39e2": {
@@ -24412,7 +24412,7 @@
 "company": "SpaceX",
 "role": "Spring 2027 Silicon Engineering Internship/Co-op",
 "link": "https://boards.greenhouse.io/spacex/jobs/8636134002?gh_jid=8636134002",
-"attempted": 1796498068,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/spacex/jobs/8636134002",
 "portal": "greenhouse",
 "fields": [
@@ -24989,7 +24989,7 @@
 }
 ],
 "error": "",
-"fetched": "2026-12-05T19:14Z",
+"fetched": "2026-12-13T02:43Z",
 "closed": false
 },
 "7e2d549bec2b2370": {
@@ -31332,7 +31332,7 @@
 "company": "Emerson",
 "role": "Project Engineering Co-op - Spring, Summer & Fall 2027 Opportunities",
 "link": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010587",
-"attempted": 1796801953,
+"attempted": 1797129782,
 "apply_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010587",
 "portal": "oracle",
 "fields": null,
@@ -33142,7 +33142,7 @@
 "company": "Formlabs",
 "role": "Manufacturing Engineering Intern (Winter/Spring 2027)",
 "link": "https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817",
-"attempted": 1797128902,
+"attempted": 1797129782,
 "apply_url": "https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -33444,7 +33444,7 @@
 "company": "SpaceX",
 "role": "Spring 2027 Engineering Internship/Co-op",
 "link": "https://boards.greenhouse.io/spacex/jobs/8616338002?gh_jid=8616338002",
-"attempted": 1796498068,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/spacex/jobs/8616338002",
 "portal": "greenhouse",
 "fields": [
@@ -33914,14 +33914,14 @@
 }
 ],
 "error": "",
-"fetched": "2026-12-05T19:14Z",
+"fetched": "2026-12-13T02:43Z",
 "closed": false
 },
 "e4cf2e5127c657f9": {
 "company": "SpaceX",
 "role": "Spring 2027 Graduate Engineer Internship/Co-op",
 "link": "https://boards.greenhouse.io/spacex/jobs/8621749002?gh_jid=8621749002",
-"attempted": 1796498068,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/spacex/jobs/8621749002",
 "portal": "greenhouse",
 "fields": [
@@ -34452,7 +34452,7 @@
 }
 ],
 "error": "",
-"fetched": "2026-12-05T19:14Z",
+"fetched": "2026-12-13T02:43Z",
 "closed": false
 },
 "14dab9d0f3ed5685": {
@@ -36098,7 +36098,7 @@
 "company": "Varda Space",
 "role": "Manufacturing Engineering Internship - Spring 2027",
 "link": "https://job-boards.greenhouse.io/vardaspace/jobs/7824767003",
-"attempted": 1796498068,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/vardaspace/jobs/7824767003",
 "portal": "greenhouse",
 "fields": [
@@ -36257,7 +36257,7 @@
 }
 ],
 "error": "",
-"fetched": "2026-12-05T19:14Z",
+"fetched": "2026-12-13T02:43Z",
 "closed": false
 },
 "6aa6988c233c9cee": {
@@ -36579,7 +36579,7 @@
 "company": "Varda Space",
 "role": "Site Reliability Internship - Spring 2027",
 "link": "https://job-boards.greenhouse.io/vardaspace/jobs/7824814003",
-"attempted": 1796498068,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/vardaspace/jobs/7824814003",
 "portal": "greenhouse",
 "fields": [
@@ -36738,7 +36738,7 @@
 }
 ],
 "error": "",
-"fetched": "2026-12-05T19:14Z",
+"fetched": "2026-12-13T02:43Z",
 "closed": false
 },
 "6fecc2825ad66e87": {
@@ -37077,7 +37077,7 @@
 "company": "Varda Space",
 "role": "Vehicle Integration & Test Internship - Spring 2027",
 "link": "https://job-boards.greenhouse.io/vardaspace/jobs/7824772003",
-"attempted": 1796498068,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/vardaspace/jobs/7824772003",
 "portal": "greenhouse",
 "fields": [
@@ -37236,7 +37236,7 @@
 }
 ],
 "error": "",
-"fetched": "2026-12-05T19:14Z",
+"fetched": "2026-12-13T02:43Z",
 "closed": false
 },
 "b726cb2366886301": {
@@ -38818,7 +38818,7 @@
 "company": "General Dynamics Mission Systems",
 "role": "Intern Engineer - (Co-Op)",
 "link": "https://careers-gdms.icims.com/jobs/73842/intern-engineer---%28co-op%29/job",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://careers-gdms.icims.com/jobs/73842/intern-engineer---%28co-op%29/job",
 "portal": "icims",
 "fields": null,
@@ -38858,7 +38858,7 @@
 "company": "Thermo Fisher Scientific",
 "role": "Manufacturing Engineering Co-op",
 "link": "https://jobs.thermofisher.com/global/en/job/R-01366628/manufacturing-engineering-co-op",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://jobs.thermofisher.com/global/en/job/R-01366628/manufacturing-engineering-co-op",
 "portal": "other",
 "fields": null,
@@ -40667,7 +40667,7 @@
 "company": "Quantinuum",
 "role": "Photonic Integrated Circuit Design Intern",
 "link": "https://simplify.jobs/jobs/click/7c5b5c68-c8bb-439a-8e46-f121d04eec2a",
-"attempted": 1797128902,
+"attempted": 1797129782,
 "apply_url": "https://jobs.eu.lever.co/quantinuum/ef4b4db2-4ce1-47f5-bfd1-12dfc8a90107/apply?lever-source=Simplify",
 "portal": "lever",
 "error": "ValueError: no company/id in url",
@@ -53509,7 +53509,7 @@
 "company": "Thermo Fisher Scientific",
 "role": "Development Engineering Co-Op",
 "link": "https://jobs.thermofisher.com/global/en/job/R-01368185/development-engineering-co-op",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://jobs.thermofisher.com/global/en/job/R-01368185/development-engineering-co-op",
 "portal": "other",
 "fields": null,
@@ -53519,7 +53519,7 @@
 "company": "Thermo Fisher Scientific",
 "role": "Industrial Engineering Co-op",
 "link": "https://jobs.thermofisher.com/global/en/job/R-01366625/industrial-engineering-co-op",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://jobs.thermofisher.com/global/en/job/R-01366625/industrial-engineering-co-op",
 "portal": "other",
 "fields": null,
@@ -53529,7 +53529,7 @@
 "company": "Thermo Fisher Scientific",
 "role": "Packaging Engineering Co-op",
 "link": "https://jobs.thermofisher.com/global/en/job/R-01366624/packaging-engineering-co-op",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://jobs.thermofisher.com/global/en/job/R-01366624/packaging-engineering-co-op",
 "portal": "other",
 "fields": null,
@@ -53539,7 +53539,7 @@
 "company": "Amazon",
 "role": "Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027",
 "link": "https://www.amazon.jobs/en/jobs/10536817/industrial-development-engineer-intern-co-op-robotics-2027",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://www.amazon.jobs/en/jobs/10536817/industrial-development-engineer-intern-co-op-robotics-2027",
 "portal": "amazon",
 "fields": null,
@@ -53794,7 +53794,7 @@
 "company": "Marvell",
 "role": "Advanced Packaging & Physical Integration Intern",
 "link": "https://simplify.jobs/jobs/click/c19ad514-a4fd-4e47-a2ae-ab57347804ad",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Advanced-Packaging---Physical-Integration_2604413?utm_source=Simplify",
 "portal": "workday",
 "fields": null,
@@ -53804,7 +53804,7 @@
 "company": "Marvell",
 "role": "Architecture, DSP & Systems Intern",
 "link": "https://simplify.jobs/jobs/click/b993dfd1-18f6-4fe1-97b4-b37792dd18ae",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---Architecture--DSP---Systems-Architecture_2604415?utm_source=Simplify",
 "portal": "workday",
 "fields": null,
@@ -53814,7 +53814,7 @@
 "company": "Marvell",
 "role": "Ph.D. Intern",
 "link": "https://simplify.jobs/jobs/click/9c3c759c-4a1c-4b6f-8f1c-51e5c4fdb90d",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/PhD-Intern---AI-ML---Design-Automation_2604412?utm_source=Simplify",
 "portal": "workday",
 "fields": null,
@@ -53824,7 +53824,7 @@
 "company": "Thermo Fisher Scientific",
 "role": "Engineering Co-Op",
 "link": "https://jobs.thermofisher.com/global/en/job/R-01366580/engineering-co-op",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://jobs.thermofisher.com/global/en/job/R-01366580/engineering-co-op",
 "portal": "other",
 "fields": null,
@@ -55892,7 +55892,7 @@
 "company": "Zipline",
 "role": "Flight Test Engineer Intern (Spring 2027)",
 "link": "https://www.zipline.com/open-roles/7999929003?gh_jid=7999929003",
-"attempted": 1796498068,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/flyzipline/jobs/7999929003",
 "portal": "greenhouse",
 "fields": [
@@ -56117,7 +56117,7 @@
 }
 ],
 "error": "",
-"fetched": "2026-12-05T19:14Z",
+"fetched": "2026-12-13T02:43Z",
 "closed": false
 },
 "12e2fa555ddce11d": {
@@ -57459,7 +57459,7 @@
 "company": "Micron Technology",
 "role": "Design Engineer Intern",
 "link": "https://simplify.jobs/jobs/click/5ab50af0-6624-45da-94e7-9d8f26ad8a17",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/Intern---Design-Engineer--HBM_JR111814?utm_source=Simplify",
 "portal": "workday",
 "fields": null,
@@ -58154,7 +58154,7 @@
 "company": "Astranis",
 "role": "Flight Software Intern (Winter 2027)",
 "link": "https://job-boards.greenhouse.io/astranis/jobs/4704595006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/astranis/jobs/4704595006",
 "portal": "greenhouse",
 "fields": [
@@ -58320,7 +58320,7 @@
 }
 ],
 "error": "",
-"fetched": "2026-12-05T02:01Z",
+"fetched": "2026-12-13T02:43Z",
 "closed": false
 },
 "8f60b4f2dbe8a67c": {
@@ -58499,7 +58499,7 @@
 "company": "Hermeus",
 "role": "Propulsion Test Engineering Intern - Summer/Fall 2027",
 "link": "https://jobs.lever.co/hermeus/d2651ecb-9aab-4d84-8e69-cbcf7cece28d",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.lever.co/hermeus/d2651ecb-9aab-4d84-8e69-cbcf7cece28d/apply",
 "portal": "lever",
 "fields": [
@@ -59056,7 +59056,7 @@
 }
 ],
 "error": "",
-"fetched": "2026-12-05T02:01Z",
+"fetched": "2026-12-13T02:43Z",
 "closed": false
 },
 "733650043339efc3": {
@@ -59376,7 +59376,7 @@
 "company": "Astranis",
 "role": "Power Electronics Intern (Winter 2027)",
 "link": "https://job-boards.greenhouse.io/astranis/jobs/4706427006",
-"attempted": 1796498068,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/astranis/jobs/4706427006",
 "portal": "greenhouse",
 "fields": [
@@ -59536,14 +59536,14 @@
 }
 ],
 "error": "",
-"fetched": "2026-12-05T19:14Z",
+"fetched": "2026-12-13T02:43Z",
 "closed": false
 },
 "b781e646b0d8c1b6": {
 "company": "Astranis",
 "role": "Antenna Intern (Winter 2027)",
 "link": "https://job-boards.greenhouse.io/astranis/jobs/4704284006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/astranis/jobs/4704284006",
 "portal": "greenhouse",
 "fields": [
@@ -59721,14 +59721,14 @@
 }
 ],
 "error": "",
-"fetched": "2026-12-05T02:01Z",
+"fetched": "2026-12-13T02:43Z",
 "closed": false
 },
 "03d8a2b50664b83a": {
 "company": "Astranis",
 "role": "Avionics Intern (Winter 2027)",
 "link": "https://job-boards.greenhouse.io/astranis/jobs/4706025006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/astranis/jobs/4706025006",
 "portal": "greenhouse",
 "fields": [
@@ -59897,7 +59897,7 @@
 }
 ],
 "error": "",
-"fetched": "2026-12-05T02:01Z",
+"fetched": "2026-12-13T02:43Z",
 "closed": false
 },
 "9f1035270bb6f1f9": {
@@ -64800,7 +64800,7 @@
 "company": "Etched",
 "role": "Chip Simulation Software Intern",
 "link": "https://www.linkedin.com/jobs/view/4416984825",
-"attempted": 1795500772,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4416984825",
 "portal": "linkedin",
 "fields": null,
@@ -66705,7 +66705,7 @@
 "company": "Skyworks",
 "role": "Power Amplifier Design Co-Op (June-December 20270",
 "link": "https://careers.skyworksinc.com/job/Power-Amplifier-Design-Co-Op-%28June-December-20270/78466-en_US",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://careers.skyworksinc.com/job/Power-Amplifier-Design-Co-Op-%28June-December-20270/78466-en_US",
 "portal": "other",
 "fields": null,
@@ -66916,7 +66916,7 @@
 "company": "Hermeus",
 "role": "Flight Software Engineering Intern (Simulation/Hardware-In-The-Loop) - Spring & Summer 2027",
 "link": "https://jobs.lever.co/hermeus/78008094-ca81-4a0c-9a18-93b30f932acd",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.lever.co/hermeus/78008094-ca81-4a0c-9a18-93b30f932acd/apply",
 "portal": "lever",
 "fields": [
@@ -67486,7 +67486,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "4a235d2c4e923469": {
 "company": "AMETEK TMC",
@@ -68809,7 +68809,7 @@
 "company": "Hermeus",
 "role": "Loads & Dynamics Engineering Intern - Summer 2027",
 "link": "https://jobs.lever.co/hermeus/29c10a11-aa02-4d64-83d0-00001cbd3ac0",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.lever.co/hermeus/29c10a11-aa02-4d64-83d0-00001cbd3ac0/apply",
 "portal": "lever",
 "fields": [
@@ -69367,7 +69367,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "ec102b89e4c0b8e7": {
 "company": "onsemi",
@@ -74918,7 +74918,7 @@
 "company": "Figure AI",
 "role": "Special Projects Intern [Winter 2027]",
 "link": "https://job-boards.greenhouse.io/figureai/jobs/4694889006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/figureai/jobs/4694889006",
 "portal": "greenhouse",
 "fields": [
@@ -75023,7 +75023,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "9cd85967ead6527e": {
 "company": "RTX",
@@ -75059,7 +75059,7 @@
 "company": "Figure AI",
 "role": "Firmware Engineering Intern [Winter 2027]",
 "link": "https://job-boards.greenhouse.io/figureai/jobs/4601309006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/figureai/jobs/4601309006",
 "portal": "greenhouse",
 "fields": [
@@ -75126,13 +75126,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "6a0a9f80ff3396ae": {
 "company": "Figure AI",
 "role": "Validation Engineering Intern [Winter 2027]",
 "link": "https://job-boards.greenhouse.io/figureai/jobs/4606072006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/figureai/jobs/4606072006",
 "portal": "greenhouse",
 "fields": [
@@ -75199,13 +75199,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "9b2693d433d931fd": {
 "company": "Figure AI",
 "role": "Commercial Operations Intern [Winter 2027]",
 "link": "https://job-boards.greenhouse.io/figureai/jobs/4719591006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/figureai/jobs/4719591006",
 "portal": "greenhouse",
 "fields": [
@@ -75310,13 +75310,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "608a438d0910a450": {
 "company": "Figure AI",
 "role": "Mechanical Engineer Intern [Winter 2027]",
 "link": "https://job-boards.greenhouse.io/figureai/jobs/4303098006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/figureai/jobs/4303098006",
 "portal": "greenhouse",
 "fields": [
@@ -75389,7 +75389,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "a3d4ce43191df6d5": {
 "company": "Figure AI",
@@ -75656,7 +75656,7 @@
 "company": "GPD Group",
 "role": "Electrical Engineering Co-op: Power",
 "link": "https://www.linkedin.com/jobs/view/4466102519",
-"attempted": 1795221110,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4466102519",
 "portal": "linkedin",
 "fields": null,
@@ -76283,7 +76283,7 @@
 "company": "Anduril Industries",
 "role": "Winter 2027 Electrical Engineer Co-op",
 "link": "https://www.linkedin.com/jobs/view/4467907026",
-"attempted": 1797017210,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4467907026",
 "portal": "linkedin",
 "fields": null,
@@ -76294,7 +76294,7 @@
 "company": "CMTA, Inc.",
 "role": "Electrical Engineer Intern/Co-op Spring 2027 (multiple locations)",
 "link": "https://www.linkedin.com/jobs/view/4467907290",
-"attempted": 1797017210,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4467907290",
 "portal": "linkedin",
 "fields": null,
@@ -78271,7 +78271,7 @@
 "company": "Meta",
 "role": "ASIC Engineer Intern, Architecture",
 "link": "https://www.linkedin.com/jobs/view/4475618187",
-"attempted": 1795503783,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4475618187",
 "portal": "linkedin",
 "fields": null,
@@ -78764,7 +78764,7 @@
 "company": "Rocket Lab",
 "role": "Ground Systems Engineering Intern Spring 2027",
 "link": "https://job-boards.greenhouse.io/rocketlab/jobs/8007204003",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/rocketlab/jobs/8007204003",
 "portal": "greenhouse",
 "fields": [
@@ -79209,7 +79209,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "ab835ce071e354d5": {
 "company": "Nokia",
@@ -81630,7 +81630,7 @@
 "company": "Navitas Semiconductor",
 "role": "Manager - Student Life & Wellbeing ",
 "link": "https://jobs.smartrecruiters.com/navitas/6000000001482881",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://jobs.smartrecruiters.com/navitas/6000000001482881",
 "portal": "smartrecruiters",
 "fields": null,
@@ -82769,7 +82769,7 @@
 "company": "Figure AI",
 "role": "Embedded Software Engineering Intern [Winter 2027]",
 "link": "https://job-boards.greenhouse.io/figureai/jobs/4722086006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/figureai/jobs/4722086006",
 "portal": "greenhouse",
 "fields": [
@@ -82874,7 +82874,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "99ef7297a7f75a8c": {
 "company": "MACOM",
@@ -87486,7 +87486,7 @@
 "company": "Amazon",
 "role": "System Development Engineer Intern/Co-op, ROBOTICS -  2027",
 "link": "https://www.amazon.jobs/en/jobs/10587087/system-development-engineer-intern-co-op-robotics-2027",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://www.amazon.jobs/en/jobs/10587087/system-development-engineer-intern-co-op-robotics-2027",
 "portal": "amazon",
 "fields": null,
@@ -94409,7 +94409,7 @@
 "company": "Pennsylvania State University",
 "role": "Electrical Engineer Student Intern",
 "link": "https://simplify.jobs/jobs/click/288d9982-559a-41a3-8b33-682b4f1561a6",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time--Student--Electrical-Engineering-Lab-Assistants-Graders_REQ_0000072843-1?utm_source=Simplify",
 "portal": "workday",
 "fields": null,
@@ -94430,7 +94430,7 @@
 "company": "Skydio",
 "role": "Embedded Software Engineer Intern - Winter 2027",
 "link": "https://jobs.ashbyhq.com/skydio/d79ccbaa-2901-4303-bd90-675db7802366",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/skydio/d79ccbaa-2901-4303-bd90-675db7802366/application",
 "portal": "ashby",
 "fields": [
@@ -94496,7 +94496,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "b531c0dfa83c18a3": {
 "company": "Intel",
@@ -94522,7 +94522,7 @@
 "company": "Figure AI",
 "role": "Developer Productivity Intern [Winter 2027]",
 "link": "https://job-boards.greenhouse.io/figureai/jobs/4724521006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/figureai/jobs/4724521006",
 "portal": "greenhouse",
 "fields": [
@@ -94589,7 +94589,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "a24a88e60201a86e": {
 "company": "Intel",
@@ -98676,7 +98676,7 @@
 "company": "Skyworks",
 "role": "Test Engineering Intern",
 "link": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78746-en_US",
-"attempted": 1796962719,
+"attempted": 1797129782,
 "apply_url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78746-en_US",
 "portal": "other",
 "fields": null,
@@ -98943,7 +98943,7 @@
 "company": "Spectral AI",
 "role": "Hardware Engineering Intern",
 "link": "https://www.linkedin.com/jobs/view/4482571212",
-"attempted": 1795316789,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4482571212",
 "portal": "linkedin",
 "fields": null,
@@ -100052,7 +100052,7 @@
 "company": "Astranis",
 "role": "Procurement Intern (Winter 2027)",
 "link": "https://job-boards.greenhouse.io/astranis/jobs/4725805006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/astranis/jobs/4725805006",
 "portal": "greenhouse",
 "fields": [
@@ -100210,7 +100210,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "eb85473e79da46aa": {
 "company": "Rocket Lab",
@@ -103220,7 +103220,7 @@
 "company": "Tenstorrent",
 "role": "Hardware Intern",
 "link": "https://simplify.jobs/jobs/click/7482de07-822e-4441-b97e-1d36e1c60853",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/tenstorrentuniversity/jobs/5256691007",
 "portal": "greenhouse",
 "fields": [
@@ -103506,7 +103506,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "21d8ce13234c0624": {
 "company": "Eaton",
@@ -103594,7 +103594,7 @@
 "company": "Skydio",
 "role": "Product Design Engineer Intern ",
 "link": "https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f/application",
 "portal": "ashby",
 "fields": [
@@ -103665,13 +103665,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "7cc0c733ee75451e": {
 "company": "Saronic",
 "role": "Enterprise Technology Intern - AI and Automation (Summer 2027)",
 "link": "https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1/application",
 "portal": "ashby",
 "fields": [
@@ -103820,7 +103820,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "17b1701c0a691aa3": {
 "company": "Wabtec",
@@ -103963,7 +103963,7 @@
 "company": "Odys Aviation",
 "role": "Robotics & Embedded Systems Intern",
 "link": "https://go.vansh.nyc/1ev?s=y",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://go.vansh.nyc/1ev?s=y",
 "portal": "other",
 "fields": null,
@@ -112932,7 +112932,7 @@
 "company": "Formlabs",
 "role": "Hardware Systems Integration Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
-"attempted": 1797128902,
+"attempted": 1797129782,
 "apply_url": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -113783,7 +113783,7 @@
 "company": "Rocket Lab",
 "role": "Electrical Engineering Intern Summer 2027",
 "link": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/rocketlab/jobs/7990683003",
 "portal": "greenhouse",
 "fields": [
@@ -114266,13 +114266,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "76ec12e2eba8c2d4": {
 "company": "Rocket Lab",
 "role": "Electrical Engineering Intern Summer 2027",
 "link": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/rocketlab/jobs/7998598003",
 "portal": "greenhouse",
 "fields": [
@@ -114755,7 +114755,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "1e408fad58f9cca1": {
 "company": "Rocket Lab",
@@ -116821,7 +116821,7 @@
 "company": "Astranis",
 "role": "Assembly, Integration, and Test Intern (Summer 2027)",
 "link": "https://job-boards.greenhouse.io/astranis/jobs/4704761006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/astranis/jobs/4704761006",
 "portal": "greenhouse",
 "fields": [
@@ -116982,13 +116982,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "f80f6b1accaa6bd3": {
 "company": "Astranis",
 "role": "Automation & Controls Engineering Intern (Summer 2027)",
 "link": "https://job-boards.greenhouse.io/astranis/jobs/4718206006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/astranis/jobs/4718206006",
 "portal": "greenhouse",
 "fields": [
@@ -117167,13 +117167,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "8d4f4a3fee933bc2": {
 "company": "Astranis",
 "role": "Avionics Intern (Summer 2027)",
 "link": "https://job-boards.greenhouse.io/astranis/jobs/4706024006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/astranis/jobs/4706024006",
 "portal": "greenhouse",
 "fields": [
@@ -117343,13 +117343,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "f60c5b4ae9a27843": {
 "company": "Astranis",
 "role": "Flight Software Intern (Summer 2027)",
 "link": "https://job-boards.greenhouse.io/astranis/jobs/4704598006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/astranis/jobs/4704598006",
 "portal": "greenhouse",
 "fields": [
@@ -117516,7 +117516,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "590b08a93fb70a00": {
 "company": "Astranis",
@@ -117701,7 +117701,7 @@
 "company": "Astranis",
 "role": "Harness Design Engineer Intern (Summer 2027)",
 "link": "https://job-boards.greenhouse.io/astranis/jobs/4704779006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/astranis/jobs/4704779006",
 "portal": "greenhouse",
 "fields": [
@@ -117871,13 +117871,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "74b408c7538dfd7a": {
 "company": "Astranis",
 "role": "Harness Manufacturing Intern (Summer 2027)",
 "link": "https://job-boards.greenhouse.io/astranis/jobs/4705255006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/astranis/jobs/4705255006",
 "portal": "greenhouse",
 "fields": [
@@ -118056,7 +118056,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "609460463f3b2bf1": {
 "company": "Astranis",
@@ -118602,7 +118602,7 @@
 "company": "Astranis",
 "role": "Propulsion Manufacturing Intern (Summer 2027)",
 "link": "https://job-boards.greenhouse.io/astranis/jobs/4705648006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/astranis/jobs/4705648006",
 "portal": "greenhouse",
 "fields": [
@@ -118763,13 +118763,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "ec441926cae7f0a2": {
 "company": "Astranis",
 "role": "Propulsion Test Intern (Summer 2027)",
 "link": "https://job-boards.greenhouse.io/astranis/jobs/4705640006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/astranis/jobs/4705640006",
 "portal": "greenhouse",
 "fields": [
@@ -118930,13 +118930,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "a8e02ac0a2bd876d": {
 "company": "Astranis",
 "role": "Software Engineer - Enterprise Systems Intern (Summer 2027)",
 "link": "https://job-boards.greenhouse.io/astranis/jobs/4705610006",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/astranis/jobs/4705610006",
 "portal": "greenhouse",
 "fields": [
@@ -119115,7 +119115,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "860ce3927bf9df79": {
 "company": "Astranis",
@@ -122773,7 +122773,7 @@
 "company": "Zipline",
 "role": "Commercial Marketplace Strategy and Operations Intern (Summer 2027)",
 "link": "https://www.zipline.com/open-roles/7985002003?gh_jid=7985002003",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/flyzipline/jobs/7985002003",
 "portal": "greenhouse",
 "fields": [
@@ -123011,7 +123011,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "7491371464df4cc9": {
 "company": "Zipline",
@@ -123272,7 +123272,7 @@
 "company": "Zipline",
 "role": "Community Engagement Intern (Summer 2027)",
 "link": "https://www.zipline.com/open-roles/7868195003?gh_jid=7868195003",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/flyzipline/jobs/7868195003",
 "portal": "greenhouse",
 "fields": [
@@ -123509,7 +123509,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "c4b332c5b6db9e59": {
 "company": "Zipline",
@@ -123883,7 +123883,7 @@
 "company": "Zipline",
 "role": "Data Analytics Intern (Summer 2027)",
 "link": "https://www.zipline.com/open-roles/7990632003?gh_jid=7990632003",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/flyzipline/jobs/7990632003",
 "portal": "greenhouse",
 "fields": [
@@ -124162,13 +124162,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "065955f0017f2a02": {
 "company": "Zipline",
 "role": "Droid Autonomy Intern (Summer 2027) - Master's Required ",
 "link": "https://www.zipline.com/open-roles/8002829003?gh_jid=8002829003",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/flyzipline/jobs/8002829003",
 "portal": "greenhouse",
 "fields": [
@@ -124393,13 +124393,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "b2ad880775341b27": {
 "company": "Zipline",
 "role": "Global Supply Management Intern (Summer 2027)",
 "link": "https://www.zipline.com/open-roles/7891152003?gh_jid=7891152003",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/flyzipline/jobs/7891152003",
 "portal": "greenhouse",
 "fields": [
@@ -124534,7 +124534,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "2f7ac2f50adce00c": {
 "company": "Zipline",
@@ -127476,7 +127476,7 @@
 "company": "Zipline",
 "role": "Supply Chain Business Operations Intern (Summer 2027)",
 "link": "https://www.zipline.com/open-roles/7891328003?gh_jid=7891328003",
-"attempted": 1795892002,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/flyzipline/jobs/7891328003",
 "portal": "greenhouse",
 "fields": [
@@ -127611,7 +127611,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-11-28T18:53Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "e17d0ff1fa55e8df": {
 "company": "Zipline",
@@ -130573,7 +130573,7 @@
 "company": "Skydio",
 "role": "Electrical Engineer Intern",
 "link": "https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4/application",
 "portal": "ashby",
 "fields": [
@@ -130646,7 +130646,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "f065f05b53e8a564": {
 "company": "Skydio",
@@ -133230,7 +133230,7 @@
 "company": "Skydio",
 "role": "Frontend Software Engineer Intern",
 "link": "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd/application",
 "portal": "ashby",
 "fields": [
@@ -133305,7 +133305,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "b557e2e7759f2031": {
 "company": "Mach Industries",
@@ -134846,7 +134846,7 @@
 "company": "Vannevar Labs",
 "role": "MBA Intern Summer 2027 (Mission Lead - Clearance Required)",
 "link": "https://job-boards.greenhouse.io/vannevarlabs/jobs/5240982007",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/vannevarlabs/jobs/5240982007",
 "portal": "greenhouse",
 "fields": [
@@ -134987,13 +134987,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "72ead51c9043296a": {
 "company": "Saronic",
 "role": "EHS Intern (Summer 2027)",
 "link": "https://jobs.ashbyhq.com/saronic/45058422-8f60-426d-af8a-a5567d68deb7",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/saronic/45058422-8f60-426d-af8a-a5567d68deb7/application",
 "portal": "ashby",
 "fields": [
@@ -135111,13 +135111,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "0aac39ebb6df2815": {
 "company": "Saronic",
 "role": "Forward Deployed Engineer Intern (Summer 2027)",
 "link": "https://jobs.ashbyhq.com/saronic/cffe4bc2-5f34-45bf-904d-e9a6c8a8e5ce",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/saronic/cffe4bc2-5f34-45bf-904d-e9a6c8a8e5ce/application",
 "portal": "ashby",
 "fields": [
@@ -135235,13 +135235,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "5a58695e612fe7fd": {
 "company": "Saronic",
 "role": "Information Technology Intern (Summer 2027)",
 "link": "https://jobs.ashbyhq.com/saronic/0fa1ca8f-0dca-43cc-a5fa-59c40840986f",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/saronic/0fa1ca8f-0dca-43cc-a5fa-59c40840986f/application",
 "portal": "ashby",
 "fields": [
@@ -135390,13 +135390,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "78159655ba4adb3c": {
 "company": "Saronic",
 "role": "Manufacturing Engineer Intern (Summer 2027)",
 "link": "https://jobs.ashbyhq.com/saronic/2b037fca-754c-4077-b224-eb35cf2b2b97",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/saronic/2b037fca-754c-4077-b224-eb35cf2b2b97/application",
 "portal": "ashby",
 "fields": [
@@ -135507,13 +135507,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "8ea5cecac63ad20b": {
 "company": "Saronic",
 "role": "Mechanical Engineer Intern (Summer 2027)",
 "link": "https://jobs.ashbyhq.com/saronic/f52ae6eb-7eba-4c64-97c7-57e2a234e088",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/saronic/f52ae6eb-7eba-4c64-97c7-57e2a234e088/application",
 "portal": "ashby",
 "fields": [
@@ -135648,13 +135648,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "9e421f44feece88c": {
 "company": "Saronic",
 "role": "Naval Architect Intern (Summer 2027)",
 "link": "https://jobs.ashbyhq.com/saronic/fc6124a1-85a2-4c3f-82f5-4534ae443411",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/saronic/fc6124a1-85a2-4c3f-82f5-4534ae443411/application",
 "portal": "ashby",
 "fields": [
@@ -135803,13 +135803,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "734edb6c22f8de33": {
 "company": "Saronic",
 "role": "Software Engineer Intern (Summer 2027)",
 "link": "https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2/application",
 "portal": "ashby",
 "fields": [
@@ -135970,13 +135970,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "033395961bf80b53": {
 "company": "Skydio",
 "role": "Flight Test Intern - Summer 2027",
 "link": "https://jobs.ashbyhq.com/skydio/3eb06d6e-b6f0-4814-a80a-f1c43075873b",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/skydio/3eb06d6e-b6f0-4814-a80a-f1c43075873b/application",
 "portal": "ashby",
 "fields": [
@@ -136043,7 +136043,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "7437f8ee761ad836": {
 "company": "NVIDIA",
@@ -145820,7 +145820,7 @@
 "company": "Lightmatter",
 "role": "Photonics Characterization Intern- Winter 2026",
 "link": "https://boards.greenhouse.io/lightmatter/jobs/5473572008?gh_jid=5473572008",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5473572008",
 "portal": "greenhouse",
 "fields": [
@@ -146053,7 +146053,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "4a533aee4af6815a": {
 "company": "BAE Systems, Inc.",
@@ -147173,7 +147173,7 @@
 "company": "Etched",
 "role": "Core Engineering Intern",
 "link": "https://jobs.ashbyhq.com/Etched/494546ec-de37-46a2-b450-692c23b7b0c8",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/Etched/494546ec-de37-46a2-b450-692c23b7b0c8/application",
 "portal": "ashby",
 "fields": [
@@ -147358,13 +147358,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "64af38c7b0edeaba": {
 "company": "Etched",
 "role": "Mechanical / Thermal Intern",
 "link": "https://jobs.ashbyhq.com/Etched/f05e3218-5ec7-41d1-bc99-bb7014422229",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/Etched/f05e3218-5ec7-41d1-bc99-bb7014422229/application",
 "portal": "ashby",
 "fields": [
@@ -147552,13 +147552,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "f9cbde0a390fe952": {
 "company": "Etched",
 "role": "Inference Intern",
 "link": "https://jobs.ashbyhq.com/Etched/6f23713f-5409-45b7-aae8-adb8710cdbc3",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/Etched/6f23713f-5409-45b7-aae8-adb8710cdbc3/application",
 "portal": "ashby",
 "fields": [
@@ -147746,7 +147746,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "073866d886e961c0": {
 "company": "Entegris",
@@ -148183,7 +148183,7 @@
 "company": "Varda Space",
 "role": "Site Reliability Internship - Summer 2027",
 "link": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003",
-"attempted": 1796498068,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/vardaspace/jobs/8198267003",
 "portal": "greenhouse",
 "fields": [
@@ -148343,7 +148343,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T19:14Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "98870f2995004b27": {
 "company": "Astranis Space Technologies",
@@ -148403,7 +148403,7 @@
 "company": "Etched",
 "role": "Infrastructure Engineering & Projects Intern",
 "link": "https://jobs.ashbyhq.com/Etched/1a92048c-60e0-445b-a84e-8f008f1cf47b",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/Etched/1a92048c-60e0-445b-a84e-8f008f1cf47b/application",
 "portal": "ashby",
 "fields": [
@@ -148588,13 +148588,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "a12e84283e989688": {
 "company": "Etched",
 "role": "IA Research Engineer Intern ",
 "link": "https://jobs.ashbyhq.com/Etched/05d67dff-a7a4-4ece-a809-3200d95e7440",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/Etched/05d67dff-a7a4-4ece-a809-3200d95e7440/application",
 "portal": "ashby",
 "fields": [
@@ -148779,7 +148779,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "bfd1f1c3f857ce51": {
 "company": "Silicon Labs",
@@ -148859,7 +148859,7 @@
 "company": "Etched",
 "role": "People Operations Intern",
 "link": "https://jobs.ashbyhq.com/Etched/dc036272-19b8-464f-a22d-2505c14b5270",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/Etched/dc036272-19b8-464f-a22d-2505c14b5270/application",
 "portal": "ashby",
 "fields": [
@@ -149044,13 +149044,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "f6e9a9e7c4590bca": {
 "company": "Etched",
 "role": "Lab Operations Intern",
 "link": "https://jobs.ashbyhq.com/Etched/7d400861-c124-475f-8cef-73b9fd5199cf",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/Etched/7d400861-c124-475f-8cef-73b9fd5199cf/application",
 "portal": "ashby",
 "fields": [
@@ -149235,13 +149235,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "26b0d13c6f302da0": {
 "company": "Etched",
 "role": "Performance Tools Intern",
 "link": "https://jobs.ashbyhq.com/Etched/f02e8035-7dc9-4b0c-aab7-75bbb4e975b8",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/Etched/f02e8035-7dc9-4b0c-aab7-75bbb4e975b8/application",
 "portal": "ashby",
 "fields": [
@@ -149429,7 +149429,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "e4fb99d60cbb1731": {
 "company": "Marvell Technology",
@@ -149501,7 +149501,7 @@
 "company": "Vermeer Corporation",
 "role": "Electrical Engineer Internship Summer 2027",
 "link": "https://www.linkedin.com/jobs/view/4460239352",
-"attempted": 1795390871,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4460239352",
 "portal": "linkedin",
 "fields": null,
@@ -149835,7 +149835,7 @@
 "company": "Skydio",
 "role": "Systems Engineering Intern",
 "link": "https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a/application",
 "portal": "ashby",
 "fields": [
@@ -149906,7 +149906,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "0a7bb63fc68c2639": {
 "company": "General Dynamics Mission Systems",
@@ -150684,7 +150684,7 @@
 "company": "Formlabs",
 "role": "Electrical Engineering Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
-"attempted": 1797128902,
+"attempted": 1797129782,
 "apply_url": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150694,7 +150694,7 @@
 "company": "Formlabs",
 "role": "Hardware R&D Engineering Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
-"attempted": 1797128902,
+"attempted": 1797129782,
 "apply_url": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150704,7 +150704,7 @@
 "company": "Formlabs",
 "role": "Hardware Reliability Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
-"attempted": 1797128902,
+"attempted": 1797129782,
 "apply_url": "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150796,7 +150796,7 @@
 "company": "Formlabs",
 "role": "Social Media Engineering Intern (Winter/Spring 2027)",
 "link": "https://careers.formlabs.com/job/8360209/apply/?gh_jid=8360209",
-"attempted": 1797128902,
+"attempted": 1797129782,
 "apply_url": "https://careers.formlabs.com/job/8360209/apply/?gh_jid=8360209",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -152716,7 +152716,7 @@
 "company": "Lightmatter",
 "role": "Packaging Mechanical Design Internship - Summer 2027",
 "link": "https://boards.greenhouse.io/lightmatter/jobs/5479684008?gh_jid=5479684008",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5479684008",
 "portal": "greenhouse",
 "fields": [
@@ -152902,13 +152902,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "50bc4eabef962168": {
 "company": "Lightmatter",
 "role": "Packaging Thermal and Mechanical Analysis Internship - Summer 2027",
 "link": "https://boards.greenhouse.io/lightmatter/jobs/5473871008?gh_jid=5473871008",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5473871008",
 "portal": "greenhouse",
 "fields": [
@@ -153103,13 +153103,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "71b8088014ceeb2c": {
 "company": "Lightmatter",
 "role": "Supply Chain Internship - Summer 2027",
 "link": "https://boards.greenhouse.io/lightmatter/jobs/5475089008?gh_jid=5475089008",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5475089008",
 "portal": "greenhouse",
 "fields": [
@@ -153304,7 +153304,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "cf355d6e2788d942": {
 "company": "Emerson",
@@ -156911,7 +156911,7 @@
 "company": "Lightmatter",
 "role": "Data & AI Platform, Intern - Summer 2027",
 "link": "https://boards.greenhouse.io/lightmatter/jobs/5474807008?gh_jid=5474807008",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5474807008",
 "portal": "greenhouse",
 "fields": [
@@ -157115,7 +157115,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "170cc37bdf867b55": {
 "company": "Muon Space",
@@ -157449,7 +157449,7 @@
 "company": "Zoox",
 "role": "Contract Student Worker  \u2013 Firmware Engineer (FW Core System Services)",
 "link": "https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68/apply",
 "portal": "lever",
 "fields": [
@@ -157623,7 +157623,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "fcbfcf834c47d01d": {
 "company": "IBM",
@@ -157835,7 +157835,7 @@
 "company": "SSOE Group",
 "role": "Electrical Engineering Co-op",
 "link": "https://simplify.jobs/jobs/click/44a314fa-3231-4ff4-943b-2f17ec630901",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://careers-ssoe.icims.com/jobs/4002/job?mobile=true&needsRedirect=false&utm_source=Simplify",
 "portal": "icims",
 "fields": null,
@@ -157920,7 +157920,7 @@
 "company": "SharkNinja",
 "role": "Product Test Engineering Co-op",
 "link": "https://simplify.jobs/jobs/click/4c145819-bb1c-4c66-835e-7b64fa52594a",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726209006",
 "portal": "greenhouse",
 "fields": [
@@ -159998,7 +159998,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "c0c6eefa2f44e9f5": {
 "company": "Lightmatter",
@@ -167296,7 +167296,7 @@
 "company": "Energy Vault",
 "role": "Intern, Power Electronics Engineering \u2013 Power Systems",
 "link": "https://www.linkedin.com/jobs/view/4491334436",
-"attempted": 1796962719,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4491334436",
 "portal": "linkedin",
 "fields": null,
@@ -167392,7 +167392,7 @@
 "company": "Morph Labs",
 "role": "Electrical Engineer Intern",
 "link": "https://simplify.jobs/jobs/click/aa2c7268-6de0-4779-a6f3-3bb996208ee7",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/morph/jobs/4467369009",
 "portal": "greenhouse",
 "fields": [
@@ -167483,13 +167483,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "392978183f10fccb": {
 "company": "Lightmatter",
 "role": "Analog Engineering Intern - Summer 2027",
 "link": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008",
 "portal": "greenhouse",
 "fields": [
@@ -167693,7 +167693,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "358dfa4126d15d7b": {
 "company": "Lightmatter",
@@ -168769,7 +168769,7 @@
 "company": "Lightmatter",
 "role": "IT and Security Intern \u2013 Summer 2027",
 "link": "https://boards.greenhouse.io/lightmatter/jobs/5473539008?gh_jid=5473539008",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5473539008",
 "portal": "greenhouse",
 "fields": [
@@ -168973,13 +168973,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "7649e0729dd7cf2f": {
 "company": "Lightmatter",
 "role": "Systems Engineering, Intern Summer 2027",
 "link": "https://boards.greenhouse.io/lightmatter/jobs/5473822008?gh_jid=5473822008",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5473822008",
 "portal": "greenhouse",
 "fields": [
@@ -169183,7 +169183,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "07b853ae464ee304": {
 "company": "Skyworks",
@@ -169264,7 +169264,7 @@
 "company": "MSA - The Safety Company",
 "role": "Intern / Co-op : Electrical Engineering, Cranberry (Summer 2027)",
 "link": "https://www.linkedin.com/jobs/view/4491629488",
-"attempted": 1797017210,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4491629488",
 "portal": "linkedin",
 "fields": null,
@@ -170252,7 +170252,7 @@
 "company": "Navitas Semiconductor",
 "role": "Student and Academic Services Manager",
 "link": "https://jobs.smartrecruiters.com/navitas/6000000001594252",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://jobs.smartrecruiters.com/navitas/6000000001594252",
 "portal": "smartrecruiters",
 "fields": null,
@@ -170262,7 +170262,7 @@
 "company": "Etched",
 "role": "Production Intern",
 "link": "https://jobs.ashbyhq.com/Etched/bd570162-4143-42ac-be87-a473075749b9",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/Etched/bd570162-4143-42ac-be87-a473075749b9/application",
 "portal": "ashby",
 "fields": [
@@ -170324,13 +170324,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "aef77d92f7ba23fd": {
 "company": "QuEra",
 "role": "Intern, Quantum Calibrations, Quantum Computing Services ",
 "link": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5490107008",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/queracomputinginc/jobs/5490107008",
 "portal": "greenhouse",
 "fields": [
@@ -170501,13 +170501,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "be952c578d0f1fbf": {
 "company": "AMETEK",
 "role": "Electrical Engineering Co-op - Summer 2027",
 "link": "https://www.linkedin.com/jobs/view/4477474171",
-"attempted": 1797017210,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4477474171",
 "portal": "linkedin",
 "fields": null,
@@ -170518,7 +170518,7 @@
 "company": "Regal Rexnord",
 "role": "Electronics Co-Op (Summer 2027)",
 "link": "https://www.linkedin.com/jobs/view/4491677801",
-"attempted": 1797017210,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4491677801",
 "portal": "linkedin",
 "fields": null,
@@ -170529,7 +170529,7 @@
 "company": "Vertiv",
 "role": "Firmware Engineer Intern (Graduate Level) (Summer 2027)",
 "link": "https://www.linkedin.com/jobs/view/4459602356",
-"attempted": 1795390871,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4459602356",
 "portal": "linkedin",
 "fields": null,
@@ -171351,7 +171351,7 @@
 "company": "Muon Space",
 "role": "Harness Design Co-Op",
 "link": "https://job-boards.greenhouse.io/muonspace/jobs/5304452007",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/muonspace/jobs/5304452007",
 "portal": "greenhouse",
 "fields": [
@@ -171500,7 +171500,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "a0b171712d20e37f": {
 "company": "NVIDIA",
@@ -171695,7 +171695,7 @@
 "company": "CesiumAstro",
 "role": "Summer 2027 - Electrical Engineering Internship, Hardware",
 "link": "https://www.linkedin.com/jobs/view/4467918288",
-"attempted": 1797017210,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4467918288",
 "portal": "linkedin",
 "fields": null,
@@ -171706,7 +171706,7 @@
 "company": "Etched",
 "role": "SI/PI Intern",
 "link": "https://jobs.ashbyhq.com/Etched/45639738-0414-43e2-a5e7-b4acc928d62d",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://jobs.ashbyhq.com/Etched/45639738-0414-43e2-a5e7-b4acc928d62d/application",
 "portal": "ashby",
 "fields": [
@@ -171891,7 +171891,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "f4bd22ad98958e35": {
 "company": "Nottingham Spirk",
@@ -172262,7 +172262,7 @@
 "company": "General Motors",
 "role": "2027 Summer Intern \u2013 Research and Development - Power Electronics & Energy Conversion Systems",
 "link": "https://www.linkedin.com/jobs/view/4485637260",
-"attempted": 1795500772,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4485637260",
 "portal": "linkedin",
 "fields": null,
@@ -172328,7 +172328,7 @@
 "company": "BAE Systems, Inc.",
 "role": "Electrical Engineering Internship Summer 2027",
 "link": "https://www.linkedin.com/jobs/view/4482552006",
-"attempted": 1795314815,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4482552006",
 "portal": "linkedin",
 "fields": null,
@@ -172383,7 +172383,7 @@
 "company": "STMicroelectronics",
 "role": "Hardware and Software Design Intern",
 "link": "https://www.linkedin.com/jobs/view/4492990322",
-"attempted": 1795316789,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4492990322",
 "portal": "linkedin",
 "fields": null,
@@ -172471,7 +172471,7 @@
 "company": "Pacific Fusion",
 "role": "Summer 2027 Controls Electrical Engineer Internship",
 "link": "https://www.linkedin.com/jobs/view/4492847955",
-"attempted": 1795436932,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4492847955",
 "portal": "linkedin",
 "fields": null,
@@ -174623,7 +174623,7 @@
 "company": "QuEra",
 "role": "Internship \u2013 Data Management",
 "link": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008",
-"attempted": 1796498068,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/queracomputinginc/jobs/5495029008",
 "portal": "greenhouse",
 "fields": [
@@ -174818,7 +174818,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T19:14Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "d9de26f325dcda63": {
 "company": "ASML",
@@ -175388,7 +175388,7 @@
 "company": "Navitas Semiconductor",
 "role": "Student Services and  Experience Officer - Accommodation",
 "link": "https://jobs.smartrecruiters.com/navitas/6000000001611629",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://jobs.smartrecruiters.com/navitas/6000000001611629",
 "portal": "smartrecruiters",
 "fields": null,
@@ -176132,7 +176132,7 @@
 "company": "Astera Labs",
 "role": "Hardware Lab Engineer Intern Co-op",
 "link": "https://simplify.jobs/jobs/click/1748e528-227f-4607-81ef-3e2b89c74a28",
-"attempted": 1796436072,
+"attempted": 1797129782,
 "apply_url": "https://boards.greenhouse.io/asteraearlycareer2027/jobs/4729020005",
 "portal": "greenhouse",
 "fields": [
@@ -176196,13 +176196,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-05T02:01Z"
+"fetched": "2026-12-13T02:43Z"
 },
 "9f9366849cc50986": {
 "company": "APTIM",
 "role": "Electrical Engineering Intern",
 "link": "https://www.linkedin.com/jobs/view/4497041523",
-"attempted": 1796373384,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4497041523",
 "portal": "linkedin",
 "fields": null,
@@ -177091,7 +177091,7 @@
 "company": "Honeywell",
 "role": "Solution Development Engineer Co-Op (Atlanta, GA)",
 "link": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158532",
-"attempted": 1796798517,
+"attempted": 1797129782,
 "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158532",
 "portal": "oracle",
 "fields": null,
@@ -177675,7 +177675,7 @@
 "company": "Skyworks",
 "role": "Modeling Engineer Co-op",
 "link": "https://simplify.jobs/jobs/click/20575e72-b731-498c-b543-3fc0b380bb88",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://careers.skyworksinc.com/job/Irvine-Modeling-Engineer-SummerFall-Co-Op-(June-Dec-&apos;27)-CA-92617/79157-en_US/?ats=successfactors&utm_source=Simplify",
 "portal": "successfactors",
 "fields": null,
@@ -178009,7 +178009,7 @@
 "company": "Skyworks",
 "role": "Power Amplifier Design Co-op",
 "link": "https://simplify.jobs/jobs/click/a127d9b8-66b4-494c-a83d-e80b5db3316b",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://careers.skyworksinc.com/job/Irvine-Power-Amplifier-Design-Co-Op-(June-December-20270-CA-92617/78466-en_US/?ats=successfactors&utm_source=Simplify",
 "portal": "successfactors",
 "fields": null,
@@ -178019,7 +178019,7 @@
 "company": "Skyworks",
 "role": "BAW Development Co-op",
 "link": "https://simplify.jobs/jobs/click/86e7e9fc-3fa3-463a-a07b-ea001ffb6f6c",
-"attempted": 1796866052,
+"attempted": 1797129782,
 "apply_url": "https://careers.skyworksinc.com/job/Irvine-BAW-Development-WinterSpring-Co-Op-(Jan-June-&apos;27)-CA-92617/78444-en_US/?ats=successfactors&utm_source=Simplify",
 "portal": "successfactors",
 "fields": null,
@@ -178384,7 +178384,7 @@
 "company": "Skyworks",
 "role": "High frequency PA design Co-op",
 "link": "https://simplify.jobs/jobs/click/04e3e9c1-a676-4dea-bc69-9934be9b6eaa",
-"attempted": 1796801953,
+"attempted": 1797129782,
 "apply_url": "https://careers.skyworksinc.com/job/Newbury-Park-High-frequency-PA-design,-SummerFall-Engineering-Co-op-(June-Dec-&apos;27)-CA-91320/78287-en_US/?ats=successfactors&utm_source=Simplify",
 "portal": "successfactors",
 "fields": null,
@@ -181444,7 +181444,7 @@
 "company": "Microchip Technology Inc.",
 "role": "Intern-Engineering (Power Electronics)",
 "link": "https://www.linkedin.com/jobs/view/4500880495",
-"attempted": 1796962719,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4500880495",
 "portal": "linkedin",
 "fields": null,
@@ -185051,11 +185051,12 @@
 "company": "Tektronix",
 "role": "Silicon Photonics Engineering Intern (Summer 2027)",
 "link": "https://www.linkedin.com/jobs/view/4501064805",
-"attempted": 1797048340,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4501064805",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 },
 "8465666f7a65b4ed": {
 "company": "SAIC",
@@ -185081,11 +185082,12 @@
 "company": "Clyvra",
 "role": "Test Engineering Intern \u2013 EE Major (CLY0055)",
 "link": "https://www.linkedin.com/jobs/view/4501508804",
-"attempted": 1797048340,
+"attempted": 1797129782,
 "apply_url": "https://www.linkedin.com/jobs/view/4501508804",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 },
 "21fc9c9e578b2ca6": {
 "company": "Sandisk",
@@ -185192,5 +185194,269 @@
 "portal": "smartrecruiters",
 "fields": null,
 "error": "form not public for this portal"
+},
+"d912beea979a6f57": {
+"company": "Terranova",
+"role": "Embedded Systems Intern \u2013 Summer 2027",
+"link": "https://www.linkedin.com/jobs/view/4501748237",
+"attempted": 1797129782,
+"apply_url": "https://www.linkedin.com/jobs/view/4501748237",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"eb7ac6965bc20db6": {
+"company": "Skyworks Solutions, Inc.",
+"role": "Summer/Fall Co-Op Applications Engineering",
+"link": "https://www.linkedin.com/jobs/view/4501529638",
+"attempted": 1797129782,
+"apply_url": "https://www.linkedin.com/jobs/view/4501529638",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"121be7e3d5d4585a": {
+"company": "The Chemours Company",
+"role": "Electrical Engineer Co-Op",
+"link": "https://www.linkedin.com/jobs/view/4501530879",
+"attempted": 1797129782,
+"apply_url": "https://www.linkedin.com/jobs/view/4501530879",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"b0603b64725f0e4c": {
+"company": "Cisco",
+"role": "Firmware Engineer II (Co-op) - United States",
+"link": "https://www.linkedin.com/jobs/view/4501550589",
+"attempted": 1797129782,
+"apply_url": "https://www.linkedin.com/jobs/view/4501550589",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"3b2e975ebcb4c805": {
+"company": "Micron Technology",
+"role": "Intern - DRAM Test Structure Design and Layout Engineering",
+"link": "https://www.linkedin.com/jobs/view/4500586064",
+"attempted": 1797129782,
+"apply_url": "https://www.linkedin.com/jobs/view/4500586064",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"6c0a93631c72516a": {
+"company": "Base Power Company",
+"role": "Hardware Engineering Intern",
+"link": "https://www.linkedin.com/jobs/view/4501589045",
+"attempted": 1797129782,
+"apply_url": "https://www.linkedin.com/jobs/view/4501589045",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"baa2387b5ccd6b05": {
+"company": "StructaLink Group",
+"role": "Electrical Engineering Intern",
+"link": "https://www.linkedin.com/jobs/view/4499573378",
+"attempted": 1797129782,
+"apply_url": "https://www.linkedin.com/jobs/view/4499573378",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"4b30ce0a728fbe8b": {
+"company": "Terranova",
+"role": "Embedded Systems Engineer Intern",
+"link": "https://go.vansh.nyc/1YW?s=y",
+"attempted": 1797129782,
+"apply_url": "https://go.vansh.nyc/1YW?s=y",
+"portal": "other",
+"fields": null,
+"error": "form not public for this portal"
+},
+"2c9cb25cc2fb571a": {
+"company": "Relativity Space",
+"role": "Launch Electrical Engineer Intern",
+"link": "https://www.linkedin.com/jobs/view/4476345359",
+"attempted": 1797129782,
+"apply_url": "https://www.linkedin.com/jobs/view/4476345359",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"fbf5d05b2b1b85c4": {
+"company": "Ursa Major",
+"role": "2027 Summer Accounting Intern",
+"link": "https://ursamajor.com/careers/?gh_jid=4763137005",
+"attempted": 1797129782,
+"apply_url": "https://boards.greenhouse.io/ursamajor/jobs/4763137005",
+"portal": "greenhouse",
+"fields": [
+{
+"label": "First Name",
+"type": "input_text",
+"required": true,
+"options": []
+},
+{
+"label": "Last Name",
+"type": "input_text",
+"required": true,
+"options": []
+},
+{
+"label": "Email",
+"type": "input_text",
+"required": true,
+"options": []
+},
+{
+"label": "Phone",
+"type": "input_text",
+"required": true,
+"options": []
+},
+{
+"label": "Resume/CV",
+"type": "input_file",
+"required": true,
+"options": []
+},
+{
+"label": "Cover Letter",
+"type": "input_file",
+"required": false,
+"options": []
+},
+{
+"label": "Are you a US Citizen?",
+"type": "multi_value_single_select",
+"required": true,
+"options": [
+"Yes",
+"No"
+]
+},
+{
+"label": "If you are not a US Citizen, are you a Permanent Resident?",
+"type": "multi_value_single_select",
+"required": false,
+"options": [
+"Yes",
+"No"
+]
+},
+{
+"label": "If you are neither a US Citizen nor a Permanent Resident, have you been granted Refugee or Asylum status by the US Government?",
+"type": "multi_value_single_select",
+"required": false,
+"options": [
+"Yes",
+"No"
+]
+},
+{
+"label": "Why are you interested in working for Ursa Major?",
+"type": "textarea",
+"required": true,
+"options": []
+},
+{
+"label": "Salary Expectations?",
+"type": "input_text",
+"required": true,
+"options": []
+},
+{
+"label": "LinkedIn Profile",
+"type": "input_text",
+"required": false,
+"options": []
+},
+{
+"label": "Website",
+"type": "input_text",
+"required": false,
+"options": []
+},
+{
+"label": "Are you comfortable working on programs directly related to US military applications?",
+"type": "multi_value_single_select",
+"required": true,
+"options": [
+"Yes",
+"No"
+]
+},
+{
+"label": "Are you able to work onsite at our Berthoud, Colorado office? ",
+"type": "multi_value_single_select",
+"required": true,
+"options": [
+"Yes",
+"No"
+]
+},
+{
+"label": "Longitude",
+"type": "input_hidden",
+"required": true,
+"options": []
+},
+{
+"label": "Latitude",
+"type": "input_hidden",
+"required": true,
+"options": []
+},
+{
+"label": "Location",
+"type": "input_text",
+"required": true,
+"options": []
+},
+{
+"label": "VeteranStatus",
+"type": "multi_value_single_select",
+"required": false,
+"options": [
+"I don't wish to answer",
+"I identify as one or more of the classifications of a protected veteran",
+"I am not a protected veteran"
+],
+"eeo": true
+},
+{
+"label": "Race",
+"type": "multi_value_single_select",
+"required": false,
+"options": [
+"Decline To Self Identify",
+"Two or More Races",
+"Native Hawaiian or Other Pacific Islander",
+"White",
+"Hispanic or Latino",
+"Black or African American",
+"Asian",
+"American Indian or Alaskan Native"
+],
+"eeo": true
+},
+{
+"label": "Gender",
+"type": "multi_value_single_select",
+"required": false,
+"options": [
+"Decline To Self Identify",
+"Female",
+"Male"
+],
+"eeo": true
+}
+],
+"error": "",
+"closed": false,
+"fetched": "2026-12-13T02:43Z"
 }
 }

@@ -30178,13 +30178,13 @@
 },
 "https://www.linkedin.com/jobs/view/4500107393": {
 "first_seen": "2026-12-11",
-"title": "Strategic Student Program: Software Development Intern (Summer 2027; EDA)",
+"title": "Strategic Student Program: Software Development Intern (Summer 2027, EDA)",
 "company": "Siemens EDA (Siemens Digital Industries Software)",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4500100470": {
 "first_seen": "2026-12-11",
-"title": "Strategic Student Program: Software Development Intern (Summer 2027; EDA HAV)",
+"title": "Strategic Student Program: Software Development Intern (Summer 2027, EDA HAV)",
 "company": "Siemens EDA (Siemens Digital Industries Software)",
 "desc": ""
 },
@@ -30342,6 +30342,72 @@
 "first_seen": "2026-12-13",
 "title": "Research Intern, Hardware Development Engineering (Studying Master's Degree)",
 "company": "Western Digital",
+"desc": ""
+},
+"https://go.vansh.nyc/1YW": {
+"first_seen": "2026-12-13",
+"title": "Embedded Systems Engineer Intern",
+"company": "Terranova",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501530879": {
+"first_seen": "2026-12-13",
+"title": "Electrical Engineer Co-Op",
+"company": "The Chemours Company",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499573378": {
+"first_seen": "2026-12-13",
+"title": "Electrical Engineering Intern",
+"company": "StructaLink Group",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501550589": {
+"first_seen": "2026-12-13",
+"title": "Firmware Engineer II (Co-op) - United States",
+"company": "Cisco",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501529638": {
+"first_seen": "2026-12-13",
+"title": "Summer/Fall Co-Op Applications Engineering",
+"company": "Skyworks Solutions, Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501708544": {
+"first_seen": "2026-12-13",
+"title": "Summer 2027: Agentic AI for Design & Verification Intern",
+"company": "Synopsys Inc",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500586064": {
+"first_seen": "2026-12-13",
+"title": "Intern - DRAM Test Structure Design and Layout Engineering",
+"company": "Micron Technology",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501748237": {
+"first_seen": "2026-12-13",
+"title": "Embedded Systems Intern \u2013 Summer 2027",
+"company": "Terranova",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501589045": {
+"first_seen": "2026-12-13",
+"title": "Hardware Engineering Intern",
+"company": "Base Power Company",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4492124646": {
+"first_seen": "2026-12-13",
+"title": "Electrical Engineering Intern",
+"company": "Trane Technologies",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4476345359": {
+"first_seen": "2026-12-13",
+"title": "Launch Electrical Engineer Intern",
+"company": "Relativity Space",
 "desc": ""
 }
 }
