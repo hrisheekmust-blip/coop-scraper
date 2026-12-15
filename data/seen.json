@@ -1378,7 +1378,7 @@
 },
 "https://jobs.lever.co/hermeus/944918b0-17ca-46ec-9413-5acd7086addf": {
 "first_seen": "2026-09-18",
-"title": "Flight Operations & Airworthiness Engineering Intern - Spring/Summer/Fall 2027",
+"title": "Flight Operations & Airworthiness Engineering Intern - Summer/Fall 2027",
 "company": "Hermeus",
 "desc": ""
 },
@@ -1390,7 +1390,7 @@
 },
 "https://jobs.lever.co/hermeus/5f6a6e79-9836-4c33-b40b-a2bb6c27bd06": {
 "first_seen": "2026-09-18",
-"title": "Manufacturing Engineering Intern - Spring/Summer/Fall 2027",
+"title": "Manufacturing Engineering Intern - Summer/Fall 2027",
 "company": "Hermeus",
 "desc": ""
 },
@@ -1408,7 +1408,7 @@
 },
 "https://jobs.lever.co/hermeus/943f51e4-5b26-432c-ae85-de5f43cadb86": {
 "first_seen": "2026-09-18",
-"title": "Propulsion Engineering Intern - Spring/Fall 2027",
+"title": "Propulsion Engineering Intern - Fall 2027",
 "company": "Hermeus",
 "desc": ""
 },
@@ -3958,7 +3958,7 @@
 },
 "https://jobs.lever.co/hermeus/17a0b249-c6c4-4361-ab9c-1aa7c4472591": {
 "first_seen": "2026-09-18",
-"title": "Supply Chain Intern - Spring/Summer 2027",
+"title": "Supply Chain Intern - Summer 2027",
 "company": "Hermeus",
 "desc": ""
 },
@@ -30576,6 +30576,42 @@
 "first_seen": "2026-12-14",
 "title": "Hardware and Systems Developer Intern 2027 -New York",
 "company": "IBM",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/figureai/jobs/4736285006": {
+"first_seen": "2026-12-15",
+"title": "Systems Integration Engineer Intern [Winter 2027]",
+"company": "Figure AI",
+"desc": ""
+},
+"https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639": {
+"first_seen": "2026-12-15",
+"title": "Wireless Software Engineer Intern - Summer 2027",
+"company": "Skydio",
+"desc": ""
+},
+"https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52": {
+"first_seen": "2026-12-15",
+"title": "Camera Systems Engineering Intern - Summer 2027",
+"company": "Skydio",
+"desc": ""
+},
+"https://jobs.ashbyhq.com/skydio/273efaaf-3425-460b-b5ec-8b8739d9a06a": {
+"first_seen": "2026-12-15",
+"title": "Image Quality Intern",
+"company": "Skydio",
+"desc": ""
+},
+"https://seagatecareers.com/job/Head-Failure-Analysis-Intern/15061-en_US": {
+"first_seen": "2026-12-15",
+"title": "Head Failure Analysis Intern",
+"company": "Seagate",
+"desc": ""
+},
+"https://careers-gdms.icims.com/jobs/81834/electrical-engineer-internship-%28summer-2027%29/job": {
+"first_seen": "2026-12-15",
+"title": "Electrical Engineer Internship (Summer 2027)",
+"company": "General Dynamics Mission Systems",
 "desc": ""
 }
 }
