@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Electrical Engineering Co-op",
-"company": "Hologic",
+"title": "Firmware Engineering Co-Op (Fall 2027)",
+"company": "Tektronix",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -30612,6 +30612,120 @@
 "first_seen": "2026-12-15",
 "title": "Electrical Engineer Internship (Summer 2027)",
 "company": "General Dynamics Mission Systems",
+"desc": ""
+},
+"https://go.vansh.nyc/200": {
+"first_seen": "2026-12-15",
+"title": "Firmware Engineering Co-op",
+"company": "Ralliant",
+"desc": ""
+},
+"https://go.vansh.nyc/20m": {
+"first_seen": "2026-12-15",
+"title": "Firmware Development Intern",
+"company": "Xscape Photonics",
+"desc": ""
+},
+"https://go.vansh.nyc/214": {
+"first_seen": "2026-12-15",
+"title": "Embedded Systems Intern, Time-Sensitive Networks",
+"company": "Infleqtion",
+"desc": ""
+},
+"https://go.vansh.nyc/20W": {
+"first_seen": "2026-12-15",
+"title": "FPGA Engineer Intern",
+"company": "AMETEK",
+"desc": ""
+},
+"https://go.vansh.nyc/20J": {
+"first_seen": "2026-12-15",
+"title": "Firmware Development Undergraduate Engineer Intern",
+"company": "Intel",
+"desc": ""
+},
+"https://go.vansh.nyc/20z": {
+"first_seen": "2026-12-15",
+"title": "System Validation Engineering Intern",
+"company": "Rambus",
+"desc": ""
+},
+"https://go.vansh.nyc/20y": {
+"first_seen": "2026-12-15",
+"title": "Product Engineering Intern",
+"company": "Blueprint AI (Mental Health)",
+"desc": ""
+},
+"https://go.vansh.nyc/20x": {
+"first_seen": "2026-12-15",
+"title": "Hardware Verification Engineer Co-op",
+"company": "Ralliant",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/f0a3335e-3175-4fea-aa08-07d31c96dd17": {
+"first_seen": "2026-12-15",
+"title": "Thermal/Fluids Test Engineer Intern/Co-op",
+"company": "Tranter",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/f5a82fee-061a-479b-9c14-3cf915606d1e": {
+"first_seen": "2026-12-15",
+"title": "Discovery Immunology Co-op: 3D Culture & Target Validation",
+"company": "Bristol Myers Squibb",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/5863c7a2-d844-4cdb-b1c9-68aff18b53bb": {
+"first_seen": "2026-12-15",
+"title": "Process Engineer Intern Co-op",
+"company": "TPC Packaging Solutions",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/ff71c9a8-97d2-407b-aa36-bb61c9901978": {
+"first_seen": "2026-12-15",
+"title": "Electrical Engineer Co-op",
+"company": "TPC Packaging Solutions",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/ef00875c-ae3a-4f39-a768-e1baacd6036c": {
+"first_seen": "2026-12-15",
+"title": "Test Development Engineering Co-op",
+"company": "ZOLL Medical",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/c16b9385-fef1-474f-9403-a11567dd9701": {
+"first_seen": "2026-12-15",
+"title": "Compute Electrical Engineer Co-op",
+"company": "Boston Dynamics",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502295832": {
+"first_seen": "2026-12-15",
+"title": "Summer 2027 Embedded Systems Intern - Time-Sensitive Networks",
+"company": "Infleqtion",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500360725": {
+"first_seen": "2026-12-15",
+"title": "Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC",
+"company": "Infleqtion",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501402364": {
+"first_seen": "2026-12-15",
+"title": "Verification Intern",
+"company": "Ericsson",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500350296": {
+"first_seen": "2026-12-15",
+"title": "R&D Hardware Engineering Internship",
+"company": "Keysight Technologies",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499556966": {
+"first_seen": "2026-12-15",
+"title": "Internship - CAD & Craft",
+"company": "Tiffany & Co.",
 "desc": ""
 }
 }
