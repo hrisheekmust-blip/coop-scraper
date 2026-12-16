@@ -1,48 +1,10 @@
-# New postings — 2026-12-15
+# New postings — 2026-12-16
 
-39 new of 985 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
+1 new of 985 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
 
 | Rank | Term | Company | Role | Location | Posted | Link |
 |---|---|---|---|---|---|---|
-| A | summer | onsemi | Summer 2027 - Device and Layout Engineering Intern | Scottsdale, AZ, United States | 2026-12-15 | [apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291) |
-| C | unspecified | Renesas | Mixed-Signal System Design Intern | Morrisville, North Carolina, United States | 2026-12-15 | [apply](https://jobs.smartrecruiters.com/renesaselectronics/744000167244609) |
-| B | coop-unspecified | Nokia | TRX Engineer Co-op | United States | 2026-12-15 | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616) |
-| A | summer | Seagate | Semiconductor Equipment Engineering Summer Intern |  | 2026-12-15 | [apply](https://seagatecareers.com/job/Semiconductor-Equipment-Engineering-Summer-Intern/15705-en_US) |
-| B | coop-unspecified | Shield | Software Engineer Co-op, Hardware Test | Seattle, WA | Dec 15 | [apply](https://go.vansh.nyc/21D?s=y) |
-| C | unspecified | Keysight Technologies | Software Verification Engineering Intern | Santa Rosa, CA | Dec 15 | [apply](https://go.vansh.nyc/21G?s=y) |
-| C | unspecified | Ericsson | Verification Intern | Austin, TX | Dec 14 | [apply](https://go.vansh.nyc/21e?s=y) |
-| B | coop-unspecified | Hologic | Electrical Engineering Co-op | Marlborough, MA, USA | 2026-12-11 | [apply](https://simplify.jobs/jobs/click/f14abb19-ce9b-4ab3-ad54-65cb98f5dfe7) |
-| A | spring | Skyworks | Radio Frequency Integrated Circuit Design Co-op | Andover, MA, USA | 2026-12-11 | [apply](https://simplify.jobs/jobs/click/4363737a-4fb3-407e-8aa6-3cd199c6884b) |
-| A | spring | Skyworks | RF Applications Engineer Co-op | Woburn, MA, USA | 2026-12-11 | [apply](https://simplify.jobs/jobs/click/9ca19854-0751-4ae0-bd4b-b9b7aeac0b9b) |
-| B | coop-unspecified | Skyworks | RF Design Co-op | Andover, MA, USA | 2026-12-11 | [apply](https://simplify.jobs/jobs/click/cc794990-d823-41a8-9818-d1b13ff1fe62) |
-| B | coop-unspecified | Nokia | Optical Sensing Hardware Developer Co-op | New Providence, NJ, USA | 2026-12-11 | [apply](https://simplify.jobs/jobs/click/fd9e1693-e838-40ed-8911-18dcdc7fff91) |
-| A | spring | Chemours | Electrical Engineer Co-op | Washington, WV, USA | 2026-12-11 | [apply](https://simplify.jobs/jobs/click/b7bdb4b0-76b6-442b-b164-db32aa52fade) |
-| B | coop-unspecified | Nokia | Photonic Integrated Circuits Test Co-op | Sunnyvale, CA, USA | 2026-12-11 | [apply](https://simplify.jobs/jobs/click/6365a104-47b4-455e-895c-4980f92205e9) |
-| B | coop-unspecified | Kinetic Vision | Hardware Embedded Co-Op | Cincinnati, OH, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4500779302) |
-| A | summer | Renesas Electronics | Mixed-Signal System Design Intern | Morrisville, NC, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4502689368) |
-| C | unspecified | nLIGHT, Inc. | Electrical Engineering Intern | Camas, WA, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4502773648) |
-| C | unspecified | Texas Instruments | Applications Engineering Intern | Dallas, TX, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4501807226) |
-| C | unspecified | Antunes | Electrical Engineering Intern | Carol Stream, IL, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4502710854) |
-| C | unspecified | AMETEK | Electrical Engineering Intern | Franklin, MA, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4502273030) |
-| A | summer | Kenworth Truck Co. | Summer 2027 - Electrical Design Engineer Intern Electrical Architecture | Kirkland, WA, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4502762971) |
-| C | unspecified | Horizon Lane | Hardware Engineering Intern | Mayfield Heights, OH, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4500760979) |
-| A | summer | Collins Aerospace | Electrical Engineer Intern (Summer 2027)(Onsite) | Burnsville, MN, USA | 2026-12-14 | [apply](https://www.linkedin.com/jobs/view/4502251888) |
-| C | unspecified | nLIGHT, Inc. | Electrical Engineering Intern | Longmont, CO, USA | 2026-12-14 | [apply](https://www.linkedin.com/jobs/view/4502254267) |
-| C | unspecified | Powerus | RF Engineering Intern | Rock Hill, SC, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4502752774) |
-| C | unspecified | PassiveLogic | Embedded System Engineer Intern (Wireless Product) | Holladay, TN, USA | 2026-12-14 | [apply](https://www.linkedin.com/jobs/view/4500320861) |
-| C | unspecified | Powerus | Electrical Engineering Intern | Rock Hill, SC, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4502762222) |
-| A | summer | Infleqtion | Summer 2027 Embedded Systems Intern - Time-Sensitive Networks | Louisville, CO, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4500359864) |
-| C | unspecified | The Aerospace Corporation | 2027 Sensor Modeling and Simulation Engineer Grad Intern | Chantilly, VA, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4500785511) |
-| C | unspecified | Xscape Photonics Inc | Firmware Development Internship | Santa Clara, CA, USA | 2026-12-14 | [apply](https://www.linkedin.com/jobs/view/4501291491) |
-| C | unspecified | Xscape Photonics Inc | Firmware Devlopment Internship | Santa Clara County, CA, USA | 2026-12-14 | [apply](https://www.linkedin.com/jobs/view/4502204683) |
-| A | spring | Hermeus | Avionics Electrical Engineering Intern - Summer 2027 | Atlanta, GA, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4487991619) |
-| C | unspecified | Teradyne | Hardware Engineering Intern, (Teradyne, North Reading, MA)) | North Reading, MA, USA | 2026-12-14 | [apply](https://www.linkedin.com/jobs/view/4500339655) |
-| C | unspecified | Intuitive Machines | Intern, Electrical Test Engineering | Palo Alto, CA, USA | 2026-12-14 | [apply](https://www.linkedin.com/jobs/view/4502257596) |
-| A | summer | Infleqtion | Summer 2027 Embedded Systems Intern - Distributed Online Decoders | Louisville, CO, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4500373276) |
-| A | spring | Zipline | Firmware Engineer Intern (Spring 2027) | South San Francisco, CA, USA | 2026-12-13 | [apply](https://www.linkedin.com/jobs/view/4477884617) |
-| A | summer | Clarios | Product Engineering: Modeling Intern (Summer 2027) | Glendale, WI, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4502796049) |
-| C | unspecified | Ampirical | Electrical Engineer Intern | Duluth, MN, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4493660500) |
-| C | unspecified | National Laboratory of the Rockies | Undergraduate/Graduate (3-12 Month, Remote) Intern - Power System/Power Electronics Modeling | USA | 2026-12-14 | [apply](https://www.linkedin.com/jobs/view/4468009911) |
+| A | summer | Ambiq | Validation Summer Intern | Austin, Texas, United States | 2026-12-15 | [apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) |
 
 ## All tracked
 
@@ -58,6 +20,7 @@
 | A | summer | Ambiq | Analog Summer Intern | Austin, Texas, United States | 2026-12-08 | [apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469543009) |
 | A | summer | Ambiq | Marketing Summer Intern | Austin, Texas, United States | 2026-12-08 | [apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469896009) |
 | A | summer | Ambiq | Physical Design Summer Intern | Austin, Texas, United States | 2026-12-08 | [apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469598009) |
+| A | summer | Ambiq | Validation Summer Intern | Austin, Texas, United States | 2026-12-15 | [apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) |
 | A | summer | Anduril | 2027 Electrical Engineer Intern | Atlanta, Georgia, United States; Boston, Massachusetts, Unit | 2026-12-11 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5148101007?gh_jid=5148101007) |
 | A | summer | Anduril | 2027 Field Test Engineer Intern | Costa Mesa, California, United States; Quincy, Massachusetts | 2026-12-11 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007) |
 | A | summer | Anduril | 2027 Firmware Engineer Intern | Costa Mesa, California, United States | 2026-12-11 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007) |
@@ -206,12 +169,12 @@
 | A | summer | Kenworth Truck Co. | Summer 2027 - Electrical Design Engineer Intern Electrical Architecture | Kirkland, WA, USA | 2026-12-15 | [apply](https://www.linkedin.com/jobs/view/4502762971) |
 | A | spring | Landis+Gyr | Co-op - General Engineering Lab and Test Engineering | Lafayette, IN, USA | 2026-12-13 | [apply](https://www.linkedin.com/jobs/view/4458653133) |
 | A | spring | Legrand | Electrical Engineering Intern (Part Time, Spring 2027) | Syracuse, NY, USA | 2026-12-14 | [apply](https://www.linkedin.com/jobs/view/4500848545) |
-| A | summer | Lightmatter | Analog Engineering Intern - Summer 2027 | Boston, MA; Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008) |
 | A | summer | Lightmatter | Analog Engineering Intern - Summer 2027 | Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008) |
+| A | summer | Lightmatter | Analog Engineering Intern - Summer 2027 | Boston, MA; Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008) |
 | A | summer | Lightmatter | Chip Architecture Intern – Summer 2027 | Boston, MA; Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008) |
 | A | summer | Lightmatter | Data & AI Platform, Intern - Summer 2027 | Boston, MA | 2026-11-16 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5474807008?gh_jid=5474807008) |
-| A | summer | Lightmatter | Design Verification, Intern Summer 2027 | Mountain View, CA | 2026-11-24 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008) |
 | A | summer | Lightmatter | Design Verification, Intern Summer 2027 | Boston, MA | 2026-11-24 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008) |
+| A | summer | Lightmatter | Design Verification, Intern Summer 2027 | Mountain View, CA | 2026-11-24 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008) |
 | A | summer | Lightmatter | Electrical Engineering Intern - Summer 2027 | Boston, MA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5473816008?gh_jid=5473816008) |
 | A | summer | Lightmatter | Electrical Engineering Intern – Summer 2027 | Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5479814008?gh_jid=5479814008) |
 | A | summer | Lightmatter | IT and Security Intern – Summer 2027 | Boston, MA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5473539008?gh_jid=5473539008) |
@@ -608,7 +571,7 @@
 | B | coop-unspecified | Thermo Fisher Scientific | Development Engineering Co-Op | Rochester, New York, United States of America | 2026-09-11 | [apply](https://jobs.thermofisher.com/global/en/job/R-01368185/development-engineering-co-op) |
 | B | coop-unspecified | Thermo Fisher Scientific | Engineering Co-Op | Greenville, North Carolina, United States of America | 2026-09-10 | [apply](https://jobs.thermofisher.com/global/en/job/R-01366580/engineering-co-op) |
 | B | coop-unspecified | Thermo Fisher Scientific | Industrial Engineering Co-op | Rochester, New York, United States of America | 2026-09-11 | [apply](https://jobs.thermofisher.com/global/en/job/R-01366625/industrial-engineering-co-op) |
-| B | coop-unspecified | Thermo Fisher Scientific | Manufacturing Engineering Co-op | Marietta, Ohio, United States of America | 2026-09-16 | [apply](https://jobs.thermofisher.com/global/en/job/R-01366628/manufacturing-engineering-co-op) |
+| B | coop-unspecified | Thermo Fisher Scientific | Manufacturing Engineering Co-op | Marietta, Ohio, United States of America | 2026-12-15 | [apply](https://jobs.thermofisher.com/global/en/job/R-01366628/manufacturing-engineering-co-op) |
 | B | coop-unspecified | Thermo Fisher Scientific | Packaging Engineer Co-op | Rochester, NY, USA | 2026-09-11 | [apply](https://simplify.jobs/jobs/click/89702bd2-ac71-46c5-aff1-379a6e3c75d1) |
 | B | coop-unspecified | Thermo Fisher Scientific | Packaging Engineering Co-op | Rochester, New York, United States of America | 2026-09-11 | [apply](https://jobs.thermofisher.com/global/en/job/R-01366624/packaging-engineering-co-op) |
 | B | coop-unspecified | Thermo Fisher Scientific | Sr. Co-op, Research & Development | Hillsboro, Oregon, United States of America | 2026-12-09 | [apply](https://jobs.thermofisher.com/global/en/job/R-01366577/sr-co-op-research-development) |
@@ -907,7 +870,6 @@
 | C | unspecified | Seagate | Intern - Surface Processing & Failure Analysis |  | 2026-11-19 | [apply](https://seagatecareers.com/job/Intern-Surface-Processing-&amp;-Failure-Analysis/15589-en_US) |
 | C | unspecified | Seagate | Intern - Wafer Thin Film Development (Plating Deposition) | Bloomington, MN, USA,  | 2026-11-25 | [apply](https://seagatecareers.com/job/Intern-Wafer-Thin-Film-Development-%28Plating-Deposition%29/15684-en_US) |
 | C | unspecified | Seagate | Intern - Wafer Thin Film Development (Vacuum Deposition) | Bloomington, MN, USA,  | 2026-11-25 | [apply](https://seagatecareers.com/job/Intern-Wafer-Thin-Film-Development-%28Vacuum-Deposition%29/15683-en_US) |
-| C | unspecified | Seagate | Intern, Advanced Media R&D Characterization and Recording Physicist | Fremont, CA, USA,  | 2026-10-14 | [apply](https://seagatecareers.com/job/Intern%2C-Advanced-Media-R&amp;D-Characterization-and-Recording-Physicist/15300-en_US) |
 | C | unspecified | Seagate | Metrology maintenance engineering intern | Nakhon Ratchasima, THA,  | 2026-08-26 | [apply](https://seagatecareers.com/job/Metrology-maintenance-engineering-intern/14919-en_US) |
 | C | unspecified | Seagate | Process Engineer and Scientist Interns | Derry/Londonderry, GBR, ; Derry/Londonderry, GBR, BT48 0BF<b | 2026-12-09 | [apply](https://seagatecareers.com/job/Process-Engineer-and-Scientist-Interns/15472-en_US) |
 | C | unspecified | Seagate | Product Engineering Intern | Nakhon Ratchasima, THA,  | 2026-07-20 | [apply](https://seagatecareers.com/job/Product-Engineering-Intern/14645-en_US) |
