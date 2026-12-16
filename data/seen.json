@@ -24040,7 +24040,7 @@
 },
 "https://simplify.jobs/jobs/click/0d19d125-0b2f-4912-b2e7-e62997124088": {
 "first_seen": "2026-11-14",
-"title": "Electrical Engineer Co-op",
+"title": "Electrical Engineering Co-op",
 "company": "Shield AI",
 "desc": ""
 },
@@ -31026,6 +31026,12 @@
 "first_seen": "2026-12-16",
 "title": "Electrical Engineering Intern",
 "company": "AV",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501176373": {
+"first_seen": "2026-12-16",
+"title": "Hardware Design Engineering Intern",
+"company": "Avynera Studios",
 "desc": ""
 }
 }
