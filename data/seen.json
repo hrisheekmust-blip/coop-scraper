@@ -222,7 +222,7 @@
 },
 "https://www.psiquantum.com/apply": {
 "first_seen": "2026-09-17",
-"title": "Intern, Optical Packaging and Characterization Engineer",
+"title": "Intern, Quantum Algorithms and Compilation",
 "company": "PsiQuantum",
 "desc": ""
 },
@@ -31032,6 +31032,54 @@
 "first_seen": "2026-12-16",
 "title": "Hardware Design Engineering Intern",
 "company": "Avynera Studios",
+"desc": ""
+},
+"https://jobs.ashbyhq.com/skydio/1aea0bdd-0aa0-4aa7-b472-dd849cb07408": {
+"first_seen": "2026-12-16",
+"title": "Communications Intern",
+"company": "Skydio",
+"desc": ""
+},
+"https://jobs.smartrecruiters.com/renesaselectronics/744000167507959": {
+"first_seen": "2026-12-16",
+"title": "Design Verification Intern",
+"company": "Renesas",
+"desc": ""
+},
+"https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42884": {
+"first_seen": "2026-12-16",
+"title": "Bell Labs Fiber Optics Intern",
+"company": "Nokia",
+"desc": ""
+},
+"https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42888": {
+"first_seen": "2026-12-16",
+"title": "Photonics and Optics International Co-Op",
+"company": "Nokia",
+"desc": ""
+},
+"https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42883": {
+"first_seen": "2026-12-16",
+"title": "Bell Labs Fiber Optics Co-op",
+"company": "Nokia",
+"desc": ""
+},
+"https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42879": {
+"first_seen": "2026-12-16",
+"title": "Nokia Bell Labs RFIC Research Co-op",
+"company": "Nokia",
+"desc": ""
+},
+"https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42880": {
+"first_seen": "2026-12-16",
+"title": "Bell Labs Fiber Optics Intl. Co-op",
+"company": "Nokia",
+"desc": ""
+},
+"https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42889": {
+"first_seen": "2026-12-16",
+"title": "Photonics and Optics Co-Op",
+"company": "Nokia",
 "desc": ""
 }
 }

@@ -182,7 +182,6 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -200,7 +199,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-20",
@@ -218,7 +216,6 @@
   "hw": "firmware",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-14",
@@ -236,7 +233,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-15",
@@ -271,7 +267,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-07",
@@ -340,7 +335,6 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -375,27 +369,9 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-16"
- },
- {
-  "company": "Anduril",
-  "title": "Winter 2027 Systems Engineer Co-op",
-  "location": "Quincy, Massachusetts, United States",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236599007?gh_jid=5236599007",
-  "posted": "2026-12-11",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "maybe",
-  "tier": "big",
-  "sources": [
-   "greenhouse"
-  ],
-  "first_seen": "2026-09-18",
   "last_seen": "2026-12-16"
  },
  {
@@ -1761,23 +1737,6 @@
   "last_seen": "2026-12-16"
  },
  {
-  "company": "Figure AI",
-  "title": "Validation Engineering Intern [Winter 2027]",
-  "location": "San Jose, CA",
-  "url": "https://job-boards.greenhouse.io/figureai/jobs/4606072006",
-  "posted": "2026-10-08",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "validation",
-  "tier": "startup",
-  "sources": [
-   "greenhouse"
-  ],
-  "first_seen": "2026-10-07",
-  "last_seen": "2026-12-16"
- },
- {
   "company": "Formlabs",
   "title": "Electrical Engineering Intern (Summer 2027)",
   "location": "Somerville, MA",
@@ -1911,23 +1870,6 @@
    "icims"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-16"
- },
- {
-  "company": "General Dynamics Mission Systems",
-  "title": "Electrical Engineering Intern (Summer 2027)",
-  "location": "",
-  "url": "https://careers-gdms.icims.com/jobs/75138/electrical-engineering-intern-%28summer-2027%29/job",
-  "posted": "",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "electrical engineering",
-  "tier": "big",
-  "sources": [
-   "icims"
-  ],
-  "first_seen": "2026-11-24",
   "last_seen": "2026-12-16"
  },
  {
@@ -2289,6 +2231,40 @@
  },
  {
   "company": "Honeywell",
+  "title": "Electrical Engineering - Summer 2027 Intern",
+  "location": "United States",
+  "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155540",
+  "posted": "2026-08-25",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electrical engineering",
+  "tier": "big",
+  "sources": [
+   "oracle_hcm"
+  ],
+  "first_seen": "2026-11-05",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "company": "Honeywell",
+  "title": "Embedded Engineer - Summer 2027 Intern",
+  "location": "United States",
+  "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155562",
+  "posted": "2026-08-25",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "embedded",
+  "tier": "big",
+  "sources": [
+   "oracle_hcm"
+  ],
+  "first_seen": "2026-11-05",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "company": "Honeywell",
   "title": "Spring 2027 Engineering Co-Op",
   "location": "United States",
   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158959",
@@ -2486,8 +2462,7 @@
   "hw": "design verification",
   "tier": "startup",
   "sources": [
-   "greenhouse",
-   "jobspy:linkedin"
+   "greenhouse"
   ],
   "first_seen": "2026-11-25",
   "last_seen": "2026-12-16"
@@ -3140,6 +3115,23 @@
  },
  {
   "company": "Nokia",
+  "title": "Nokia Bell Labs RFIC Research Co-op",
+  "location": "United States",
+  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42879",
+  "posted": "2026-12-16",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "rfic",
+  "tier": "big",
+  "sources": [
+   "oracle_hcm"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "company": "Nokia",
   "title": "Opto-Electronic Subsystems Intern",
   "location": "United States",
   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42179",
@@ -3431,8 +3423,8 @@
  {
   "company": "Rocket Lab",
   "title": "Electrical Engineering Intern Summer 2027",
-  "location": "Long Beach, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
+  "location": "Pasadena, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
   "posted": "2026-12-15",
   "deadline": "",
   "term": "summer",
@@ -3448,8 +3440,8 @@
  {
   "company": "Rocket Lab",
   "title": "Electrical Engineering Intern Summer 2027",
-  "location": "Pasadena, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+  "location": "Long Beach, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
   "posted": "2026-12-15",
   "deadline": "",
   "term": "summer",
@@ -3542,7 +3534,6 @@
   "hw": "maybe",
   "tier": "startup",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-25",
@@ -3560,8 +3551,7 @@
   "hw": "electrical engineering",
   "tier": "big",
   "sources": [
-   "greenhouse",
-   "internlist:coop"
+   "greenhouse"
   ],
   "first_seen": "2026-11-10",
   "last_seen": "2026-12-16"
@@ -3653,23 +3643,6 @@
  },
  {
   "company": "Saronic",
-  "title": "Forward Deployed Engineer Intern (Summer 2027)",
-  "location": "Austin, TX",
-  "url": "https://jobs.ashbyhq.com/saronic/cffe4bc2-5f34-45bf-904d-e9a6c8a8e5ce",
-  "posted": "2026-09-09",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "maybe",
-  "tier": "startup",
-  "sources": [
-   "ashby"
-  ],
-  "first_seen": "2026-11-05",
-  "last_seen": "2026-12-16"
- },
- {
-  "company": "Saronic",
   "title": "Information Technology Intern (Summer 2027)",
   "location": "Austin, TX",
   "url": "https://jobs.ashbyhq.com/saronic/0fa1ca8f-0dca-43cc-a5fa-59c40840986f",
@@ -3742,23 +3715,6 @@
   "location": "Austin, TX",
   "url": "https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2",
   "posted": "2026-09-09",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "maybe",
-  "tier": "startup",
-  "sources": [
-   "ashby"
-  ],
-  "first_seen": "2026-11-05",
-  "last_seen": "2026-12-16"
- },
- {
-  "company": "Saronic",
-  "title": "Supply Chain Intern (Summer 2027)",
-  "location": "Austin, TX",
-  "url": "https://jobs.ashbyhq.com/saronic/fe4b7026-42a9-4774-b223-fff882a39bc8",
-  "posted": "2026-09-26",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -4435,6 +4391,23 @@
  },
  {
   "company": "Skyworks",
+  "title": "Product Engineering Summer/Fall Co-Op (Jun-Dec 2027)",
+  "location": "Cedar Rapids, IA, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Product-Engineering-SummerFall-Co-Op-%28Jun-Dec-2027%29/78525-en_US",
+  "posted": "2026-10-05",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "product engineering",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-11-05",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "company": "Skyworks",
   "title": "Product Engineering Summer/Fall Co-Op (June-Dec '27)",
   "location": "San Jose, CA, USA    ",
   "url": "https://careers.skyworksinc.com/job/Product-Engineering-SummerFall-Co-Op-%28June-Dec-&apos;27%29/78547-en_US",
@@ -4584,23 +4557,6 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-16"
- },
- {
-  "company": "Skyworks",
-  "title": "RF Design Co-Op (Jan-June 2027)",
-  "location": "Andover, MA, USA    ",
-  "url": "https://careers.skyworksinc.com/job/RF-Design-Co-Op-%28Jan-June-2027%29/78255-en_US",
-  "posted": "2026-08-21",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "rf",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-09-17",
   "last_seen": "2026-12-16"
  },
  {
@@ -5465,7 +5421,6 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -5483,7 +5438,6 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
@@ -5562,8 +5516,8 @@
   "company": "Varda Space",
   "title": "Aerodynamics & Analysis Engineering Internship - Summer 2027",
   "location": "El Segundo, California, United States",
-  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010632003",
-  "posted": "2026-12-01",
+  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010632003?gh_jid=8010632003",
+  "posted": "2026-12-16",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -5579,8 +5533,8 @@
   "company": "Varda Space",
   "title": "Avionics Engineering Internship - Summer 2027",
   "location": "El Segundo, California, United States",
-  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010158003",
-  "posted": "2026-12-01",
+  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010158003?gh_jid=8010158003",
+  "posted": "2026-12-16",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -5596,8 +5550,8 @@
   "company": "Varda Space",
   "title": "Cybersecurity Internship - Summer 2027",
   "location": "El Segundo, California, United States",
-  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8005821003",
-  "posted": "2026-12-01",
+  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8005821003?gh_jid=8005821003",
+  "posted": "2026-12-16",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -5613,8 +5567,8 @@
   "company": "Varda Space",
   "title": "Environmental Health & Safety (EHS) Internship \u2013 Summer 2027",
   "location": "El Segundo, California, United States",
-  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7527870003",
-  "posted": "2026-12-01",
+  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7527870003?gh_jid=7527870003",
+  "posted": "2026-12-16",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -5630,8 +5584,8 @@
   "company": "Varda Space",
   "title": "Flight Software Internship - Summer 2027",
   "location": "El Segundo, California, United States",
-  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003",
-  "posted": "2026-12-01",
+  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010159003?gh_jid=8010159003",
+  "posted": "2026-12-16",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -5647,8 +5601,8 @@
   "company": "Varda Space",
   "title": "Manufacturing Engineering Internship - Spring 2027",
   "location": "El Segundo, California, United States",
-  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824767003",
-  "posted": "2026-12-01",
+  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824767003?gh_jid=7824767003",
+  "posted": "2026-12-16",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -5664,8 +5618,8 @@
   "company": "Varda Space",
   "title": "Manufacturing Engineering Internship - Summer 2027",
   "location": "El Segundo, California, United States",
-  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003",
-  "posted": "2026-12-01",
+  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010166003?gh_jid=8010166003",
+  "posted": "2026-12-16",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -5681,8 +5635,8 @@
   "company": "Varda Space",
   "title": "Pharmaceutical Lab Internship (Crystallization) Summer 2027",
   "location": "El Segundo, California, United States",
-  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8040897003",
-  "posted": "2026-12-01",
+  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8040897003?gh_jid=8040897003",
+  "posted": "2026-12-16",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -5698,8 +5652,8 @@
   "company": "Varda Space",
   "title": "Site Reliability Internship - Spring 2027",
   "location": "El Segundo, California, United States",
-  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824814003",
-  "posted": "2026-12-01",
+  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824814003?gh_jid=7824814003",
+  "posted": "2026-12-16",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -5715,8 +5669,8 @@
   "company": "Varda Space",
   "title": "Site Reliability Internship - Summer 2027",
   "location": "El Segundo, California, United States",
-  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003",
-  "posted": "2026-12-01",
+  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8198267003?gh_jid=8198267003",
+  "posted": "2026-12-16",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -5732,8 +5686,8 @@
   "company": "Varda Space",
   "title": "Structures Engineering Internship - Spring 2027",
   "location": "El Segundo, California, United States",
-  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8227114003",
-  "posted": "2026-12-08",
+  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8227114003?gh_jid=8227114003",
+  "posted": "2026-12-16",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -5749,8 +5703,8 @@
   "company": "Varda Space",
   "title": "Supply Chain Internship - Summer 2027",
   "location": "El Segundo, California, United States",
-  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8222826003",
-  "posted": "2026-12-07",
+  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8222826003?gh_jid=8222826003",
+  "posted": "2026-12-16",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -5766,8 +5720,8 @@
   "company": "Varda Space",
   "title": "Vehicle Integration & Test Internship - Spring 2027",
   "location": "El Segundo, California, United States",
-  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824772003",
-  "posted": "2026-12-01",
+  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824772003?gh_jid=7824772003",
+  "posted": "2026-12-16",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -5783,8 +5737,8 @@
   "company": "Varda Space",
   "title": "Vehicle Integration & Test Internship - Summer 2027",
   "location": "El Segundo, California, United States",
-  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010170003",
-  "posted": "2026-12-01",
+  "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8010170003?gh_jid=8010170003",
+  "posted": "2026-12-16",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -5828,23 +5782,6 @@
    "smartrecruiters"
   ],
   "first_seen": "2026-09-28",
-  "last_seen": "2026-12-16"
- },
- {
-  "company": "Zipline",
-  "title": "Commercial Marketplace Strategy and Operations Intern (Summer 2027)",
-  "location": "South San Francisco, California, USA",
-  "url": "https://www.zipline.com/open-roles/7985002003?gh_jid=7985002003",
-  "posted": "2026-12-15",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "maybe",
-  "tier": "startup",
-  "sources": [
-   "greenhouse"
-  ],
-  "first_seen": "2026-11-05",
   "last_seen": "2026-12-16"
  },
  {
@@ -6081,8 +6018,6 @@
   "hw": "layout",
   "tier": "big",
   "sources": [
-   "jobspy:indeed",
-   "jobspy:linkedin",
    "oracle_hcm"
   ],
   "first_seen": "2026-12-15",
@@ -7712,6 +7647,40 @@
  },
  {
   "company": "Nokia",
+  "title": "Bell Labs Fiber Optics Co-op",
+  "location": "United States",
+  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42883",
+  "posted": "2026-12-16",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "optics",
+  "tier": "big",
+  "sources": [
+   "oracle_hcm"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "company": "Nokia",
+  "title": "Bell Labs Fiber Optics Intl. Co-op",
+  "location": "United States",
+  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42880",
+  "posted": "2026-12-16",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "optics",
+  "tier": "big",
+  "sources": [
+   "oracle_hcm"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "company": "Nokia",
   "title": "Optical Sensing Hardware Dev Co-Op",
   "location": "United States",
   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217",
@@ -7793,6 +7762,40 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-11",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "company": "Nokia",
+  "title": "Photonics and Optics Co-Op",
+  "location": "United States",
+  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42889",
+  "posted": "2026-12-16",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "optics,photonics",
+  "tier": "big",
+  "sources": [
+   "oracle_hcm"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "company": "Nokia",
+  "title": "Photonics and Optics International Co-Op",
+  "location": "United States",
+  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42888",
+  "posted": "2026-12-16",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "optics,photonics",
+  "tier": "big",
+  "sources": [
+   "oracle_hcm"
+  ],
+  "first_seen": "2026-12-16",
   "last_seen": "2026-12-16"
  },
  {
@@ -12748,6 +12751,23 @@
  },
  {
   "company": "Nokia",
+  "title": "Bell Labs Fiber Optics Intern",
+  "location": "United States",
+  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42884",
+  "posted": "2026-12-16",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "optics",
+  "tier": "big",
+  "sources": [
+   "oracle_hcm"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "company": "Nokia",
   "title": "Optics Mfg Industrial Engineering Intern",
   "location": "United States",
   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619",
@@ -12902,14 +12922,14 @@
  },
  {
   "company": "PsiQuantum",
-  "title": "Intern, Optical Packaging and Characterization Engineer",
-  "location": "Milpitas, California",
-  "url": "https://www.psiquantum.com/apply?gh_jid=7761881003",
+  "title": "Intern, Quantum Algorithms and Compilation",
+  "location": "Remote",
+  "url": "https://www.psiquantum.com/apply?gh_jid=7695559003",
   "posted": "2026-12-07",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
-  "hw": "characterization",
+  "hw": "maybe",
   "tier": "startup",
   "sources": [
    "greenhouse"
@@ -13208,6 +13228,23 @@
  },
  {
   "company": "Renesas",
+  "title": "Design Verification Intern",
+  "location": "Duluth, GEORGIA, United States",
+  "url": "https://jobs.smartrecruiters.com/renesaselectronics/744000167507959",
+  "posted": "2026-12-16",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "design verification",
+  "tier": "big",
+  "sources": [
+   "smartrecruiters"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "company": "Renesas",
   "title": "Failure Analysis Engineering Intern",
   "location": "Palm Bay, Florida, United States",
   "url": "https://jobs.smartrecruiters.com/renesaselectronics/744000166304909",
@@ -13357,23 +13394,6 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-10-14",
-  "last_seen": "2026-12-16"
- },
- {
-  "company": "Rocket Lab",
-  "title": "RF Design Intern",
-  "location": "Long Beach, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8217182003",
-  "posted": "2026-12-14",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "rf",
-  "tier": "big",
-  "sources": [
-   "greenhouse"
-  ],
-  "first_seen": "2026-12-02",
   "last_seen": "2026-12-16"
  },
  {
@@ -14041,6 +14061,23 @@
  },
  {
   "company": "Skydio",
+  "title": "Communications Intern",
+  "location": "San Mateo, California, United States",
+  "url": "https://jobs.ashbyhq.com/skydio/1aea0bdd-0aa0-4aa7-b472-dd849cb07408",
+  "posted": "2026-12-16",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "maybe",
+  "tier": "startup",
+  "sources": [
+   "ashby"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "company": "Skydio",
   "title": "Computational Photography Intern",
   "location": "FI Tampere",
   "url": "https://jobs.ashbyhq.com/skydio/39c4238e-4f2d-4c38-8fae-0dde7a014561",
@@ -14068,8 +14105,7 @@
   "hw": "electrical engineer",
   "tier": "startup",
   "sources": [
-   "ashby",
-   "jobspy:linkedin"
+   "ashby"
   ],
   "first_seen": "2026-11-05",
   "last_seen": "2026-12-16"
@@ -14365,14 +14401,31 @@
  },
  {
   "company": "Skyworks",
-  "title": "Product Engineering Intern",
+  "title": "Physical Verification Intern",
   "location": "Greensboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Product-Engineering-Intern/78778-en_US",
-  "posted": "2026-10-28",
+  "url": "https://careers.skyworksinc.com/job/Physical-Verification-Intern/78759-en_US",
+  "posted": "2026-10-26",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
-  "hw": "product engineering",
+  "hw": "verification",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "company": "Skyworks",
+  "title": "Product Engineer Intern",
+  "location": "Chelmsford, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Product-Engineer-Intern/78776-en_US",
+  "posted": "2026-10-29",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "product engineer",
   "tier": "big",
   "sources": [
    "successfactors"
@@ -14395,6 +14448,23 @@
    "successfactors"
   ],
   "first_seen": "2026-10-28",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "company": "Skyworks",
+  "title": "Product Engineering Intern",
+  "location": "Greensboro, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Product-Engineering-Intern/78778-en_US",
+  "posted": "2026-10-28",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "product engineering",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-10-29",
   "last_seen": "2026-12-16"
  },
  {
@@ -14519,6 +14589,23 @@
  {
   "company": "Skyworks",
   "title": "Test Engineering Intern",
+  "location": "Greensboro, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78746-en_US",
+  "posted": "2026-10-28",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "test engineering",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-10-28",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "company": "Skyworks",
+  "title": "Test Engineering Intern",
   "location": "Richardson, USA    ",
   "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/79036-en_US",
   "posted": "2026-11-04",
@@ -14535,23 +14622,6 @@
  },
  {
   "company": "Skyworks",
-  "title": "Test Engineering Intern",
-  "location": "Greensboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78712-en_US",
-  "posted": "2026-10-27",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "test engineering",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-10-27",
-  "last_seen": "2026-12-16"
- },
- {
-  "company": "Skyworks",
   "title": "Validation Automation Intern",
   "location": "Hillsboro, OR, USA    ",
   "url": "https://careers.skyworksinc.com/job/Validation-Automation-Intern/79237-en_US",
@@ -14562,7 +14632,6 @@
   "hw": "validation",
   "tier": "big",
   "sources": [
-   "github:vanshb03-summer",
    "successfactors"
   ],
   "first_seen": "2026-12-10",
@@ -15165,23 +15234,6 @@
  },
  {
   "company": "Texas Instruments",
-  "title": "Product Engineering Failure Analysis Intern",
-  "location": "Dallas, TX, United States",
-  "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016015",
-  "posted": "2026-11-13",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "failure analysis,product engineering",
-  "tier": "big",
-  "sources": [
-   "oracle_hcm"
-  ],
-  "first_seen": "2026-11-13",
-  "last_seen": "2026-12-16"
- },
- {
-  "company": "Texas Instruments",
   "title": "Product Engineering Intern",
   "location": "Dallas, TX, United States",
   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017579",
@@ -15491,7 +15543,7 @@
   "title": "Emerging Talent - Manufacturing Engineering Internship",
   "location": "Long Beach, California, United States",
   "url": "https://boards.greenhouse.io/vast/jobs/4711403006?gh_jid=4711403006",
-  "posted": "2026-12-10",
+  "posted": "2026-12-16",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -15508,7 +15560,7 @@
   "title": "Emerging Talent - Mechanical/Aerospace Engineering Internship",
   "location": "Long Beach, California, United States",
   "url": "https://boards.greenhouse.io/vast/jobs/4711400006?gh_jid=4711400006",
-  "posted": "2026-12-10",
+  "posted": "2026-12-16",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
