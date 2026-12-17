@@ -11326,7 +11326,7 @@
 },
 "https://simplify.jobs/jobs/click/2cbe4a8c-e312-4cb5-a023-e19f1885a420": {
 "first_seen": "2026-10-04",
-"title": "Electrical Engineering Fall Co-Op",
+"title": "Electrical Engineering Co-op",
 "company": "Ameren",
 "desc": ""
 },
@@ -31296,6 +31296,30 @@
 "first_seen": "2026-12-17",
 "title": "Intern, Electrical Hardware Engineering - Power & Analog",
 "company": "Intuitive Machines",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/1f897bbe-0db9-4b00-92d8-4fc97b2004a6": {
+"first_seen": "2026-12-17",
+"title": "Firmware Engineer Co-op",
+"company": "Ralliant",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501636691": {
+"first_seen": "2026-12-17",
+"title": "Hardware Verification Engineering Intern (Teradyne, North Reading, MA)",
+"company": "Teradyne",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503296179": {
+"first_seen": "2026-12-17",
+"title": "Intern, Electrical Hardware Engineering - Digital",
+"company": "Intuitive Machines",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502352014": {
+"first_seen": "2026-12-17",
+"title": "Reliability Engineering Internship Spring 2027",
+"company": "Amperesand",
 "desc": ""
 }
 }
