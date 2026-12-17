@@ -233,7 +233,6 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -251,7 +250,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-20",
@@ -269,7 +267,6 @@
   "hw": "firmware",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-14",
@@ -287,7 +284,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-15",
@@ -322,7 +318,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-07",
@@ -391,7 +386,6 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -409,7 +403,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-06",
@@ -1948,23 +1941,6 @@
   "last_seen": "2026-12-17"
  },
  {
-  "company": "General Dynamics Mission Systems",
-  "title": "Electrical Engineer Internship (Summer 2027)",
-  "location": "",
-  "url": "https://careers-gdms.icims.com/jobs/81834/electrical-engineer-internship-%28summer-2027%29/job",
-  "posted": "",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "electrical engineer",
-  "tier": "big",
-  "sources": [
-   "icims"
-  ],
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-17"
- },
- {
   "company": "Hermeus",
   "title": "Avionics Electrical Engineering Intern - Summer 2027",
   "location": "Atlanta, GA",
@@ -2384,8 +2360,7 @@
   "hw": "hardware",
   "tier": "big",
   "sources": [
-   "greenhouse",
-   "jobspy:linkedin"
+   "greenhouse"
   ],
   "first_seen": "2026-11-05",
   "last_seen": "2026-12-17"
@@ -2530,7 +2505,7 @@
   "company": "Lightmatter",
   "title": "Analog Engineering Intern - Summer 2027",
   "location": "Mountain View, CA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
   "posted": "2026-11-19",
   "deadline": "",
   "term": "summer",
@@ -2540,7 +2515,7 @@
   "sources": [
    "greenhouse"
   ],
-  "first_seen": "2026-11-19",
+  "first_seen": "2026-11-20",
   "last_seen": "2026-12-17"
  },
  {
@@ -2623,8 +2598,7 @@
   "hw": "design verification",
   "tier": "startup",
   "sources": [
-   "greenhouse",
-   "jobspy:linkedin"
+   "greenhouse"
   ],
   "first_seen": "2026-11-25",
   "last_seen": "2026-12-17"
@@ -3687,8 +3661,8 @@
  {
   "company": "Rocket Lab",
   "title": "Electrical Engineering Intern Summer 2027",
-  "location": "Pasadena, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+  "location": "Long Beach, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
   "posted": "2026-12-15",
   "deadline": "",
   "term": "summer",
@@ -3704,8 +3678,8 @@
  {
   "company": "Rocket Lab",
   "title": "Electrical Engineering Intern Summer 2027",
-  "location": "Long Beach, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
+  "location": "Pasadena, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
   "posted": "2026-12-15",
   "deadline": "",
   "term": "summer",
@@ -3738,8 +3712,8 @@
  {
   "company": "Rocket Lab",
   "title": "Manufacturing Engineering Intern Spring 2027",
-  "location": "Long Beach, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
+  "location": "Middle River, MD",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
   "posted": "2026-12-15",
   "deadline": "",
   "term": "spring",
@@ -3755,8 +3729,8 @@
  {
   "company": "Rocket Lab",
   "title": "Manufacturing Engineering Intern Spring 2027",
-  "location": "Middle River, MD",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
+  "location": "Long Beach, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
   "posted": "2026-12-15",
   "deadline": "",
   "term": "spring",
@@ -3798,7 +3772,6 @@
   "hw": "maybe",
   "tier": "startup",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-25",
@@ -3816,8 +3789,7 @@
   "hw": "electrical engineering",
   "tier": "big",
   "sources": [
-   "greenhouse",
-   "internlist:coop"
+   "greenhouse"
   ],
   "first_seen": "2026-11-10",
   "last_seen": "2026-12-17"
@@ -4449,6 +4421,23 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
+  "last_seen": "2026-12-17"
+ },
+ {
+  "company": "Skyworks",
+  "title": "Analog Mixed-Signal Integrated Circuit Design Summer Intern (May-Aug '27)",
+  "location": "Hillsboro, OR, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Analog-Mixed-Signal-Integrated-Circuit-Design-Summer-Intern-%28May-Aug-&apos;27%29/79260-en_US",
+  "posted": "2026-12-17",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analog,circuit,mixed-signal",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-12-17",
   "last_seen": "2026-12-17"
  },
  {
@@ -5721,7 +5710,6 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -5739,7 +5727,6 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
@@ -6303,7 +6290,6 @@
   "hw": "characterization",
   "tier": "big",
   "sources": [
-   "jobspy:linkedin",
    "oracle_hcm"
   ],
   "first_seen": "2026-11-05",
@@ -6321,8 +6307,6 @@
   "hw": "layout",
   "tier": "big",
   "sources": [
-   "jobspy:indeed",
-   "jobspy:linkedin",
    "oracle_hcm"
   ],
   "first_seen": "2026-12-15",
@@ -7287,23 +7271,6 @@
  },
  {
   "company": "General Dynamics Mission Systems",
-  "title": "Electrical Engineering Co-Op (Fall/Winter)",
-  "location": "",
-  "url": "https://careers-gdms.icims.com/jobs/74924/electrical-engineering-co-op-%28fall-winter%29/job",
-  "posted": "",
-  "deadline": "",
-  "term": "coop-unspecified",
-  "rank": "B",
-  "hw": "electrical engineering",
-  "tier": "big",
-  "sources": [
-   "icims"
-  ],
-  "first_seen": "2026-10-21",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "General Dynamics Mission Systems",
   "title": "Electrical Engineering Co-op",
   "location": "Pittsfield, MA, USA",
   "url": "https://simplify.jobs/jobs/click/26421879-2b39-4d9e-bb39-48c7ed152482",
@@ -7317,23 +7284,6 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-03",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "General Dynamics Mission Systems",
-  "title": "Intern Engineer - (Co-Op)",
-  "location": "",
-  "url": "https://careers-gdms.icims.com/jobs/73842/intern-engineer---%28co-op%29/job",
-  "posted": "",
-  "deadline": "",
-  "term": "coop-unspecified",
-  "rank": "B",
-  "hw": "maybe",
-  "tier": "big",
-  "sources": [
-   "icims"
-  ],
-  "first_seen": "2026-09-18",
   "last_seen": "2026-12-17"
  },
  {
@@ -11254,108 +11204,6 @@
  },
  {
   "company": "General Dynamics Mission Systems",
-  "title": "Electrical Design Intern Engineer -Hardware",
-  "location": "",
-  "url": "https://careers-gdms.icims.com/jobs/82923/electrical-design-intern-engineer--hardware/job",
-  "posted": "",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "electrical,hardware",
-  "tier": "big",
-  "sources": [
-   "icims"
-  ],
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "General Dynamics Mission Systems",
-  "title": "Electrical Engineering Intern",
-  "location": "",
-  "url": "https://careers-gdms.icims.com/jobs/85860/electrical-engineering-intern/job",
-  "posted": "",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "electrical engineering",
-  "tier": "big",
-  "sources": [
-   "icims"
-  ],
-  "first_seen": "2026-12-14",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "General Dynamics Mission Systems",
-  "title": "Electrical Intern Engineer",
-  "location": "",
-  "url": "https://careers-gdms.icims.com/jobs/75111/electrical-intern-engineer/job",
-  "posted": "",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "electrical",
-  "tier": "big",
-  "sources": [
-   "icims"
-  ],
-  "first_seen": "2026-09-29",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "General Dynamics Mission Systems",
-  "title": "Intern Engineer - Infrastructure Hardware/Network",
-  "location": "",
-  "url": "https://careers-gdms.icims.com/jobs/75025/intern-engineer---infrastructure-hardware-network/job",
-  "posted": "",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "hardware",
-  "tier": "big",
-  "sources": [
-   "icims"
-  ],
-  "first_seen": "2026-09-28",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "General Dynamics Mission Systems",
-  "title": "Intern Test Engineer",
-  "location": "",
-  "url": "https://careers-gdms.icims.com/jobs/75750/intern-test-engineer/job",
-  "posted": "",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "test engineer",
-  "tier": "big",
-  "sources": [
-   "icims"
-  ],
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "General Dynamics Mission Systems",
-  "title": "Linux Automation Intern (Linux Integration and Test Engineer)",
-  "location": "",
-  "url": "https://careers-gdms.icims.com/jobs/76105/linux-automation-intern-%28linux-integration-and-test-engineer%29/job",
-  "posted": "",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "test engineer",
-  "tier": "big",
-  "sources": [
-   "icims"
-  ],
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "General Dynamics Mission Systems",
   "title": "Linux Automation Intern, Linux Integration and Test Engineer",
   "location": "San Antonio, TX",
   "url": "https://go.vansh.nyc/1qr?s=y",
@@ -13585,23 +13433,6 @@
  },
  {
   "company": "Renesas",
-  "title": "Design Verification Intern",
-  "location": "Duluth, GEORGIA, United States",
-  "url": "https://jobs.smartrecruiters.com/renesaselectronics/744000167507959",
-  "posted": "2026-12-16",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "design verification",
-  "tier": "big",
-  "sources": [
-   "smartrecruiters"
-  ],
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "Renesas",
   "title": "Failure Analysis Engineering Intern",
   "location": "Palm Bay, Florida, United States",
   "url": "https://jobs.smartrecruiters.com/renesaselectronics/744000166304909",
@@ -14445,8 +14276,7 @@
   "hw": "electrical engineer",
   "tier": "startup",
   "sources": [
-   "ashby",
-   "jobspy:linkedin"
+   "ashby"
   ],
   "first_seen": "2026-11-05",
   "last_seen": "2026-12-17"
@@ -14777,23 +14607,6 @@
  {
   "company": "Skyworks",
   "title": "Product Engineering Intern",
-  "location": "Hillsboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Product-Engineering-Intern/78779-en_US",
-  "posted": "2026-10-28",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "product engineering",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-10-28",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "Skyworks",
-  "title": "Product Engineering Intern",
   "location": "Greensboro, USA    ",
   "url": "https://careers.skyworksinc.com/job/Product-Engineering-Intern/78778-en_US",
   "posted": "2026-10-28",
@@ -14930,23 +14743,6 @@
  {
   "company": "Skyworks",
   "title": "Test Engineering Intern",
-  "location": "Greensboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78746-en_US",
-  "posted": "2026-10-28",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "test engineering",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-10-28",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "Skyworks",
-  "title": "Test Engineering Intern",
   "location": "Richardson, USA    ",
   "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/79036-en_US",
   "posted": "2026-11-04",
@@ -14963,6 +14759,23 @@
  },
  {
   "company": "Skyworks",
+  "title": "Test Engineering Intern",
+  "location": "Greensboro, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78712-en_US",
+  "posted": "2026-10-27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "test engineering",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-10-27",
+  "last_seen": "2026-12-17"
+ },
+ {
+  "company": "Skyworks",
   "title": "Validation Automation Intern",
   "location": "Hillsboro, OR, USA    ",
   "url": "https://careers.skyworksinc.com/job/Validation-Automation-Intern/79237-en_US",
@@ -14973,7 +14786,6 @@
   "hw": "validation",
   "tier": "big",
   "sources": [
-   "github:vanshb03-summer",
    "successfactors"
   ],
   "first_seen": "2026-12-10",
