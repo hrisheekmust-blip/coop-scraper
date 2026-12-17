@@ -216,7 +216,6 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -234,7 +233,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-20",
@@ -252,7 +250,6 @@
   "hw": "firmware",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-14",
@@ -270,7 +267,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-15",
@@ -305,7 +301,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-07",
@@ -374,7 +369,6 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -392,7 +386,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-06",
@@ -859,23 +852,6 @@
  },
  {
   "company": "Astranis",
-  "title": "Propulsion Manufacturing Intern (Winter 2027)",
-  "location": "San Francisco",
-  "url": "https://job-boards.greenhouse.io/astranis/jobs/4705649006",
-  "posted": "2026-12-14",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "maybe",
-  "tier": "startup",
-  "sources": [
-   "greenhouse"
-  ],
-  "first_seen": "2026-09-19",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "Astranis",
   "title": "Propulsion Test Intern (Summer 2027)",
   "location": "San Francisco",
   "url": "https://job-boards.greenhouse.io/astranis/jobs/4705640006",
@@ -964,40 +940,6 @@
   "title": "Supplier Quality Engineer Intern (Winter 2027)",
   "location": "San Francisco",
   "url": "https://job-boards.greenhouse.io/astranis/jobs/4715989006",
-  "posted": "2026-12-14",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "maybe",
-  "tier": "startup",
-  "sources": [
-   "greenhouse"
-  ],
-  "first_seen": "2026-09-24",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "Astranis",
-  "title": "Thermal Intern (Summer 2027)",
-  "location": "San Francisco",
-  "url": "https://job-boards.greenhouse.io/astranis/jobs/4704820006",
-  "posted": "2026-12-14",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "maybe",
-  "tier": "startup",
-  "sources": [
-   "greenhouse"
-  ],
-  "first_seen": "2026-11-05",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "Astranis",
-  "title": "Thermal Intern (Winter 2027)",
-  "location": "San Francisco",
-  "url": "https://job-boards.greenhouse.io/astranis/jobs/4704818006",
   "posted": "2026-12-14",
   "deadline": "",
   "term": "spring",
@@ -2435,8 +2377,7 @@
   "hw": "hardware",
   "tier": "big",
   "sources": [
-   "greenhouse",
-   "jobspy:linkedin"
+   "greenhouse"
   ],
   "first_seen": "2026-11-05",
   "last_seen": "2026-12-17"
@@ -2640,8 +2581,7 @@
   "hw": "design verification",
   "tier": "startup",
   "sources": [
-   "greenhouse",
-   "jobspy:linkedin"
+   "greenhouse"
   ],
   "first_seen": "2026-11-25",
   "last_seen": "2026-12-17"
@@ -3585,8 +3525,8 @@
  {
   "company": "Rocket Lab",
   "title": "Electrical Engineering Intern Summer 2027",
-  "location": "Pasadena, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+  "location": "Long Beach, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
   "posted": "2026-12-15",
   "deadline": "",
   "term": "summer",
@@ -3602,8 +3542,8 @@
  {
   "company": "Rocket Lab",
   "title": "Electrical Engineering Intern Summer 2027",
-  "location": "Long Beach, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
+  "location": "Pasadena, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
   "posted": "2026-12-15",
   "deadline": "",
   "term": "summer",
@@ -3636,8 +3576,8 @@
  {
   "company": "Rocket Lab",
   "title": "Manufacturing Engineering Intern Spring 2027",
-  "location": "Long Beach, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
+  "location": "Middle River, MD",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
   "posted": "2026-12-15",
   "deadline": "",
   "term": "spring",
@@ -3653,8 +3593,8 @@
  {
   "company": "Rocket Lab",
   "title": "Manufacturing Engineering Intern Spring 2027",
-  "location": "Middle River, MD",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
+  "location": "Long Beach, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
   "posted": "2026-12-15",
   "deadline": "",
   "term": "spring",
@@ -3696,7 +3636,6 @@
   "hw": "maybe",
   "tier": "startup",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-25",
@@ -3714,8 +3653,7 @@
   "hw": "electrical engineering",
   "tier": "big",
   "sources": [
-   "greenhouse",
-   "internlist:coop"
+   "greenhouse"
   ],
   "first_seen": "2026-11-10",
   "last_seen": "2026-12-17"
@@ -4029,7 +3967,7 @@
  {
   "company": "Seagate",
   "title": "Reader Characterization Intern - Summer 2027",
-  "location": "",
+  "location": "Bloomington, MN, USA, ",
   "url": "https://seagatecareers.com/job/Reader-Characterization-Intern-Summer-2027/15410-en_US",
   "posted": "2026-10-26",
   "deadline": "",
@@ -4402,23 +4340,6 @@
  },
  {
   "company": "Skyworks",
-  "title": "BAW/SAW Filter Design Co-Op (Winter/Spring 2027)",
-  "location": "Irvine, CA, USA    ",
-  "url": "https://careers.skyworksinc.com/job/BAWSAW-Filter-Design-Co-Op-%28WinterSpring-2027%29/78210-en_US",
-  "posted": "2026-08-13",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "maybe",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-11-19",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "Skyworks",
   "title": "Characterization Engineer Co-op",
   "location": "Thousand Oaks, CA, USA",
   "url": "https://simplify.jobs/jobs/click/8ae595aa-d7a3-4b4e-9bd5-0b1ad3027899",
@@ -4589,6 +4510,23 @@
  },
  {
   "company": "Skyworks",
+  "title": "Product Engineering Summer/Fall Co-Op (Jun-Dec 2027)",
+  "location": "Cedar Rapids, IA, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Product-Engineering-SummerFall-Co-Op-%28Jun-Dec-2027%29/78525-en_US",
+  "posted": "2026-10-05",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "product engineering",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-11-05",
+  "last_seen": "2026-12-17"
+ },
+ {
+  "company": "Skyworks",
   "title": "Product Engineering Summer/Fall Co-Op (June-Dec '27)",
   "location": "San Jose, CA, USA    ",
   "url": "https://careers.skyworksinc.com/job/Product-Engineering-SummerFall-Co-Op-%28June-Dec-&apos;27%29/78547-en_US",
@@ -4738,6 +4676,23 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
+  "last_seen": "2026-12-17"
+ },
+ {
+  "company": "Skyworks",
+  "title": "RF Design Co-Op (Jan-June 2027)",
+  "location": "Andover, MA, USA    ",
+  "url": "https://careers.skyworksinc.com/job/RF-Design-Co-Op-%28Jan-June-2027%29/78255-en_US",
+  "posted": "2026-08-21",
+  "deadline": "",
+  "term": "spring",
+  "rank": "A",
+  "hw": "rf",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-09-17",
   "last_seen": "2026-12-17"
  },
  {
@@ -4997,23 +4952,6 @@
  },
  {
   "company": "Skyworks",
-  "title": "RF Module Design Engineer Co-op (Winter/Spring 2027)",
-  "location": "Cedar Rapids, IA, USA    ",
-  "url": "https://careers.skyworksinc.com/job/RF-Module-Design-Engineer-Co-op-%28WinterSpring-2027%29/78155-en_US",
-  "posted": "2026-08-19",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "rf",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-10-31",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "Skyworks",
   "title": "RF Module Design Summer Intern",
   "location": "Cedar Rapids, IA, USA    ",
   "url": "https://careers.skyworksinc.com/job/RF-Module-Design-Summer-Intern/78370-en_US",
@@ -5129,23 +5067,6 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "Skyworks",
-  "title": "RFIC Design Co-Op (Winter/Spring 2027)",
-  "location": "Irvine, CA, USA    ",
-  "url": "https://careers.skyworksinc.com/job/RFIC-Design-Co-Op-%28WinterSpring-2027%29/78396-en_US",
-  "posted": "2026-09-09",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "rfic",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-09-17",
   "last_seen": "2026-12-17"
  },
  {
@@ -5619,7 +5540,6 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -5637,7 +5557,6 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
@@ -6006,7 +5925,7 @@
   "title": "Community Engagement Intern (Summer 2027)",
   "location": "Austin, Texas, USA; Dallas-Fort Worth, Texas, USA; Phoenix, Arizona, USA",
   "url": "https://www.zipline.com/open-roles/7868195003?gh_jid=7868195003",
-  "posted": "2026-12-15",
+  "posted": "2026-12-17",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6023,7 +5942,7 @@
   "title": "Controls Engineer Intern (Summer 2027)",
   "location": "South San Francisco, California, USA",
   "url": "https://www.zipline.com/open-roles/7903889003?gh_jid=7903889003",
-  "posted": "2026-12-15",
+  "posted": "2026-12-17",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6040,7 +5959,7 @@
   "title": "Firmware Engineer Intern (Summer 2027) ",
   "location": "South San Francisco, California, USA",
   "url": "https://www.zipline.com/open-roles/8020865003?gh_jid=8020865003",
-  "posted": "2026-12-15",
+  "posted": "2026-12-17",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6057,7 +5976,7 @@
   "title": "Flight Test Engineer Intern (Spring 2027)",
   "location": "South San Francisco, California, USA",
   "url": "https://www.zipline.com/open-roles/7999929003?gh_jid=7999929003",
-  "posted": "2026-12-15",
+  "posted": "2026-12-17",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -6074,7 +5993,7 @@
   "title": "Global Supply Management Intern (Summer 2027)",
   "location": "South San Francisco, California, USA",
   "url": "https://www.zipline.com/open-roles/7891152003?gh_jid=7891152003",
-  "posted": "2026-12-15",
+  "posted": "2026-12-17",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6091,7 +6010,7 @@
   "title": "Launch & Scale MBA Intern (Summer 2027)",
   "location": "South San Francisco, California, USA",
   "url": "https://www.zipline.com/open-roles/7985004003?gh_jid=7985004003",
-  "posted": "2026-12-15",
+  "posted": "2026-12-17",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6108,7 +6027,7 @@
   "title": "Mechanical Engineer Intern (Summer 2027)",
   "location": "South San Francisco, California, USA",
   "url": "https://www.zipline.com/open-roles/7866071003?gh_jid=7866071003",
-  "posted": "2026-12-16",
+  "posted": "2026-12-17",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6125,7 +6044,7 @@
   "title": "Supply Chain Business Operations Intern (Summer 2027)",
   "location": "South San Francisco, California, USA",
   "url": "https://www.zipline.com/open-roles/7891328003?gh_jid=7891328003",
-  "posted": "2026-12-15",
+  "posted": "2026-12-17",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -6235,8 +6154,6 @@
   "hw": "layout",
   "tier": "big",
   "sources": [
-   "jobspy:indeed",
-   "jobspy:linkedin",
    "oracle_hcm"
   ],
   "first_seen": "2026-12-15",
@@ -6385,23 +6302,6 @@
   "location": "US, MA, North Reading",
   "url": "https://www.amazon.jobs/en/jobs/10536817/industrial-development-engineer-intern-co-op-robotics-2027",
   "posted": "2026-09-10",
-  "deadline": "",
-  "term": "coop-unspecified",
-  "rank": "B",
-  "hw": "maybe",
-  "tier": "big",
-  "sources": [
-   "amazon"
-  ],
-  "first_seen": "2026-09-18",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "Amazon",
-  "title": "Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more)",
-  "location": "US, MA, Westboro",
-  "url": "https://www.amazon.jobs/en/jobs/3145033/robotics-hardware-development-engineer-intern-co-op-2026-robotics-mechanical-electrical-hardware-test-reliability-failure-analysis-operations-and-more",
-  "posted": "2025-12-17",
   "deadline": "",
   "term": "coop-unspecified",
   "rank": "B",
@@ -8917,6 +8817,23 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
+  "last_seen": "2026-12-17"
+ },
+ {
+  "company": "Skyworks",
+  "title": "Product Engineer Co-Op",
+  "location": "Austin, TX, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Product-Engineer-Co-Op/78449-en_US",
+  "posted": "2026-09-21",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "product engineer",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-12-17",
   "last_seen": "2026-12-17"
  },
  {
@@ -12221,23 +12138,6 @@
   "last_seen": "2026-12-17"
  },
  {
-  "company": "Lightmatter",
-  "title": "Photonics Characterization Intern- Winter 2026",
-  "location": "Boston, MA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5473572008?gh_jid=5473572008",
-  "posted": "2026-11-05",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "characterization,photonics",
-  "tier": "startup",
-  "sources": [
-   "greenhouse"
-  ],
-  "first_seen": "2026-11-05",
-  "last_seen": "2026-12-17"
- },
- {
   "company": "Lockheed Martin",
   "title": "FPGA Engineer Intern, Security Focus",
   "location": "Owego, NY",
@@ -13177,8 +13077,8 @@
   "company": "PsiQuantum",
   "title": "Intern, Quantum Algorithms and Compilation",
   "location": "Remote",
-  "url": "https://www.psiquantum.com/apply?gh_jid=7695559003",
-  "posted": "2026-12-07",
+  "url": "https://www.psiquantum.com/open-roles?gh_jid=7695559003",
+  "posted": "2026-12-17",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -13187,7 +13087,7 @@
   "sources": [
    "greenhouse"
   ],
-  "first_seen": "2026-09-17",
+  "first_seen": "2026-12-17",
   "last_seen": "2026-12-17"
  },
  {
@@ -14273,8 +14173,7 @@
   "hw": "electrical engineer",
   "tier": "startup",
   "sources": [
-   "ashby",
-   "jobspy:linkedin"
+   "ashby"
   ],
   "first_seen": "2026-11-05",
   "last_seen": "2026-12-17"
@@ -14605,23 +14504,6 @@
  {
   "company": "Skyworks",
   "title": "Product Engineering Intern",
-  "location": "Greensboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Product-Engineering-Intern/78778-en_US",
-  "posted": "2026-10-28",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "product engineering",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-10-29",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "Skyworks",
-  "title": "Product Engineering Intern",
   "location": "Hillsboro, USA    ",
   "url": "https://careers.skyworksinc.com/job/Product-Engineering-Intern/78779-en_US",
   "posted": "2026-10-28",
@@ -14634,6 +14516,23 @@
    "successfactors"
   ],
   "first_seen": "2026-10-28",
+  "last_seen": "2026-12-17"
+ },
+ {
+  "company": "Skyworks",
+  "title": "Product Engineering Intern",
+  "location": "Greensboro, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Product-Engineering-Intern/78778-en_US",
+  "posted": "2026-10-28",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "product engineering",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-10-29",
   "last_seen": "2026-12-17"
  },
  {
@@ -14758,6 +14657,23 @@
  {
   "company": "Skyworks",
   "title": "Test Engineering Intern",
+  "location": "Greensboro, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78746-en_US",
+  "posted": "2026-10-28",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "test engineering",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-10-28",
+  "last_seen": "2026-12-17"
+ },
+ {
+  "company": "Skyworks",
+  "title": "Test Engineering Intern",
   "location": "Richardson, USA    ",
   "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/79036-en_US",
   "posted": "2026-11-04",
@@ -14774,23 +14690,6 @@
  },
  {
   "company": "Skyworks",
-  "title": "Test Engineering Intern",
-  "location": "Greensboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78712-en_US",
-  "posted": "2026-10-27",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "test engineering",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-10-27",
-  "last_seen": "2026-12-17"
- },
- {
-  "company": "Skyworks",
   "title": "Validation Automation Intern",
   "location": "Hillsboro, OR, USA    ",
   "url": "https://careers.skyworksinc.com/job/Validation-Automation-Intern/79237-en_US",
@@ -14801,7 +14700,6 @@
   "hw": "validation",
   "tier": "big",
   "sources": [
-   "github:vanshb03-summer",
    "successfactors"
   ],
   "first_seen": "2026-12-10",
