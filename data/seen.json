@@ -1858,7 +1858,7 @@
 },
 "https://simplify.jobs/jobs/click/f8b52a77-ada4-4fa1-94b2-e82aca3d6e38": {
 "first_seen": "2026-09-18",
-"title": "Electrical Engineering Spring Co-op 2027",
+"title": "Electrical Engineering Co-op",
 "company": "CenterPoint Energy",
 "desc": ""
 },
@@ -31254,6 +31254,48 @@
 "first_seen": "2026-12-17",
 "title": "Summer 2027 Intern - Wealth Solutions (Boston, MA)",
 "company": "Empower Semiconductor",
+"desc": ""
+},
+"https://go.vansh.nyc/22T": {
+"first_seen": "2026-12-17",
+"title": "Design Verification Intern",
+"company": "Renesas Electronics",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/3f02fa56-7157-4289-b7f2-ee53127c9bac": {
+"first_seen": "2026-12-17",
+"title": "Electrical Engineer Co-op Intern",
+"company": "CMTA",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/428941cf-e972-4ae6-8cb2-0bf9ed6bea54": {
+"first_seen": "2026-12-17",
+"title": "Electrical Engineer Co-op Intern",
+"company": "CMTA",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/1ecba13f-b8e0-4f9c-80b8-80182d129e4f": {
+"first_seen": "2026-12-17",
+"title": "Electrical Engineer Intern Co-op",
+"company": "Legence",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/4217c4a4-08e2-46a9-a22d-b7a5147f3e2b": {
+"first_seen": "2026-12-17",
+"title": "Electrical Engineer Intern/Co-op",
+"company": "Legence",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501616638": {
+"first_seen": "2026-12-17",
+"title": "Electrical Engineering Spring Co-op 2027- Cypress, TX",
+"company": "CenterPoint Energy",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503284537": {
+"first_seen": "2026-12-17",
+"title": "Intern, Electrical Hardware Engineering - Power & Analog",
+"company": "Intuitive Machines",
 "desc": ""
 }
 }
