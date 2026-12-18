@@ -33142,7 +33142,7 @@
 "company": "Formlabs",
 "role": "Manufacturing Engineering Intern (Winter/Spring 2027)",
 "link": "https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817",
-"attempted": 1797544814,
+"attempted": 1797552168,
 "apply_url": "https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -40667,7 +40667,7 @@
 "company": "Quantinuum",
 "role": "Photonic Integrated Circuit Design Intern",
 "link": "https://simplify.jobs/jobs/click/7c5b5c68-c8bb-439a-8e46-f121d04eec2a",
-"attempted": 1797544814,
+"attempted": 1797552168,
 "apply_url": "https://jobs.eu.lever.co/quantinuum/ef4b4db2-4ce1-47f5-bfd1-12dfc8a90107/apply?lever-source=Simplify",
 "portal": "lever",
 "error": "ValueError: no company/id in url",
@@ -112943,7 +112943,7 @@
 "company": "Formlabs",
 "role": "Hardware Systems Integration Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
-"attempted": 1797544814,
+"attempted": 1797552168,
 "apply_url": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150422,7 +150422,7 @@
 "company": "Formlabs",
 "role": "Electrical Engineering Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
-"attempted": 1797544814,
+"attempted": 1797552168,
 "apply_url": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150432,7 +150432,7 @@
 "company": "Formlabs",
 "role": "Hardware R&D Engineering Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
-"attempted": 1797544814,
+"attempted": 1797552168,
 "apply_url": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150442,7 +150442,7 @@
 "company": "Formlabs",
 "role": "Hardware Reliability Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
-"attempted": 1797544814,
+"attempted": 1797552168,
 "apply_url": "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150534,7 +150534,7 @@
 "company": "Formlabs",
 "role": "Social Media Engineering Intern (Winter/Spring 2027)",
 "link": "https://careers.formlabs.com/job/8360209/apply/?gh_jid=8360209",
-"attempted": 1797544814,
+"attempted": 1797552168,
 "apply_url": "https://careers.formlabs.com/job/8360209/apply/?gh_jid=8360209",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -189716,51 +189716,56 @@
 "company": "Analog Devices",
 "role": "RF Design Engineering Intern",
 "link": "https://www.linkedin.com/jobs/view/4502009979",
-"attempted": 1797544814,
+"attempted": 1797552168,
 "apply_url": "https://www.linkedin.com/jobs/view/4502009979",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 },
 "fdc01a22ae20d07f": {
 "company": "Teradyne",
 "role": "Hardware Verification Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA)",
 "link": "https://www.linkedin.com/jobs/view/4502020938",
-"attempted": 1797544814,
+"attempted": 1797552168,
 "apply_url": "https://www.linkedin.com/jobs/view/4502020938",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 },
 "caabbc6470cd22f4": {
 "company": "Idaho National Laboratory",
 "role": "Advanced RF Waveform Development Intern - Summer 2027",
 "link": "https://www.linkedin.com/jobs/view/4502005496",
-"attempted": 1797544814,
+"attempted": 1797552168,
 "apply_url": "https://www.linkedin.com/jobs/view/4502005496",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 },
 "93d383b438ad3646": {
 "company": "Zebra Technologies",
 "role": "2027 Summer Internship (US) - Electrical Engineer",
 "link": "https://www.linkedin.com/jobs/view/4501626055",
-"attempted": 1797544814,
+"attempted": 1797552168,
 "apply_url": "https://www.linkedin.com/jobs/view/4501626055",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 },
 "aedf565e89110161": {
 "company": "Marathon Petroleum Corporation",
 "role": "Intern/Co-op - Refining Electrical Engineering (Fall 2027)",
 "link": "https://www.linkedin.com/jobs/view/4460827540",
-"attempted": 1797544814,
+"attempted": 1797552168,
 "apply_url": "https://www.linkedin.com/jobs/view/4460827540",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 },
 "2022b19b027a998d": {
 "company": "Antunes",
@@ -189776,10 +189781,11 @@
 "company": "Intuitive Machines",
 "role": "Intern, RF Communication Systems Engineering",
 "link": "https://www.linkedin.com/jobs/view/4503296178",
-"attempted": 1797544814,
+"attempted": 1797552168,
 "apply_url": "https://www.linkedin.com/jobs/view/4503296178",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 }
 }
