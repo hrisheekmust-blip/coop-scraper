@@ -189,6 +189,23 @@
  },
  {
   "company": "Ambiq",
+  "title": "MCU Software Security Summer Intern",
+  "location": "Austin, Texas, United States",
+  "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009",
+  "posted": "2026-12-18",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "startup",
+  "sources": [
+   "greenhouse"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "company": "Ambiq",
   "title": "Marketing Summer Intern",
   "location": "Austin, Texas, United States",
   "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469896009",
@@ -267,7 +284,6 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -285,7 +301,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-20",
@@ -303,7 +318,6 @@
   "hw": "firmware",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-14",
@@ -321,7 +335,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-15",
@@ -356,7 +369,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-07",
@@ -425,7 +437,6 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -443,7 +454,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-06",
@@ -957,23 +967,6 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-18"
- },
- {
-  "company": "Astranis",
-  "title": "Supplier Quality Engineer Intern (Winter 2027)",
-  "location": "San Francisco",
-  "url": "https://job-boards.greenhouse.io/astranis/jobs/4715989006",
-  "posted": "2026-12-17",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "maybe",
-  "tier": "startup",
-  "sources": [
-   "greenhouse"
-  ],
-  "first_seen": "2026-09-24",
   "last_seen": "2026-12-18"
  },
  {
@@ -2289,23 +2282,6 @@
  },
  {
   "company": "Honeywell",
-  "title": "Embedded Engineer - Summer 2027 Intern",
-  "location": "United States",
-  "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155562",
-  "posted": "2026-08-25",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "embedded",
-  "tier": "big",
-  "sources": [
-   "oracle_hcm"
-  ],
-  "first_seen": "2026-11-05",
-  "last_seen": "2026-12-18"
- },
- {
-  "company": "Honeywell",
   "title": "Spring 2027 Engineering Co-Op",
   "location": "United States",
   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158959",
@@ -2350,8 +2326,7 @@
   "hw": "hardware",
   "tier": "big",
   "sources": [
-   "greenhouse",
-   "jobspy:linkedin"
+   "greenhouse"
   ],
   "first_seen": "2026-11-05",
   "last_seen": "2026-12-18"
@@ -2555,8 +2530,7 @@
   "hw": "design verification",
   "tier": "startup",
   "sources": [
-   "greenhouse",
-   "jobspy:linkedin"
+   "greenhouse"
   ],
   "first_seen": "2026-11-25",
   "last_seen": "2026-12-18"
@@ -3227,7 +3201,7 @@
  },
  {
   "company": "Nokia",
-  "title": "Nokia Bell Labs RFIC Research Co-op",
+  "title": "Bell Labs RFIC Research Co-op",
   "location": "United States",
   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42879",
   "posted": "2026-12-16",
@@ -3240,6 +3214,23 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-16",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "company": "Nokia",
+  "title": "NBL Opto-Electronic Integration Research Coop",
+  "location": "United States",
+  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824",
+  "posted": "2026-12-16",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electronic",
+  "tier": "big",
+  "sources": [
+   "oracle_hcm"
+  ],
+  "first_seen": "2026-12-18",
   "last_seen": "2026-12-18"
  },
  {
@@ -3384,11 +3375,28 @@
   "title": "Intern, Electrical Engineer",
   "location": "San Francisco, CA",
   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458174",
-  "posted": "2026-12-17",
+  "posted": "2026-12-18",
   "deadline": "",
   "term": "summer",
   "rank": "A",
   "hw": "electrical engineer",
+  "tier": "big",
+  "sources": [
+   "greenhouse"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "company": "Planet Labs",
+  "title": "Intern, RF Engineer",
+  "location": "San Francisco, CA",
+  "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458221",
+  "posted": "2026-12-18",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "rf",
   "tier": "big",
   "sources": [
    "greenhouse"
@@ -3554,7 +3562,7 @@
   "title": "Electrical Engineering Intern Summer 2027",
   "location": "Long Beach, CA",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
-  "posted": "2026-12-15",
+  "posted": "2026-12-18",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -3571,7 +3579,7 @@
   "title": "Electrical Engineering Intern Summer 2027",
   "location": "Pasadena, CA",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
-  "posted": "2026-12-15",
+  "posted": "2026-12-18",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -3588,7 +3596,7 @@
   "title": "Ground Systems Engineering Intern Spring 2027",
   "location": "Middle River, MD",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042094003",
-  "posted": "2026-12-15",
+  "posted": "2026-12-18",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -3605,7 +3613,7 @@
   "title": "Manufacturing Engineering Intern Spring 2027",
   "location": "Middle River, MD",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
-  "posted": "2026-12-15",
+  "posted": "2026-12-18",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -3622,7 +3630,7 @@
   "title": "Manufacturing Engineering Intern Spring 2027",
   "location": "Long Beach, CA",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
-  "posted": "2026-12-15",
+  "posted": "2026-12-18",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -3639,7 +3647,7 @@
   "title": "Quality Engineering Intern Spring 2027",
   "location": "Long Beach, CA",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042031003",
-  "posted": "2026-12-15",
+  "posted": "2026-12-18",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -3663,7 +3671,6 @@
   "hw": "maybe",
   "tier": "startup",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-25",
@@ -3681,8 +3688,7 @@
   "hw": "electrical engineering",
   "tier": "big",
   "sources": [
-   "greenhouse",
-   "internlist:coop"
+   "greenhouse"
   ],
   "first_seen": "2026-11-10",
   "last_seen": "2026-12-18"
@@ -5569,7 +5575,6 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -5587,7 +5592,6 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
@@ -6253,7 +6257,6 @@
   "hw": "characterization",
   "tier": "big",
   "sources": [
-   "jobspy:linkedin",
    "oracle_hcm"
   ],
   "first_seen": "2026-11-05",
@@ -6271,8 +6274,6 @@
   "hw": "layout",
   "tier": "big",
   "sources": [
-   "jobspy:indeed",
-   "jobspy:linkedin",
    "oracle_hcm"
   ],
   "first_seen": "2026-12-15",
@@ -8085,23 +8086,6 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-18"
- },
- {
-  "company": "Nokia",
-  "title": "TRX Engineer Co-op",
-  "location": "United States",
-  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616",
-  "posted": "2026-12-15",
-  "deadline": "",
-  "term": "coop-unspecified",
-  "rank": "B",
-  "hw": "maybe",
-  "tier": "big",
-  "sources": [
-   "oracle_hcm"
-  ],
-  "first_seen": "2026-12-15",
   "last_seen": "2026-12-18"
  },
  {
@@ -13057,6 +13041,23 @@
  },
  {
   "company": "Nokia",
+  "title": "Bell Labs RFIC Design Intern",
+  "location": "United States",
+  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43011",
+  "posted": "2026-12-18",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "rfic",
+  "tier": "big",
+  "sources": [
+   "oracle_hcm"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "company": "Nokia",
   "title": "Optics Mfg Industrial Engineering Intern",
   "location": "United States",
   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42619",
@@ -13070,6 +13071,23 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-08",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "company": "Nokia",
+  "title": "Quantum Optics and RF Hardware Intern",
+  "location": "United States",
+  "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42799",
+  "posted": "2026-12-18",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware,optics,rf",
+  "tier": "big",
+  "sources": [
+   "oracle_hcm"
+  ],
+  "first_seen": "2026-12-18",
   "last_seen": "2026-12-18"
  },
  {
@@ -13921,6 +13939,23 @@
    "successfactors"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "company": "Seagate",
+  "title": "Head Failure Analysis Intern",
+  "location": "",
+  "url": "https://seagatecareers.com/job/Head-Failure-Analysis-Intern/15061-en_US",
+  "posted": "2026-09-15",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "failure analysis",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-12-15",
   "last_seen": "2026-12-18"
  },
  {
@@ -14870,7 +14905,6 @@
   "hw": "validation",
   "tier": "big",
   "sources": [
-   "github:vanshb03-summer",
    "successfactors"
   ],
   "first_seen": "2026-12-10",

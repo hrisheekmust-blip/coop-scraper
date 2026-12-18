@@ -31066,7 +31066,7 @@
 },
 "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42879": {
 "first_seen": "2026-12-16",
-"title": "Nokia Bell Labs RFIC Research Co-op",
+"title": "Bell Labs RFIC Research Co-op",
 "company": "Nokia",
 "desc": ""
 },
@@ -31524,6 +31524,36 @@
 "first_seen": "2026-12-18",
 "title": "Process Engineer Intern - VMEC",
 "company": "Micron Technology",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/planetlabs/jobs/8458221": {
+"first_seen": "2026-12-18",
+"title": "Intern, RF Engineer",
+"company": "Planet Labs",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009": {
+"first_seen": "2026-12-18",
+"title": "MCU Software Security Summer Intern",
+"company": "Ambiq",
+"desc": ""
+},
+"https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42799": {
+"first_seen": "2026-12-18",
+"title": "Quantum Optics and RF Hardware Intern",
+"company": "Nokia",
+"desc": ""
+},
+"https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43011": {
+"first_seen": "2026-12-18",
+"title": "Bell Labs RFIC Design Intern",
+"company": "Nokia",
+"desc": ""
+},
+"https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824": {
+"first_seen": "2026-12-18",
+"title": "NBL Opto-Electronic Integration Research Coop",
+"company": "Nokia",
 "desc": ""
 }
 }
