@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "FPGA & Embedded Vision Engineer Co-op",
-"company": "Neptune Medical",
+"title": "Photonics and Optics International Co-Op",
+"company": "Nokia",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -31554,6 +31554,42 @@
 "first_seen": "2026-12-18",
 "title": "NBL Opto-Electronic Integration Research Coop",
 "company": "Nokia",
+"desc": ""
+},
+"https://go.vansh.nyc/251": {
+"first_seen": "2026-12-18",
+"title": "Student Assistant Intern, High-Frequency ASIC Design",
+"company": "Brookhaven Lab",
+"desc": ""
+},
+"https://go.vansh.nyc/24T": {
+"first_seen": "2026-12-18",
+"title": "Electrical Hardware Engineering Intern, Digital",
+"company": "Lanteris Space",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502538822": {
+"first_seen": "2026-12-18",
+"title": "Electrical Engineering Intern",
+"company": "Valorantum",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504139991": {
+"first_seen": "2026-12-18",
+"title": "RF Test Engineering Intern (Summer 2027)",
+"company": "Impulse Space",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503782600": {
+"first_seen": "2026-12-18",
+"title": "2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operational Intelligence)",
+"company": "Genentech",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502553231": {
+"first_seen": "2026-12-18",
+"title": "Digital IC Design Intern, BS - Summer 2027",
+"company": "Marvell Technology",
 "desc": ""
 }
 }
