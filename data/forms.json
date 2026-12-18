@@ -33142,7 +33142,7 @@
 "company": "Formlabs",
 "role": "Manufacturing Engineering Intern (Winter/Spring 2027)",
 "link": "https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817",
-"attempted": 1797552168,
+"attempted": 1797556956,
 "apply_url": "https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -40667,7 +40667,7 @@
 "company": "Quantinuum",
 "role": "Photonic Integrated Circuit Design Intern",
 "link": "https://simplify.jobs/jobs/click/7c5b5c68-c8bb-439a-8e46-f121d04eec2a",
-"attempted": 1797552168,
+"attempted": 1797556956,
 "apply_url": "https://jobs.eu.lever.co/quantinuum/ef4b4db2-4ce1-47f5-bfd1-12dfc8a90107/apply?lever-source=Simplify",
 "portal": "lever",
 "error": "ValueError: no company/id in url",
@@ -112910,7 +112910,7 @@
 "company": "Bobcat Company",
 "role": "Test Engineer Student Experience - Summer 2027",
 "link": "https://www.linkedin.com/jobs/view/4470632322",
-"attempted": 1795912086,
+"attempted": 1797556956,
 "apply_url": "https://www.linkedin.com/jobs/view/4470632322",
 "portal": "linkedin",
 "fields": null,
@@ -112943,7 +112943,7 @@
 "company": "Formlabs",
 "role": "Hardware Systems Integration Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
-"attempted": 1797552168,
+"attempted": 1797556956,
 "apply_url": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150422,7 +150422,7 @@
 "company": "Formlabs",
 "role": "Electrical Engineering Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
-"attempted": 1797552168,
+"attempted": 1797556956,
 "apply_url": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150432,7 +150432,7 @@
 "company": "Formlabs",
 "role": "Hardware R&D Engineering Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
-"attempted": 1797552168,
+"attempted": 1797556956,
 "apply_url": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150442,7 +150442,7 @@
 "company": "Formlabs",
 "role": "Hardware Reliability Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
-"attempted": 1797552168,
+"attempted": 1797556956,
 "apply_url": "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150534,7 +150534,7 @@
 "company": "Formlabs",
 "role": "Social Media Engineering Intern (Winter/Spring 2027)",
 "link": "https://careers.formlabs.com/job/8360209/apply/?gh_jid=8360209",
-"attempted": 1797552168,
+"attempted": 1797556956,
 "apply_url": "https://careers.formlabs.com/job/8360209/apply/?gh_jid=8360209",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -172967,7 +172967,7 @@
 "company": "Cadence",
 "role": "Software Engineering Intern - Circuit Simulation",
 "link": "https://www.linkedin.com/jobs/view/4494078709",
-"attempted": 1797453015,
+"attempted": 1797556956,
 "apply_url": "https://www.linkedin.com/jobs/view/4494078709",
 "portal": "linkedin",
 "fields": null,
@@ -173287,7 +173287,7 @@
 "company": "Micron Technology",
 "role": "Intern - Technology, AMAIS",
 "link": "https://www.linkedin.com/jobs/view/4494372200",
-"attempted": 1797453015,
+"attempted": 1797556956,
 "apply_url": "https://www.linkedin.com/jobs/view/4494372200",
 "portal": "linkedin",
 "fields": null,
@@ -176799,7 +176799,7 @@
 "company": "SiMa.ai",
 "role": "VLSI CAD and Design Methodologies Intern (AI2569)",
 "link": "https://www.linkedin.com/jobs/view/4498268731",
-"attempted": 1796583569,
+"attempted": 1797556956,
 "apply_url": "https://www.linkedin.com/jobs/view/4498268731",
 "portal": "linkedin",
 "fields": null,
@@ -189787,5 +189787,277 @@
 "fields": null,
 "error": "form not public for this portal",
 "li_checked": true
+},
+"eeab6733047c3bd8": {
+"company": "ASML",
+"role": "Internship - Optical Sensor Researcher",
+"link": "https://www.linkedin.com/jobs/view/4503014347",
+"attempted": 1797556956,
+"apply_url": "https://www.linkedin.com/jobs/view/4503014347",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"96ca845e2805c007": {
+"company": "Neptune Medical",
+"role": "FPGA & Embedded Vision Engineer Co-op",
+"link": "https://www.indeed.com/viewjob?jk=4d1f562702ff6cd5",
+"attempted": 1797556956,
+"apply_url": "https://www.indeed.com/viewjob?jk=4d1f562702ff6cd5",
+"portal": "other",
+"fields": null,
+"error": "form not public for this portal"
+},
+"17f9a36cda492768": {
+"company": "AV",
+"role": "Electrical Engineering Intern",
+"link": "https://www.linkedin.com/jobs/view/4503789973",
+"attempted": 1797556956,
+"apply_url": "https://www.linkedin.com/jobs/view/4503789973",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"3b8f962cfbd45f86": {
+"company": "Planet Labs",
+"role": "Intern, Electrical Engineer",
+"link": "https://job-boards.greenhouse.io/planetlabs/jobs/8458174",
+"attempted": 1797556956,
+"apply_url": "https://boards.greenhouse.io/planetlabs/jobs/8458174",
+"portal": "greenhouse",
+"fields": [
+{
+"label": "First Name",
+"type": "input_text",
+"required": true,
+"options": []
+},
+{
+"label": "Last Name",
+"type": "input_text",
+"required": true,
+"options": []
+},
+{
+"label": "Email",
+"type": "input_text",
+"required": true,
+"options": []
+},
+{
+"label": "Phone",
+"type": "input_text",
+"required": true,
+"options": []
+},
+{
+"label": "Resume/CV",
+"type": "input_file",
+"required": true,
+"options": []
+},
+{
+"label": "LinkedIn Profile",
+"type": "input_text",
+"required": false,
+"options": []
+},
+{
+"label": "Website",
+"type": "input_text",
+"required": false,
+"options": []
+},
+{
+"label": "To make sure we are in the same solar system of expectations, what base salary are you targeting for the impact you will make? (Please provide in local currency)",
+"type": "input_text",
+"required": false,
+"options": []
+},
+{
+"label": "How did you first hear about Planet before applying for this position?",
+"type": "multi_value_single_select",
+"required": true,
+"options": [
+"BuiltIn Article",
+"BuiltIn Job Search",
+"Conference",
+"Event",
+"Glassdoor Article",
+"Glassdoor Job Search",
+"Indeed",
+"Instagram",
+"LinkedIn Company Post",
+"LinkedIn Employee Post",
+"LinkedIn Job Search",
+"News Article",
+"Other - Event",
+"Other - Job Site",
+"Other - Social Media",
+"Other - Webinar",
+"Otta",
+"Planet Event",
+"Planet Webinar"
+]
+},
+{
+"label": "If you selected 'Conference' or 'Event' for the previous question, we would love to hear which conference / event you connected with us at.",
+"type": "input_text",
+"required": false,
+"options": []
+},
+{
+"label": "How did you find this position? ",
+"type": "multi_value_single_select",
+"required": true,
+"options": [
+"BuiltIn Article",
+"BuiltIn Job Search",
+"Conference",
+"Employee Referral",
+"Event",
+"Glassdoor Article",
+"Glassdoor Job Search",
+"Indeed",
+"Instagram",
+"LinkedIn Job Post",
+"LinkedIn Employee Post",
+"LinkedIn Reach Out from Planet",
+"News Article",
+"Other - Event",
+"Other - Job Site",
+"Other - Social Media",
+"Other - Webinar",
+"Otta",
+"Planet Event",
+"Planet Careers Page",
+"Planet Webinar"
+]
+},
+{
+"label": "Why Planet?",
+"type": "textarea",
+"required": false,
+"options": []
+},
+{
+"label": "This internship is an onsite position in our San Francisco office. Are you able to relocate to San Francisco/Bay Area for the summer?",
+"type": "multi_value_single_select",
+"required": true,
+"options": [
+"Yes",
+"No"
+]
+},
+{
+"label": "Do you reside in or maintain an established permanent residence in any of the following countries: Cuba, Iran, North Korea, Syria, or the following territories of Ukraine (Luhansk, Donetsk, Crimea)?",
+"type": "multi_value_single_select",
+"required": true,
+"options": [
+"Yes",
+"No"
+]
+},
+{
+"label": "As the position you are applying for requires access to export controlled technology, we must ask the following questions for the sole purpose of ensuring compliance with U.S. rules concerning the export of controlled or protected technologies or information, including but not limited to U.S. State Department regulations at 22 C.F.R. Part 120 et seq., the U.S. Department of Commerce\u2019s Export Administration Regulations found in 15 C.F.R. Part 730 et seq., and the Office of Foreign Assets Control, Department of the Treasury Regulations at 31 C.F.R. Part 500 et seq., as may be amended (collectively, \u201cExport Control Laws\u201d).\n\n\nIf you do wish to be considered for this position whose activities are subject to the Export Control Laws, then you must answer the following question:",
+"type": "multi_value_single_select",
+"required": true,
+"options": [
+"(a) a citizen of the United States;",
+"(b) a U.S. national (*);",
+"(c) a lawful permanent resident of the United States (green card holder); or",
+"(d) a person admitted into the United States as an asylee or refugee:"
+]
+},
+{
+"label": "Longitude",
+"type": "input_hidden",
+"required": true,
+"options": []
+},
+{
+"label": "Latitude",
+"type": "input_hidden",
+"required": true,
+"options": []
+},
+{
+"label": "Location",
+"type": "input_text",
+"required": true,
+"options": []
+},
+{
+"label": "VeteranStatus",
+"type": "multi_value_single_select",
+"required": false,
+"options": [
+"I don't wish to answer",
+"I identify as one or more of the classifications of a protected veteran",
+"I am not a protected veteran"
+],
+"eeo": true
+},
+{
+"label": "Race",
+"type": "multi_value_single_select",
+"required": false,
+"options": [
+"Decline To Self Identify",
+"Two or More Races",
+"Native Hawaiian or Other Pacific Islander",
+"White",
+"Hispanic or Latino",
+"Black or African American",
+"Asian",
+"American Indian or Alaskan Native"
+],
+"eeo": true
+},
+{
+"label": "Gender",
+"type": "multi_value_single_select",
+"required": false,
+"options": [
+"Decline To Self Identify",
+"Female",
+"Male"
+],
+"eeo": true
+}
+],
+"error": "",
+"closed": false,
+"fetched": "2026-12-18T01:22Z"
+},
+"146a81d90d27a7d2": {
+"company": "Siemens Digital Industries Software",
+"role": "Strategic Student Program: Cross-Domain Manufacturing Systems Engineering Intern (T&I, Summer 2027)",
+"link": "https://www.linkedin.com/jobs/view/4502321984",
+"attempted": 1797556956,
+"apply_url": "https://www.linkedin.com/jobs/view/4502321984",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"8d0bedd3babcc147": {
+"company": "Skyworks",
+"role": "RFIC Design Co-op",
+"link": "https://simplify.jobs/jobs/click/e32db610-407f-4227-8414-30ed8774fabd",
+"attempted": 1797556956,
+"apply_url": "https://careers.skyworksinc.com/job/Irvine-RFIC-Design-Co-Op-(WinterSpring-2027)-CA-92617/78365-en_US/?ats=successfactors&utm_source=Simplify",
+"portal": "successfactors",
+"fields": null,
+"error": "form not public for this portal"
+},
+"bac4f36e0df91cab": {
+"company": "Navitas Semiconductor",
+"role": "Student Services and  Experience Officer - Accommodation",
+"link": "https://jobs.smartrecruiters.com/navitas/6000000001659499",
+"attempted": 1797556956,
+"apply_url": "https://jobs.smartrecruiters.com/navitas/6000000001659499",
+"portal": "smartrecruiters",
+"fields": null,
+"error": "form not public for this portal"
 }
 }

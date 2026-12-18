@@ -1,79 +1,79 @@
 fetching ATS boards…
-  SpaceX                       greenhouse      3561 jobs  1.6s
-  Astera Labs                  greenhouse       187 jobs  0.3s
+  SpaceX                       greenhouse      3574 jobs  1.7s
+  Astera Labs                  greenhouse       186 jobs  0.1s
   Lightmatter                  greenhouse        84 jobs  0.1s
   Tenstorrent                  greenhouse       144 jobs  0.1s
-  Anduril                      greenhouse      2641 jobs  1.8s
+  Anduril                      greenhouse      2642 jobs  1.8s
   Hudson River Trading         greenhouse        81 jobs  0.1s
   Jump Trading                 greenhouse        58 jobs  0.1s
-  DRW                          greenhouse       142 jobs  0.1s
+  DRW                          greenhouse       142 jobs  0.2s
   IMC                          greenhouse       136 jobs  0.1s
-  Optiver                      greenhouse       133 jobs  0.2s
-  Zipline                      greenhouse       276 jobs  0.2s
-  Relativity Space             greenhouse       351 jobs  0.2s
-  PsiQuantum                   greenhouse        97 jobs  0.2s
-  IonQ                         greenhouse       123 jobs  0.1s
-  Samsara                      greenhouse       307 jobs  0.2s
-  Waymo                        greenhouse       324 jobs  0.1s
-  Nuro                         greenhouse        90 jobs  0.1s
-  Lucid Motors                 greenhouse       611 jobs  0.7s
-  Epirus                       greenhouse        44 jobs  0.1s
-  Astranis                     greenhouse       155 jobs  0.1s
-  Vast                         greenhouse       205 jobs  0.1s
+  Optiver                      greenhouse       133 jobs  0.1s
+  Zipline                      greenhouse       276 jobs  0.3s
+  Relativity Space             greenhouse       349 jobs  0.2s
+  PsiQuantum                   greenhouse        97 jobs  0.1s
+  IonQ                         greenhouse       124 jobs  0.1s
+  Samsara                      greenhouse       310 jobs  0.2s
+  Waymo                        greenhouse       321 jobs  0.1s
+  Nuro                         greenhouse        89 jobs  0.1s
+  Lucid Motors                 greenhouse       611 jobs  0.8s
+  Epirus                       greenhouse        45 jobs  0.3s
+  Astranis                     greenhouse       148 jobs  0.2s
+  Vast                         greenhouse       206 jobs  0.2s
   Ursa Major                   greenhouse       124 jobs  0.2s
-  Muon Space                   greenhouse       113 jobs  0.1s
-  Rocket Lab                   greenhouse       563 jobs  0.4s
-  Apptronik                    greenhouse        80 jobs  0.1s
+  Muon Space                   greenhouse       112 jobs  0.1s
+  Rocket Lab                   greenhouse       561 jobs  0.4s
+  Apptronik                    greenhouse        81 jobs  0.1s
   Figure AI                    greenhouse       116 jobs  0.1s
-  Agility Robotics             greenhouse        59 jobs  0.1s
-  SambaNova                    greenhouse        97 jobs  0.1s
-  Varda Space                  greenhouse       118 jobs  0.1s
-  Oura                         greenhouse        99 jobs  0.1s
-  Anello Photonics             greenhouse         6 jobs  0.1s
-  Vannevar Labs                greenhouse        34 jobs  0.1s
+  Agility Robotics             greenhouse        58 jobs  0.1s
+  SambaNova                    greenhouse        97 jobs  0.2s
+  Varda Space                  greenhouse       118 jobs  0.4s
+  Oura                         greenhouse       100 jobs  0.1s
+  Anello Photonics             greenhouse         6 jobs  0.0s
+  Vannevar Labs                greenhouse        35 jobs  0.1s
   Kodiak                       greenhouse        43 jobs  0.1s
   Motional                     greenhouse        66 jobs  0.1s
   Torc Robotics                greenhouse        33 jobs  0.1s
-  Planet Labs                  greenhouse       128 jobs  0.1s
-  Scale AI                     greenhouse       156 jobs  0.2s
+  Planet Labs                  greenhouse       130 jobs  0.1s
+  Scale AI                     greenhouse       154 jobs  0.2s
   Anthropic                    greenhouse       721 jobs  0.4s
   May Mobility                 greenhouse        36 jobs  0.1s
-  Glydways                     greenhouse        14 jobs  0.1s
+  Glydways                     greenhouse        14 jobs  0.0s
   Butterfly Network            greenhouse        16 jobs  0.1s
   Rigetti                      lever             13 jobs  0.7s
-  Eliyan                       lever             21 jobs  0.6s
-  Atom Computing               lever             49 jobs  0.7s
-  Shield AI                    lever              0 jobs  0.4s
-  Zoox                         lever            275 jobs  0.9s
-  Aeva                         lever             50 jobs  0.9s
-  Hermeus                      lever             80 jobs  0.9s
-  Dexterity                    lever              6 jobs  0.8s
+  Eliyan                       lever             20 jobs  1.2s
+  Atom Computing               lever             50 jobs  1.4s
+  Shield AI                    lever              0 jobs  0.3s
+  Zoox                         lever            274 jobs  6.5s
+  Aeva                         lever             50 jobs  0.7s
+  Hermeus                      lever             80 jobs  0.8s
+  Dexterity                    lever              6 jobs  0.5s
   Pickle Robot                 lever             13 jobs  0.6s
-  Waabi                        lever             68 jobs  0.8s
+  Waabi                        lever             68 jobs  1.6s
   Etched                       ashby            130 jobs  0.1s
-  d-Matrix                     ashby             37 jobs  0.2s
+  d-Matrix                     ashby             37 jobs  0.0s
   MatX                         ashby             53 jobs  0.0s
   Cerebras                     ashby            113 jobs  0.0s
   WHOOP                        ashby             90 jobs  0.0s
   Specter                      ashby             36 jobs  0.1s
-  Saronic                      ashby            320 jobs  0.1s
+  Saronic                      ashby            322 jobs  0.1s
   Axelera AI                   ashby             26 jobs  0.0s
-  Lambda                       ashby            113 jobs  0.1s
-  Skydio                       ashby            193 jobs  0.1s
+  Lambda                       ashby            114 jobs  0.0s
+  Skydio                       ashby            194 jobs  0.1s
   Form Energy                  ashby            173 jobs  0.1s
-  Quadric                      ashby             18 jobs  0.2s
+  Quadric                      ashby             18 jobs  0.0s
   Physical Intelligence        ashby             40 jobs  0.0s
   1X                           ashby            139 jobs  0.0s
-  Impulse Space                ashby              2 jobs  0.0s
-  Applied Intuition            ashby            243 jobs  0.1s
-  OpenAI                       ashby            887 jobs  0.2s
-  Wayve                        ashby            140 jobs  0.1s
+  Impulse Space                ashby              2 jobs  0.1s
+  Applied Intuition            ashby            241 jobs  0.0s
+  OpenAI                       ashby            886 jobs  0.1s
+  Wayve                        ashby            140 jobs  0.0s
   Pliant                       ashby             27 jobs  0.0s
   NVIDIA                       workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   Intel                        workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   Analog Devices               workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   Marvell                      workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
-  NXP                          workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
+  NXP                          workday        FAILED HTTPError: HTTP Error 422: Unprocessable Entity
   Microchip                    workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   Wolfspeed                    workday           91 jobs  3.1s
   Silicon Labs                 workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
@@ -88,24 +88,24 @@ fetching ATS boards…
   Cadence                      workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   Cisco                        workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   Samsung Semiconductor        workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
-  Texas Instruments            oracle_hcm       514 jobs  10.8s
-  onsemi                       oracle_hcm       355 jobs  7.4s
-  Skyworks                     successfactors_csb   247 jobs  7.9s
+  Texas Instruments            oracle_hcm       514 jobs  11.7s
+  onsemi                       oracle_hcm       355 jobs  7.2s
+  Skyworks                     successfactors_csb   247 jobs  9.0s
   Teradyne                     successfactors_csb FAILED HTTPError: HTTP Error 401: 401
   Infineon                     eightfold      FAILED HTTPError: HTTP Error 403: FORBIDDEN
   AMD                          icims          FAILED HTTPError: HTTP Error 504: Gateway Time-out
-  Amazon                       amazon            24 jobs  2.3s
+  Amazon                       amazon            24 jobs  1.8s
   Micron                       eightfold      FAILED HTTPError: HTTP Error 403: FORBIDDEN
   Qualcomm                     eightfold      FAILED HTTPError: HTTP Error 403: FORBIDDEN
   Keysight                     icims          FAILED HTTPError: HTTP Error 504: Gateway Time-out
-  Western Digital              smartrecruiters   355 jobs  1.0s
+  Western Digital              smartrecruiters   357 jobs  1.0s
   Lam Research                 eightfold      FAILED HTTPError: HTTP Error 403: FORBIDDEN
   Qorvo                        successfactors_csb FAILED HTTPError: HTTP Error 401: 401
-  Renesas                      smartrecruiters   566 jobs  1.3s
+  Renesas                      smartrecruiters   566 jobs  1.7s
   GlobalFoundries              workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   Arm                          icims          FAILED HTTPError: HTTP Error 504: Gateway Time-out
   Rambus                       icims          FAILED HTTPError: HTTP Error 504: Gateway Time-out
-  Ambarella                    workday           41 jobs  1.6s
+  Ambarella                    workday           41 jobs  1.5s
   MaxLinear                    icims          FAILED HTTPError: HTTP Error 504: Gateway Time-out
   Semtech                      workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   Vicor                        successfactors_csb FAILED HTTPError: HTTP Error 401: 401
@@ -133,327 +133,220 @@ fetching ATS boards…
   Eaton                        eightfold      FAILED HTTPError: HTTP Error 403: FORBIDDEN
   Waters Corporation           icims          FAILED HTTPError: HTTP Error 504: Gateway Time-out
   Symbotic                     workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
-  Commonwealth Fusion Systems  lever            142 jobs  1.0s
+  Commonwealth Fusion Systems  lever            142 jobs  0.9s
   ChipAgents                   ashby             21 jobs  0.0s
   Atomic Semi                  ashby          FAILED HTTPError: HTTP Error 404: Not Found
-  Empower Semiconductor        workday           41 jobs  5.0s
-  Movandi                      smartrecruiters     1 jobs  0.3s
+  Empower Semiconductor        workday           41 jobs  4.2s
+  Movandi                      smartrecruiters     1 jobs  0.2s
   Nexperia                     workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   SK hynix America             greenhouse        65 jobs  0.1s
-  nEye Systems                 lever             17 jobs  0.7s
+  nEye Systems                 lever             17 jobs  0.6s
   QuEra                        greenhouse        86 jobs  0.1s
-  Alphawave Semi               workday            0 jobs  1.5s
+  Alphawave Semi               workday            0 jobs  1.4s
   Ambiq                        greenhouse        44 jobs  0.1s
   Tetramem                     smartrecruiters     6 jobs  0.2s
   Leidos                       workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   Curtiss-Wright               workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   Moog                         workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
   Teledyne FLIR                workday        FAILED HTTPError: HTTP Error 429: Too Many Requests
-  Honeywell                    oracle_hcm       609 jobs  14.5s
-  Juniper Networks             oracle_hcm         0 jobs  1.6s
-  Emerson                      oracle_hcm       613 jobs  18.3s
-  Nokia                        oracle_hcm       297 jobs  6.9s
+  Honeywell                    oracle_hcm       609 jobs  14.6s
+  Juniper Networks             oracle_hcm         0 jobs  2.8s
+  Emerson                      oracle_hcm       605 jobs  18.8s
+  Nokia                        oracle_hcm       291 jobs  6.9s
   Cirrus Logic                 greenhouse         8 jobs  0.1s
-  Lattice Semiconductor        greenhouse         8 jobs  0.2s
-  Seagate                      successfactors_csb   208 jobs  6.8s
-  BAE Systems                  phenom           335 jobs  1.0s
+  Lattice Semiconductor        greenhouse         8 jobs  0.1s
+  Seagate                      successfactors_csb   209 jobs  5.8s
+  BAE Systems                  phenom           347 jobs  0.9s
   General Dynamics Mission Systems icims          FAILED HTTPError: HTTP Error 504: Gateway Time-out
-  Navitas Semiconductor        smartrecruiters    43 jobs  0.3s
+  Navitas Semiconductor        smartrecruiters    44 jobs  0.3s
   Arista Networks              smartrecruiters   224 jobs  0.6s
   Analog Devices Maxim         smartrecruiters     3 jobs  0.2s
-  Wabtec                       smartrecruiters   710 jobs  1.0s
-  Formlabs                     greenhouse       275 jobs  0.2s
-  Markforged                   greenhouse         4 jobs  0.1s
-  Thermo Fisher Scientific     phenom           132 jobs  0.9s
-  Toast                        greenhouse       303 jobs  0.2s
+  Wabtec                       smartrecruiters   710 jobs  0.9s
+  Formlabs                     greenhouse       275 jobs  0.1s
+  Markforged                   greenhouse         4 jobs  0.0s
+  Thermo Fisher Scientific     phenom           130 jobs  0.8s
+  Toast                        greenhouse       305 jobs  0.2s
   Rapid Micro Biosystems       lever              7 jobs  0.6s
   Fractile                     ashby             20 jobs  0.0s
   Extropic                     ashby             10 jobs  0.0s
   Normal Computing             ashby             31 jobs  0.0s
-  Lumotive                     lever             14 jobs  0.7s
-  Substrate                    ashby              7 jobs  0.1s
+  Lumotive                     lever             14 jobs  0.6s
+  Substrate                    ashby              7 jobs  0.0s
   Kioxia America               smartrecruiters    31 jobs  0.2s
-  Rain AI                      ashby             46 jobs  0.0s
-  Lawrence Livermore National Laboratory smartrecruiters   201 jobs  0.3s
-  NASA JPL                     phenom            14 jobs  0.5s
-  Ultra Electronics            ashby              4 jobs  0.1s
-  Palantir                     lever            314 jobs  1.5s
-  Mach Industries              greenhouse       199 jobs  0.2s
+  Rain AI                      ashby             46 jobs  0.1s
+  Lawrence Livermore National Laboratory smartrecruiters   200 jobs  0.3s
+  NASA JPL                     phenom            13 jobs  0.9s
+  Ultra Electronics            ashby              4 jobs  0.0s
+  Palantir                     lever            314 jobs  1.4s
+  Mach Industries              greenhouse       199 jobs  0.1s
 fetching GitHub lists…
-  github:vanshb03-offseason: 440 rows
-  github:vanshb03-summer: 2421 rows
+  github:vanshb03-offseason: 438 rows
+  github:vanshb03-summer: 2417 rows
   github:sndsh404: 135 rows
   github:hardware-internships-2027: 33 rows
 fetching internlist.org (Simplify) lists…
-  internlist:coop             2361 jobs  10.5s
-  internlist:winter-spring    3796 jobs  21.2s
+  internlist:coop             2350 jobs  10.4s
+  internlist:winter-spring    3792 jobs  21.1s
 LinkedIn/Indeed sweep…
-WARNING:jobspy.linkedin:job 4451961040: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4460837305: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4500785698: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4478843460: response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'electrical engineering co-op spring 2027': 3 new
+WARNING:jobspy.linkedin:job 4503258308: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4503225990: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4487256182: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503771511: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502281317: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4501196621: response status code 429 (blocked: use a proxy)
-ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'electrical engineering co-op spring 2027': 25 new
-ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'hardware engineer co-op 2027': 12 new
-WARNING:jobspy.linkedin:job 4486528471: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503284537: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4501184908: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4500350296: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503007546: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4470633480: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4468163658: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4478176899: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4474118773: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503268620: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4493451052: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4487559109: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4469424705: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4452628005: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4495218465: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4485022746: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4492660233: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4501807226: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4496712582: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4500785698: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494449442: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4501898372: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4493953565: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502710854: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502779976: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4486351087: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502273030: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4501100095: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502797992: response status code 429 (blocked: use a proxy)
-  jobspy 'analog design intern 2027': 48 new
+WARNING:jobspy.linkedin:job 4503437160: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4466974866: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4487077337: response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'hardware engineer co-op 2027': 22 new
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'analog design intern 2027': 8 new
 ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
   jobspy 'ASIC intern spring 2027': 0 new
+WARNING:jobspy.linkedin:job 4487741603: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4470632322: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503759276: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4500785698: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494105924: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4500370498: response status code 429 (blocked: use a proxy)
 ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'test engineer co-op 2027': 4 new
-ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'silicon engineering intern spring 2027': 0 new
-WARNING:jobspy.linkedin:job 4502732043: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4486455806: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4479236235: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4468406075: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502752774: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4486469361: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4501120163: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502009979: response status code 429 (blocked: use a proxy)
+  jobspy 'test engineer co-op 2027': 15 new
 WARNING:jobspy.linkedin:job 4494753409: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4500350296: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502005496: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503253478: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502775736: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502027168: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503225990: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494942649: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502145812: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4487256182: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502793955: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4493948699: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502165844: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4476044682: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4501626055: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502786763: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4478787057: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503209842: response status code 429 (blocked: use a proxy)
-  jobspy 'RF engineer co-op': 31 new
-ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'semiconductor co-op': 14 new
-WARNING:jobspy.linkedin:job 4494735793: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494736766: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4469315805: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4481630923: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503258308: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4477858996: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502795995: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502786763: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4442094536: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4478176899: response status code 429 (blocked: use a proxy)
-ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'design verification intern 2027': 42 new
-ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'physical design intern 2027': 35 new
-WARNING:jobspy.linkedin:job 4494304607: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4495259502: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502798988: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503019137: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503008389: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494735793: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503718472: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4468517378: response status code 429 (blocked: use a proxy)
-ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'semiconductor startup intern': 7 new
-WARNING:jobspy.linkedin:job 4468085938: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4477858996: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4488066509: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4486443607: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4492660233: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4468096224: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4502009979: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4478169798: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503296179: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4479508872: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502762222: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503284537: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503099874: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4475469787: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4486528471: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4488110300: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4487256182: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494709109: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4385399156: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4468510610: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4501697170: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502295832: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494316234: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4500359864: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503019137: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4484670150: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502282438: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502768049: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503437160: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4486044737: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494372200: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4477989809: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4501184908: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4501834543: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4487559109: response status code 429 (blocked: use a proxy)
-  jobspy 'chip design startup intern': 19 new
+WARNING:jobspy.linkedin:job 4502786763: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4493956542: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4442094536: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4498268731: response status code 429 (blocked: use a proxy)
 ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'EDA intern': 7 new
-WARNING:jobspy.linkedin:job 4501185828: response status code 429 (blocked: use a proxy)
+  jobspy 'silicon engineering intern spring 2027': 19 new
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'RF engineer co-op': 1 new
+WARNING:jobspy.linkedin:job 4501184908: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4502790625: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4500785698: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4502754934: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494368635: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4487006248: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4468510610: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4468085938: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4468085935: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4502324233: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4500753521: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4484593021: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4411529333: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4502258416: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503739749: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4502491320: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4502718446: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503247793: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4501123199: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4502322359: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503775473: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4478708497: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503767720: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4501118389: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503258308: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503024549: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4502009979: response status code 429 (blocked: use a proxy)
+  jobspy 'semiconductor co-op': 45 new
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'design verification intern 2027': 26 new
+WARNING:jobspy.linkedin:job 4501834115: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4501613171: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4502794442: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4501100095: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503476268: response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'physical design intern 2027': 43 new
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'semiconductor startup intern': 0 new
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'chip design startup intern': 0 new
+WARNING:jobspy.linkedin:job 4468942118: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494093260: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4501636691: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494099060: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494736766: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4465371511: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4498268731: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4502737008: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4502302610: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4492660233: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4487064428: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494735793: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4493982846: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494078709: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4501839927: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4483100942: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503018044: response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'EDA intern': 24 new
 WARNING:jobspy.linkedin:job 4496720308: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494735793: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4502603493: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4501198279: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4502768792: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4501154713: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494736766: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4501156694: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502799887: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4501103006: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4485022746: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4501150863: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503259207: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503258308: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496712582: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4502777724: response status code 429 (blocked: use a proxy)
 ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'silicon photonics intern': 13 new
+  jobspy 'silicon photonics intern': 16 new
 ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
   jobspy 'AI chip startup intern': 0 new
-WARNING:jobspy.linkedin:job 4468096224: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4486484784: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4478169798: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4501184908: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502773648: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4500350296: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4493451052: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4487559109: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503268620: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4474118773: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4495218465: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502710854: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4484640149: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503296179: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4475469787: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4502009979: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4486528471: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4477858996: response status code 429 (blocked: use a proxy)
 ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
   jobspy 'analog mixed-signal intern': 8 new
-WARNING:jobspy.linkedin:job 4503029527: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4468299424: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494317073: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503751998: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503042153: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502281424: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4486984758: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4500413868: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494735793: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494736766: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502115434: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4487221687: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502614347: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4501874557: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4493451052: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4460838302: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503405251: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4385399156: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502730190: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4460094745: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502295832: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502273907: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502777724: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502790075: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502268170: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4500373276: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502302354: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494802125: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4486351087: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503289773: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4495218465: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4449103772: response status code 429 (blocked: use a proxy)
-  jobspy 'chiplet intern': 29 new
-WARNING:jobspy.linkedin:job 4468096224: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503718472: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502009979: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4500350296: response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'chiplet intern': 0 new
+WARNING:jobspy.linkedin:job 4501184908: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4477858996: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4486528471: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4500785698: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4468163658: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4475469787: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4503284537: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4478169798: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503268620: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4502752774: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496712582: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4492660233: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4502464062: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4501120163: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4493956542: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4486337457: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4468404086: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4502005496: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4468942118: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4501100095: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4478716901: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4486484784: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4494942649: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4502786763: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503908493: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4501191319: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4478176899: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502027168: response status code 429 (blocked: use a proxy)
-  jobspy 'RFIC intern': 4 new
-ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'power semiconductor intern': 16 new
-WARNING:jobspy.linkedin:job 4494368635: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4460828553: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4468942118: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4477858996: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4449103772: response status code 429 (blocked: use a proxy)
-ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'semiconductor intern spring': 4 new
-WARNING:jobspy.linkedin:job 4478169798: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4442094536: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503258308: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4486044737: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4468085935: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4468405078: response status code 429 (blocked: use a proxy)
+  jobspy 'RFIC intern': 22 new
+WARNING:jobspy.linkedin:job 4503442096: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503284537: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503718472: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503437160: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4484670150: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4486528471: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4502762222: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4486443607: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4468510610: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4477858996: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502281424: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494372200: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4487559109: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502107643: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4479508872: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4460818728: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4487077337: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4385399156: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4469424705: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503099874: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4475469787: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503019137: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4488110300: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4495218465: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4501697170: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4492660233: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4500360725: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4450749611: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503277822: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494092980: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494368635: response status code 429 (blocked: use a proxy)
 ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'chip startup engineering intern 2027': 12 new
-openings: 15 | sheet.csv: 1069 {'CHIP': 335, 'HARDWARE': 307, 'MAYBE': 193, 'ADJACENT': 234} {'APPLY NOW': 178, 'APPLY': 251, 'SOON': 33, 'WATCH': 607} | watchlist: 101 | events: 7
+  jobspy 'power semiconductor intern': 23 new
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'semiconductor intern spring': 1 new
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'chip startup engineering intern 2027': 0 new
+openings: 11 | sheet.csv: 1038 {'CHIP': 333, 'HARDWARE': 278, 'MAYBE': 194, 'ADJACENT': 233} {'APPLY NOW': 161, 'APPLY': 254, 'SOON': 22, 'WATCH': 601} | watchlist: 101 | events: 7
 
-raw=32613 kept=960 new=8 rejected=31538
-rank: {'A': 374, 'B': 194, 'C': 392}  reject reasons: {'not intern': 21987, 'no hardware keyword': 5573, 'software only': 2194, 'excluded title': 1625, 'non-US': 147, 'phd/ms only': 10, 'summer 2026 (past)': 1, 'fall only': 1}
+raw=32543 kept=929 new=8 rejected=31509
+rank: {'A': 360, 'B': 184, 'C': 385}  reject reasons: {'not intern': 21999, 'no hardware keyword': 5553, 'software only': 2170, 'excluded title': 1625, 'non-US': 149, 'phd/ms only': 11, 'summer 2026 (past)': 1, 'fall only': 1}

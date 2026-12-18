@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Firmware Engineering Co-Op (Fall 2027)",
-"company": "Tektronix",
+"title": "FPGA & Embedded Vision Engineer Co-op",
+"company": "Neptune Medical",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -28882,7 +28882,7 @@
 },
 "https://simplify.jobs/jobs/click/1bf66123-b5cc-4e7a-bf00-983666df4088": {
 "first_seen": "2026-12-06",
-"title": "Product Test Engineer Co-op",
+"title": "Product Engineer Co-op",
 "company": "Skyworks",
 "desc": ""
 },
@@ -31410,6 +31410,54 @@
 "first_seen": "2026-12-17",
 "title": "Intern/Co-op - Refining Electrical Engineering (Fall 2027)",
 "company": "Marathon Petroleum Corporation",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/planetlabs/jobs/8458174": {
+"first_seen": "2026-12-18",
+"title": "Intern, Electrical Engineer",
+"company": "Planet Labs",
+"desc": ""
+},
+"https://jobs.smartrecruiters.com/navitas/6000000001659499": {
+"first_seen": "2026-12-18",
+"title": "Student Services and  Experience Officer - Accommodation",
+"company": "Navitas Semiconductor",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/cb7bb3f3-8859-4af2-a24d-bbffc2c2518f": {
+"first_seen": "2026-12-18",
+"title": "Electrical and Traction Power Engineer Co-op",
+"company": "HNTB",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/e32db610-407f-4227-8414-30ed8774fabd": {
+"first_seen": "2026-12-18",
+"title": "RFIC Design Co-op",
+"company": "Skyworks",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502322359": {
+"first_seen": "2026-12-18",
+"title": "Robotic Controls Engineer Co-op",
+"company": "mundane",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503014347": {
+"first_seen": "2026-12-18",
+"title": "Internship - Optical Sensor Researcher",
+"company": "ASML",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503789973": {
+"first_seen": "2026-12-18",
+"title": "Electrical Engineering Intern",
+"company": "AV",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502321984": {
+"first_seen": "2026-12-18",
+"title": "Strategic Student Program: Cross-Domain Manufacturing Systems Engineering Intern (T&I, Summer 2027)",
+"company": "Siemens Digital Industries Software",
 "desc": ""
 }
 }
