@@ -1,14 +1,8 @@
 # New postings — 2026-12-19
 
-5 new of 945 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
+0 new of 945 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
 
-| Rank | Term | Company | Role | Location | Posted | Link |
-|---|---|---|---|---|---|---|
-| A | summer | CMTA, Inc. | Electrical Engineer Intern/Co-op Summer 2027 | Arlington, VA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4453147102) |
-| C | unspecified | Tech World Networking | Electrical Engineering Intern | Milpitas, CA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4502587610) |
-| A | summer | Nokia | NBL Opto-Electronic Integration Research Coop | New Providence, NJ, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4501604008) |
-| C | unspecified | ByteDance | Research Scientist - Intern (Video and Edge, Multimedia Lab) - 2027 Start | San Diego, CA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4487099128) |
-| A | spring | Crosslinked | Cell Test Engineer Intern (Spring 2027 - Jan/Feb 2027 start) | Broomfield, CO, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503353998) |
+_nothing new today_
 
 ## All tracked
 
