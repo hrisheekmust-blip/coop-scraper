@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Photonics and Optics International Co-Op",
-"company": "Nokia",
+"title": "FPGA & Embedded Vision Engineer Co-op",
+"company": "Neptune Medical",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -31090,7 +31090,7 @@
 },
 "https://www.linkedin.com/jobs/view/4501184908": {
 "first_seen": "2026-12-16",
-"title": "Nokia Bell Labs RFIC Research Co-op",
+"title": "Bell Labs RFIC Research Co-op",
 "company": "Nokia",
 "desc": ""
 },
@@ -31590,6 +31590,90 @@
 "first_seen": "2026-12-18",
 "title": "Digital IC Design Intern, BS - Summer 2027",
 "company": "Marvell Technology",
+"desc": ""
+},
+"https://go.vansh.nyc/25o": {
+"first_seen": "2026-12-19",
+"title": "Software Engineering Intern, FPGA",
+"company": "Apex Technology, Inc.",
+"desc": ""
+},
+"https://go.vansh.nyc/25h": {
+"first_seen": "2026-12-19",
+"title": "Design Engineer Intern, Embedded Systems",
+"company": "Moog",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/944ba84a-aaf5-4137-8609-967d5069bdb8": {
+"first_seen": "2026-12-19",
+"title": "Electrical Engineering Co-op Intern",
+"company": "Packaging Corporation of America",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/bca550ee-7f0a-4acd-b275-13249437fc00": {
+"first_seen": "2026-12-19",
+"title": "Electrical Engineering Co-op",
+"company": "AMETEK",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502563723": {
+"first_seen": "2026-12-19",
+"title": "Bell Labs RFIC Design Intern",
+"company": "Nokia",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504165930": {
+"first_seen": "2026-12-19",
+"title": "Software Engineering (FPGA) Internship (Summer 2027)",
+"company": "Apex",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504196186": {
+"first_seen": "2026-12-19",
+"title": "Intern, RF Engineer",
+"company": "Planet",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502580038": {
+"first_seen": "2026-12-19",
+"title": "Quantum Optics and RF Hardware Intern",
+"company": "Nokia",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503311344": {
+"first_seen": "2026-12-19",
+"title": "Semiconductor Engineering Intern",
+"company": "FormFactor Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502536427": {
+"first_seen": "2026-12-19",
+"title": "Test Engineering Intern",
+"company": "Robynex Automation",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502072876": {
+"first_seen": "2026-12-19",
+"title": "Test Engineering Intern",
+"company": "Klyros Growth Solutions",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502311214": {
+"first_seen": "2026-12-19",
+"title": "Intern, Packaging Reliability Engineering",
+"company": "Ayar Labs",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504148434": {
+"first_seen": "2026-12-19",
+"title": "Internship - Optical Engineer (Co-op)",
+"company": "ASML",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504164161": {
+"first_seen": "2026-12-19",
+"title": "Cell Test Engineer Intern (Spring 2027 - Jan/Feb 2027 start)",
+"company": "Peak Energy",
 "desc": ""
 }
 }
