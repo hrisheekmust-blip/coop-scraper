@@ -635,7 +635,7 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Photonics and Optics Co-Op",
+"title": "Photonics and Optics International Co-Op",
 "company": "Nokia",
 "desc": ""
 },
@@ -31776,6 +31776,36 @@
 "first_seen": "2026-12-19",
 "title": "Cell Test Engineer Intern (Spring 2027 - Jan/Feb 2027 start)",
 "company": "Crosslinked",
+"desc": ""
+},
+"https://go.vansh.nyc/25U": {
+"first_seen": "2026-12-19",
+"title": "Embedded Systems Engineering Intern",
+"company": "Applied Visions & Software Design Solutions",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503976860": {
+"first_seen": "2026-12-19",
+"title": "Internships in Electrical or Computer Engineering",
+"company": "MITRE",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503799804": {
+"first_seen": "2026-12-19",
+"title": "Electrical Design Intern",
+"company": "ArchKey",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4488046923": {
+"first_seen": "2026-12-19",
+"title": "Sensors Engineering Intern",
+"company": "DwyerOmega",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502997514": {
+"first_seen": "2026-12-19",
+"title": "Summer Internship - Electrical Engineering",
+"company": "Radiation Test Solutions, Inc.",
 "desc": ""
 }
 }
