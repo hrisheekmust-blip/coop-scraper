@@ -635,7 +635,7 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Photonics and Optics International Co-Op",
+"title": "Photonics and Optics Co-Op",
 "company": "Nokia",
 "desc": ""
 },
@@ -31746,6 +31746,36 @@
 "first_seen": "2026-12-19",
 "title": "Process Engineer Intern - Summer 2027",
 "company": "Corning Incorporated",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4453147102": {
+"first_seen": "2026-12-19",
+"title": "Electrical Engineer Intern/Co-op Summer 2027",
+"company": "CMTA, Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502587610": {
+"first_seen": "2026-12-19",
+"title": "Electrical Engineering Intern",
+"company": "Tech World Networking",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4501604008": {
+"first_seen": "2026-12-19",
+"title": "NBL Opto-Electronic Integration Research Coop",
+"company": "Nokia",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4487099128": {
+"first_seen": "2026-12-19",
+"title": "Research Scientist - Intern (Video and Edge, Multimedia Lab) - 2027 Start",
+"company": "ByteDance",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503353998": {
+"first_seen": "2026-12-19",
+"title": "Cell Test Engineer Intern (Spring 2027 - Jan/Feb 2027 start)",
+"company": "Crosslinked",
 "desc": ""
 }
 }
