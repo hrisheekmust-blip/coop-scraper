@@ -437,21 +437,22 @@ Skyworks,Sourcing Intern,"Singapore, SGP    ",no hardware keyword,https://career
 Skyworks,Sourcing Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Sourcing-Intern/78753-en_US
 Skyworks,High-Speed Optoelectronics Co-Design PhD Intern - Summer 2027,"Irvine, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/High-Speed-Optoelectronics-Co-Design-PhD-Intern-Summer-2027/79135-en_US
 Skyworks,Optical Interconnect System Architecture & Link Optimization PhD Intern - Summer 2027,"Irvine, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Optical-Interconnect-System-Architecture-&amp;-Link-Optimization-PhD-Intern-Summer-2027/78523-en_US
-Skyworks,Software Engineer Intern,"Richardson, USA    ",software only,https://careers.skyworksinc.com/job/Software-Engineer-Intern/78751-en_US
-Skyworks,Research Engineering Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Research-Engineering-Intern/78747-en_US
-Skyworks,Lithography Process Intern,"Singapore, SGP    ",no hardware keyword,https://careers.skyworksinc.com/job/Lithography-Process-Intern/78557-en_US
-Skyworks,Data Analytics Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Data-Analytics-Intern/78719-en_US
-Skyworks,Integration Engineering Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Integration-Engineering-Intern/78794-en_US
+Skyworks,Application Engineering Intern,"Barcelona, ESP    ",no hardware keyword,https://careers.skyworksinc.com/job/Application-Engineering-Intern/78762-en_US
+Skyworks,Filter Design Intern,"Apopka, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Filter-Design-Intern/78721-en_US
+Skyworks,Application Engineering Intern,"Apopka, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Application-Engineering-Intern/78761-en_US
+Skyworks,Applications Engineering Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Applications-Engineering-Intern/78789-en_US
 Skyworks,Product Management Intern,"Greensboro, USA    ",excluded title,https://careers.skyworksinc.com/job/Product-Management-Intern/78722-en_US
 Skyworks,Product Management Intern,"Greensboro, USA    ",excluded title,https://careers.skyworksinc.com/job/Product-Management-Intern/78723-en_US
 Skyworks,SOI Design Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/SOI-Design-Intern/78725-en_US
 Skyworks,SOI Design Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/SOI-Design-Intern/78752-en_US
-Skyworks,Application Engineering Intern,"Barcelona, ESP    ",no hardware keyword,https://careers.skyworksinc.com/job/Application-Engineering-Intern/78762-en_US
 Skyworks,Design Engineering Intern,"Hillsboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Design-Engineering-Intern/78715-en_US
-Skyworks,Filter Design Intern,"Apopka, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Filter-Design-Intern/78721-en_US
-Skyworks,Application Engineering Intern,"Apopka, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Application-Engineering-Intern/78761-en_US
-Skyworks,Applications Engineering Intern,"Greensboro, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Applications-Engineering-Intern/78789-en_US
+Skyworks,Software Engineer Intern,"Richardson, USA    ",software only,https://careers.skyworksinc.com/job/Software-Engineer-Intern/78751-en_US
+Skyworks,Research Engineering Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Research-Engineering-Intern/78747-en_US
+Skyworks,Lithography Process Intern,"Singapore, SGP    ",no hardware keyword,https://careers.skyworksinc.com/job/Lithography-Process-Intern/78557-en_US
+Skyworks,AI Engineering Intern,"Barcelona, ESP    ",software only,https://careers.skyworksinc.com/job/AI-Engineering-Intern/78703-en_US
+Skyworks,Device Engineering Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Device-Engineering-Intern/78781-en_US
 Skyworks,Process Engineering Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Process-Engineering-Intern/78787-en_US
+Skyworks,Software Engineer Intern,"Bend, USA    ",software only,https://careers.skyworksinc.com/job/Software-Engineer-Intern/78780-en_US
 Skyworks,Process Engineering Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Process-Engineering-Intern/78742-en_US
 Skyworks,Supplier Quality Management Intern,"Singapore, SGP    ",no hardware keyword,https://careers.skyworksinc.com/job/Supplier-Quality-Management-Intern/78602-en_US
 Skyworks,Device and Process Development Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Device-and-Process-Development-Intern/78791-en_US
@@ -471,7 +472,6 @@ Skyworks,Summer/Fall Co-Op Applications Engineering,"Woburn, MA, USA    ",no har
 Skyworks,Test Engineering Co-op,"Ottawa, ON, CAN    ",non-US,https://careers.skyworksinc.com/job/Test-Engineering-Co-op/78394-en_US
 Skyworks,Co-Op,"Mexicali, BCN, MEX    ",no hardware keyword,https://careers.skyworksinc.com/job/Co-Op/79032-en_US
 Skyworks,Co-Op,"Taipei, TWN    ",no hardware keyword,https://careers.skyworksinc.com/job/Co-Op/78223-en_US
-Skyworks,AI Engineering Summer/Fall Co-Op,"Woburn, MA, USA    ",software only,https://careers.skyworksinc.com/job/AI-Engineering-SummerFall-Co-Op/79204-en_US
 Skyworks,Co-Op,"Austin, TX, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Co-Op/79130-en_US
 Skyworks,RF Application Engineering Co-Op,"Ottawa, ON, CAN    ",non-US,https://careers.skyworksinc.com/job/RF-Application-Engineering-Co-Op/79265-en_US
 Skyworks,Digital Supply Chain Summer/Fall Co-Op (June-Dec '27),"Irvine, CA, USA    ",excluded title,https://careers.skyworksinc.com/job/Digital-Supply-Chain-SummerFall-Co-Op-%28June-Dec-&apos;27%29/78594-en_US
@@ -489,9 +489,6 @@ Skyworks,BAW Engineering Summer/Fall Co-Op (June - Dec '27),"Irvine, CA, USA    
 Skyworks,Data Engineering Summer/Fall Co-Op (June - Dec '27),"Irvine, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Data-Engineering-SummerFall-Co-Op-%28June-Dec-&apos;27%29/78285-en_US
 Skyworks,Product Development - Assembly and Tuning Summer/Fall Co-Op (June-Dec '27),"Newbury Park, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Product-Development-Assembly-and-Tuning-SummerFall-Co-Op-%28June-Dec-&apos;27%29/79050-en_US
 Skyworks,Product Development - Assembly and Tuning Summer/Fall Co-Op (June-Dec '27),"Newbury Park, CA, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Product-Development-Assembly-and-Tuning-SummerFall-Co-Op-%28June-Dec-&apos;27%29/79091-en_US
-Skyworks,Device Engineering Intern,"Richardson, USA    ",no hardware keyword,https://careers.skyworksinc.com/job/Device-Engineering-Intern/78781-en_US
-Skyworks,AI Engineering Intern,"Barcelona, ESP    ",software only,https://careers.skyworksinc.com/job/AI-Engineering-Intern/78703-en_US
-Skyworks,Software Engineer Intern,"Bend, USA    ",software only,https://careers.skyworksinc.com/job/Software-Engineer-Intern/78780-en_US
 Amazon,"Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027","US, TX, Austin",excluded title,https://www.amazon.jobs/en/jobs/10628679/cloud-hardware-development-engineer-intern-mechanical-thermal-annapurna-labs-2027
 Amazon,"Data Center Infrastructure Engineer Intern, Summer 2027 - East","US, VA, Herndon",no hardware keyword,https://www.amazon.jobs/en/jobs/10605141/data-center-infrastructure-engineer-intern-summer-2027-east
 Amazon,"Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast","US, OR, Umatilla",no hardware keyword,https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast
@@ -537,44 +534,6 @@ Renesas,Intern- Equipment Maintenance Technician,"Palm Bay, Florida, United Stat
 Renesas,Working Student: Technical Product Management (f/m/d) Inductive Position Sensing (15h/week),"Graz, , Austria",excluded title,https://jobs.smartrecruiters.com/renesaselectronics/744000162480896
 Renesas,Mechanical Engineering Intern,"Varna, , Bulgaria",excluded title,https://jobs.smartrecruiters.com/renesaselectronics/744000161442639
 Renesas,Intern Layout Analog Design,"Catania, , Italy",non-US,https://jobs.smartrecruiters.com/renesaselectronics/744000156808359
-GlobalFoundries,Intern,IND - Karnataka - Bengaluru - North,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/IND---Karnataka---Bengaluru---North/Intern---Fab-Engineering_JR-2404025
-GlobalFoundries,Intern,MYS - Penang,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/MYS---Penang/Intern_JR-2604403
-GlobalFoundries,Polytechnic Intern - Year 2026,Singapore,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/Singapore/Polytechnic-Intern---Year-2026_JR-2503755
-GlobalFoundries,University Intern - Year 2026,Singapore,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/Singapore/University-Intern---Year-2026_JR-2503754
-GlobalFoundries,Intern - Fab Engineering (AE),Penang,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/Penang/Intern---Fab-Engineering--AE-_JR-2504307
-GlobalFoundries,Intern - AI Runtime Software,NLD - North Brabant - Eindhoven,software only,https://globalfoundries.wd1.myworkdayjobs.com/External/job/NLD---North-Brabant---Eindhoven/Intern---AI-Runtime-Software_JR-2604008
-GlobalFoundries,"2H University Intern, AI-Driven Process Intern (Advanced Process Control)",SGP - Woodlands,software only,https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/XMLNAME-2H-University-Intern--AI-Driven-Process-Intern--Advanced-Process-Control-_JR-2502691
-GlobalFoundries,2H University Intern - Technology Development,SGP - Woodlands,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/XMLNAME-2H-University-Intern---Technology-Development_JR-2502781
-GlobalFoundries,2H University Intern - PVD Equipment,SGP - Woodlands,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/XMLNAME-2H-University-Intern---PVD-Equipment_JR-2502749
-GlobalFoundries,2H University Intern - Process Integration,SGP - Woodlands,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/XMLNAME-2H-University-Intern---Process-Integration_JR-2502759
-GlobalFoundries,2H University Intern - Environmental & Sustainability,SGP - Woodlands,excluded title,https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/XMLNAME-2H-University-Intern---Environmental---Sustainability_JR-2502696
-GlobalFoundries,2H University Intern - Process Integration,SGP - Woodlands,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/XMLNAME-2H-University-Intern---Process-Integration_JR-2502758
-GlobalFoundries,APL Quantum Intern (Summer 2027),USA - New York - Malta,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/APL-Quantum-Intern--Summer-2027-_JR-2604434
-GlobalFoundries,Government Affairs Intern (Summer 2027),USA - New York - Malta,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/JR-2502836-Government-Affairs-Intern--Summer-2027-_JR-2604238
-GlobalFoundries,Industrial Engineering Intern (Summer 2027),USA - New York - Malta,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Industrial-Engineering-Intern--Summer-2027-_JR-2604575
-GlobalFoundries,AI Software Intern (Summer 2027),2 Locations,software only,https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/AI-Software-Intern--Summer-2027-_JR-2604029
-GlobalFoundries,Systems Engineering Intern (Summer 2027),USA - Texas - Richardson,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Systems-Engineering-Intern--Summer-2027-_JR-2604045
-GlobalFoundries,"Field Application Engineer Intern, Taiwan",TWN - T'ai-wan - Hsinchu,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/TWN---Tai-wan---Hsinchu/Field-Application-Engineer-Intern--Taiwan_JR-2604215
-GlobalFoundries,"Human Resources Intern, Digital & AI (Summer 2026)",USA - Texas - Austin,excluded title,https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Human-Resources-Intern--HR-Shared-Services--Summer-2026-_JR-2503145
-GlobalFoundries,2H University Intern - FR CMOS Device Engineering,Singapore,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/Singapore/Intern---FR-CMOS_JR-2503753
-GlobalFoundries,2H University Intern - Implant Process Engineering,SGP - Woodlands,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/XMLNAME-2H-University-Intern---Implant-Process-Engineering_JR-2502764
-GlobalFoundries,2H University Intern - IP Program Management & QA,SGP - Woodlands,excluded title,https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/XMLNAME-2H-University-Intern---IP-Program-Management---QA_JR-2502782
-GlobalFoundries,2H University Intern - Clean Tech Engineering Module,SGP - Woodlands,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/XMLNAME-2H-University-Intern---Clean-Tech-Engineering-Module_JR-2502753
-GlobalFoundries,2026 Skillbridge Military Internship 1 - Vermont,Essex Junction,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/Essex-Junction/XMLNAME-2026-Skillbridge-Military-Internship-1---Vermont_JR-2602233
-GlobalFoundries,2026 Skillbridge Military Internship 2 - Vermont,Essex Junction,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/Essex-Junction/XMLNAME-2026-Skillbridge-Military-Internship-2---Vermont_JR-2602234-1
-GlobalFoundries,2026 Skillbridge Military Internship 3 - Vermont,Essex Junction,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/Essex-Junction/XMLNAME-2026-Skillbridge-Military-Internship-3---Vermont_JR-2602235
-GlobalFoundries,2026 Skillbridge Military Internship 4 - Vermont,Essex Junction,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/Essex-Junction/XMLNAME-2026-Skillbridge-Military-Internship-4---Vermont_JR-2602236
-GlobalFoundries,Corporate Communications Intern (APAC) (Jan-Jun 2027),SGP - Woodlands,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/Corporate-Communications-Intern--APAC---Jan-2027-to-Jun-2027-_JR-2604212
-GlobalFoundries,Global Supply Chain & Sourcing Intern (Summer 2027),USA - New York - Malta,excluded title,https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Global-Supply-Chain---Sourcing-Intern--Summer-2027-_JR-2604471
-GlobalFoundries,"US Advanced Manufacturing Equipment Engineering Intern, Junior (Summer 2027)",USA - Vermont - Essex Junction,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/US-Advanced-Manufacturing-Equipment-Engineering-Intern--Junior--Summer-2027-_JR-2604656
-GlobalFoundries,Customer Business Manager Intern (Summer 2027),USA - Texas - Austin,excluded title,https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Customer-Business-Manager-Intern--Summer-2027-_JR-2604223
-GlobalFoundries,"US Advanced Manufacturing Equipment Engineering Intern, Junior (Summer 2027)",USA - Vermont - Essex Junction,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/US-Advanced-Manufacturing-Equipment-Engineering-Intern--Junior--Summer-2027-_JR-2604666
-GlobalFoundries,"Advanced Manufacturing Process Engineering Intern, Junior (Summer 2027)",USA - Vermont - Essex Junction,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Advanced-Manufacturing-Process-Engineering-Intern--Junior--Summer-2027-_JR-2604661
-GlobalFoundries,"Advanced Manufacturing Process Engineering Intern, Sophomore (Summer 2027)",USA - Vermont - Essex Junction,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Advanced-Manufacturing-Process-Engineering-Intern--Sophomore--Summer-2027-_JR-2604639
-GlobalFoundries,"Global Supply Chain Intern, S&OP (Summer 2027)",USA - Texas - Austin,excluded title,https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Global-Supply-Chain-Intern--S-OP--Summer-2027-_JR-2604480
-GlobalFoundries,"Tapeout Engineering Intern, Tapeout Operations (Summer 2027)",USA - Vermont - Essex Junction,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Tapeout-Engineering-Intern--Tapeout-Operations--Summer-2027-_JR-2604923
-GlobalFoundries,"Systems/Process Engineering, Tapeout Operations Intern (Summer 2027)",USA - Vermont - Essex Junction,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Systems-Process-Engineering--Tapeout-Operations-Summer-2027-_JR-2604924
-GlobalFoundries,Testsite Engineering Student,Sofia,no hardware keyword,https://globalfoundries.wd1.myworkdayjobs.com/External/job/Sofia/Testsite-Engineering-Student_JR-2606348
 Ambarella,Software Architecture Engineer Intern,US Headquarters,software only,https://ambarella.wd108.myworkdayjobs.com/Ambarella/job/US-Headquarters/Software-Architecture-Engineer-Intern_JR100365
 Ambarella,Software Engineer Intern,US Headquarters,software only,https://ambarella.wd108.myworkdayjobs.com/Ambarella/job/US-Headquarters/Software-Engineer-Intern_JR100363
 Ambarella,Algorithm Engineer Intern,US Headquarters,no hardware keyword,https://ambarella.wd108.myworkdayjobs.com/Ambarella/job/US-Headquarters/Algorithm-Engineer-Intern_JR100359
@@ -784,14 +743,15 @@ Seagate,"Environmental, Health & Safety Intern","Derry/Londonderry, GBR, ; Derry
 Seagate,AMER Public Relations Intern - Summer 2027,,no hardware keyword,https://seagatecareers.com/job/AMER-Public-Relations-Intern-Summer-2027/15490-en_US
 Seagate,Infrastructure and DevOps Engineer - Intern,,software only,https://seagatecareers.com/job/Infrastructure-and-DevOps-Engineer-Intern/15233-en_US
 Seagate,Talent Acquisition & University Relations Intern,"Bloomington, MN, USA, ",no hardware keyword,https://seagatecareers.com/job/Talent-Acquisition-&amp;-University-Relations-Intern/15447-en_US
-Seagate,Device Physics Summer Intern (PhD),"Bloomington, MN, USA, ",no hardware keyword,https://seagatecareers.com/job/Device-Physics-Summer-Intern-%28PhD%29/15411-en_US
 Seagate,AI Adoption Intern,,software only,https://seagatecareers.com/job/AI-Adoption-Intern/15158-en_US
+Seagate,Device Physics Summer Intern (PhD),"Bloomington, MN, USA, ",no hardware keyword,https://seagatecareers.com/job/Device-Physics-Summer-Intern-%28PhD%29/15411-en_US
 Seagate,Equipment Control & Data Analytics Intern,"Derry/Londonderry, GBR, ; Derry/Londonderry, GBR, BT48 0BF<br/>",no hardware keyword,https://seagatecareers.com/job/Equipment-Control-&amp;-Data-Analytics-Intern/15727-en_US
 Seagate,Research & Development Intern (Maths & Physics),"Derry/Londonderry, GBR, ; Derry/Londonderry, GBR, BT48 0BF<br/>",no hardware keyword,https://seagatecareers.com/job/Research-&amp;-Development-Intern-%28Maths-&amp;-Physics%29/15601-en_US
 Seagate,Intern - Mechanical Behavior & Failure Analysis,,excluded title,https://seagatecareers.com/job/Intern-Mechanical-Behavior-&amp;-Failure-Analysis/15590-en_US
-Seagate,"Revenue Operations Account Management Intern, Supply & Demand",,no hardware keyword,https://seagatecareers.com/job/Revenue-Operations-Account-Management-Intern%2C-Supply-&amp;-Demand/15045-en_US
 Seagate,Data Scientist Intern,,no hardware keyword,https://seagatecareers.com/job/Data-Scientist-Intern/15443-en_US
 Seagate,Data Scientist Intern,,no hardware keyword,https://seagatecareers.com/job/Data-Scientist-Intern/15442-en_US
+Seagate,Data Scientist Intern,,no hardware keyword,https://seagatecareers.com/job/Data-Scientist-Intern/15444-en_US
+Seagate,"Revenue Operations Account Management Intern, Supply & Demand",,no hardware keyword,https://seagatecareers.com/job/Revenue-Operations-Account-Management-Intern%2C-Supply-&amp;-Demand/15045-en_US
 Seagate,Identity and Access Management (IAM) Intern,"Derry/Londonderry, GBR, ; Derry/Londonderry, GBR, BT48 0BF<br/>",no hardware keyword,https://seagatecareers.com/job/Identity-and-Access-Management-%28IAM%29-Intern/15497-en_US
 Seagate,Finance Intern,,excluded title,https://seagatecareers.com/job/Finance-Intern/15621-en_US
 Seagate,Human Resources Rotational Intern - Summer 2027,"Bloomington, MN, USA, ; Longmont, CO, USA, ",excluded title,https://seagatecareers.com/job/Human-Resources-Rotational-Intern-Summer-2027/15516-en_US
@@ -811,9 +771,9 @@ Seagate,DNA Data Storage Research Intern - Summer 2027,"Shakopee, MN, USA, ",no 
 Seagate,Embedded Software Engineering Intern,"Longmont, CO, USA, ; Shakopee, MN, USA, ",software only,https://seagatecareers.com/job/Embedded-Software-Engineering-Intern/15345-en_US
 Seagate,Engineering Intern - Technical Storage Product Analysis (Summer 2027),"Longmont, CO, USA, ; Shakopee, MN, USA, ",no hardware keyword,https://seagatecareers.com/job/Engineering-Intern-Technical-Storage-Product-Analysis-%28Summer-2027%29/15606-en_US
 Seagate,"Environmental, Health, and Safety Intern","Bloomington, MN, USA, ",excluded title,https://seagatecareers.com/job/Environmental%2C-Health%2C-and-Safety-Intern/15028-en_US
-Seagate,"Data Trust Security Analysis Intern, Cryptography (Postgraduate Internship)",,no hardware keyword,https://seagatecareers.com/job/Data-Trust-Security-Analysis-Intern%2C-Cryptography-%28Postgraduate-Internship%29/15500-en_US
 Seagate,Seagate Total Rewards Summer 2027 Intern - Americas,"Longmont, CO, USA, ",no hardware keyword,https://seagatecareers.com/job/Seagate-Total-Rewards-Summer-2027-Intern-Americas/15514-en_US
 Seagate,Organic Chemistry Scientist/Engineer Intern - Summer 2027,"Longmont, CO, USA, ",no hardware keyword,https://seagatecareers.com/job/Organic-Chemistry-ScientistEngineer-Intern-Summer-2027/15271-en_US
+Seagate,"Data Trust Security Analysis Intern, Cryptography (Postgraduate Internship)",,no hardware keyword,https://seagatecareers.com/job/Data-Trust-Security-Analysis-Intern%2C-Cryptography-%28Postgraduate-Internship%29/15500-en_US
 Seagate,Account Management Intern - Summer 2027,"Bloomington, MN, USA, ; Fremont, CA, USA, ; Longmont, CO, USA, ; Shakopee, MN, USA, ",no hardware keyword,https://seagatecareers.com/job/Account-Management-Intern-Summer-2027/15673-en_US
 Seagate,Reliability Technology Intern/Software Engineering Intern,,software only,https://seagatecareers.com/job/Reliability-Technology-InternSoftware-Engineering-Intern/15182-en_US
 Seagate,Equipment Support Group (ESG) Engineer Intern - Summer 2027,"Bloomington, MN, USA, ",no hardware keyword,https://seagatecareers.com/job/Equipment-Support-Group-%28ESG%29-Engineer-Intern-Summer-2027/15605-en_US
@@ -852,8 +812,8 @@ Seagate,Lithography Process Development Engineering Intern,,no hardware keyword,
 Seagate,Chemical Engineering Intern - Slider Process Cleaning),,excluded title,https://seagatecareers.com/job/Chemical-Engineering-Intern-Slider-Process-Cleaning%29/15188-en_US
 Seagate,"GFIT Intern, Computer Vision Machine Learning",,software only,https://seagatecareers.com/job/GFIT-Intern%2C-Computer-Vision-Machine-Learning/15097-en_US
 Seagate,Manufacturing Execution Systems Intern,"Derry/Londonderry, GBR, ; Derry/Londonderry, GBR, BT48 0BF<br/>",no hardware keyword,https://seagatecareers.com/job/Manufacturing-Execution-Systems-Intern/15652-en_US
-Seagate,Computer Engineering / IT Intern - Slider Engineering,"Nakhon Ratchasima, THA, ",no hardware keyword,https://seagatecareers.com/job/Computer-Engineering-IT-Intern-Slider-Engineering/14866-en_US
 Seagate,"Environmental, Health and Safety (EHS) Digitalization Intern",,excluded title,https://seagatecareers.com/job/Environmental%2C-Health-and-Safety-%28EHS%29-Digitalization-Intern/15815-en_US
+Seagate,Computer Engineering / IT Intern - Slider Engineering,"Nakhon Ratchasima, THA, ",no hardware keyword,https://seagatecareers.com/job/Computer-Engineering-IT-Intern-Slider-Engineering/14866-en_US
 Seagate,Computer Engineering / IT Intern - Slider Engineering,"Nakhon Ratchasima, THA, ",no hardware keyword,https://seagatecareers.com/job/Computer-Engineering-IT-Intern-Slider-Engineering/14865-en_US
 Seagate,HDD Head Disc Mechanical (HDM) Integration & Data Analytics Intern,,excluded title,https://seagatecareers.com/job/HDD-Head-Disc-Mechanical-%28HDM%29-Integration-&amp;-Data-Analytics-Intern/15253-en_US
 Seagate,"Application Security and SSO Remediation Intern, Infosec Software Development",,software only,https://seagatecareers.com/job/Application-Security-and-SSO-Remediation-Intern%2C-Infosec-Software-Development/15426-en_US
@@ -873,8 +833,8 @@ Seagate,Software Engineering Intern,,software only,https://seagatecareers.com/jo
 Seagate,Maintenance Engineering Intern,,no hardware keyword,https://seagatecareers.com/job/Maintenance-Engineering-Intern/15006-en_US
 Seagate,Maintenance Engineering Intern,,no hardware keyword,https://seagatecareers.com/job/Maintenance-Engineering-Intern/15007-en_US
 Seagate,AI ML Intern,,software only,https://seagatecareers.com/job/AI-ML-Intern/15064-en_US
-Seagate,Data Engineer Intern,,software only,https://seagatecareers.com/job/Data-Engineer-Intern/15697-en_US
 Seagate,Data Analyst Intern,,excluded title,https://seagatecareers.com/job/Data-Analyst-Intern/15696-en_US
+Seagate,Data Engineer Intern,,software only,https://seagatecareers.com/job/Data-Engineer-Intern/15697-en_US
 Seagate,Process Engineering Intern,"Samut Prakan, THA, ",no hardware keyword,https://seagatecareers.com/job/Process-Engineering-Intern/14894-en_US
 Seagate,Process Engineering Intern,"Samut Prakan, THA, ",no hardware keyword,https://seagatecareers.com/job/Process-Engineering-Intern/14896-en_US
 Seagate,Process Engineering Intern,"Samut Prakan, THA, ",no hardware keyword,https://seagatecareers.com/job/Process-Engineering-Intern/14897-en_US
@@ -893,7 +853,6 @@ Seagate,Drive Test Engineeirng Intern,,no hardware keyword,https://seagatecareer
 Seagate,Engineer Read Channel -Intern,,no hardware keyword,https://seagatecareers.com/job/Engineer-Read-Channel-Intern/15283-en_US
 Seagate,Engineering Intern - Facility Engineer,,no hardware keyword,https://seagatecareers.com/job/Engineering-Intern-Facility-Engineer/15229-en_US
 Seagate,Mechanical / Chemical Engineering Intern,,excluded title,https://seagatecareers.com/job/Mechanical-Chemical-Engineering-Intern/15549-en_US
-Seagate,DLC Process Engineering Intern,"Nakhon Ratchasima, THA, ",no hardware keyword,https://seagatecareers.com/job/DLC-Process-Engineering-Intern/14877-en_US
 Seagate,Web Application Developer Intern,"Nakhon Ratchasima, THA, ",software only,https://seagatecareers.com/job/Web-Application-Developer-Intern/14943-en_US
 Seagate,Factory Sustainable Engineering Intern,"Samut Prakan, THA, ",no hardware keyword,https://seagatecareers.com/job/Factory-Sustainable-Engineering-Intern/14958-en_US
 Seagate,HSA Process for data and system Intern,,no hardware keyword,https://seagatecareers.com/job/HSA-Process-for-data-and-system-Intern/15203-en_US
@@ -1133,8 +1092,8 @@ NASA JPL,Task Order Management Intern,"Pasadena, California, United States of Am
 NASA JPL,Academic Part Time Intern,"Pasadena, California, United States of America",no hardware keyword,https://www.jpl.jobs/global/en/job/R6089/academic-part-time-intern
 NASA JPL,Business Administration Academic Part-time Intern,"Pasadena, California, United States of America",excluded title,https://www.jpl.jobs/global/en/job/R6311/business-administration-academic-part-time-intern
 NASA JPL,Business Admin (Academic Part Time Intern),"Pasadena, California, United States of America",excluded title,https://www.jpl.jobs/global/en/job/R6200/business-admin-academic-part-time-intern
-NASA JPL,Subcontracts Business Operations (Academic Part Time Intern),"Pasadena, California, United States of America",excluded title,https://www.jpl.jobs/global/en/job/R6406/subcontracts-business-operations-academic-part-time-intern
 NASA JPL,Subcontracts Business Operations (Academic Part Time Intern),"Pasadena, California, United States of America",excluded title,https://www.jpl.jobs/global/en/job/R6403/subcontracts-business-operations-academic-part-time-intern
+NASA JPL,Subcontracts Business Operations (Academic Part Time Intern),"Pasadena, California, United States of America",excluded title,https://www.jpl.jobs/global/en/job/R6406/subcontracts-business-operations-academic-part-time-intern
 Palantir,"Deployment Strategist, Internship","Paris, France",no hardware keyword,https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0
 Palantir,"Deployment Strategist, Internship - US Government","Honolulu, HI",no hardware keyword,https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e
 Palantir,Finance Operator Intern,"New York, NY",excluded title,https://jobs.lever.co/palantir/bd7766c4-6aea-4b37-8d47-a8864bb9bd69
