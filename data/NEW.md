@@ -1,28 +1,8 @@
-# New postings — 2026-12-20
+# New postings — 2026-12-21
 
-19 new of 959 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
+0 new of 960 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
 
-| Rank | Term | Company | Role | Location | Posted | Link |
-|---|---|---|---|---|---|---|
-| A | spring | moss | Spring '27 Intern - Electrical Engineering | San Francisco, CA, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504542297) |
-| A | summer | Franklin Electric | Summer 2027 Electrical/Software Engineering Co-op | Fort Wayne, IN, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4470960570) |
-| C | unspecified | MACOM | IC Design Intern | Milpitas, CA, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504530804) |
-| C | unspecified | MACOM | Design Engineer Intern | Newport Beach, CA, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504534582) |
-| A | summer | moss | Summer '27 Intern - Electrical Engineering | San Francisco, CA, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504542295) |
-| C | unspecified | Structonix Engineers | Test Engineering Intern | Milwaukee, WI, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4502839418) |
-| C | unspecified | MACOM | GaN RF Power Amplifier Applications Intern | Mesa, AZ, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504537520) |
-| C | unspecified | MACOM | Failure Analysis Engineering Intern | Newport Beach, CA, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504535567) |
-| C | unspecified | MACOM | RF IC Design Intern | Lowell, MA, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504549072) |
-| C | unspecified | MACOM | GaN RF Power Amplifier Design Intern | Morgan Hill, CA, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504544197) |
-| A | summer | MACOM | RF Linearizer Design Intern | Hamilton Township, NJ, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504538403) |
-| C | unspecified | MACOM | RF Electrical Engineering Intern - Diode Applications | Lowell, MA, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504545246) |
-| A | summer | MACOM | RF & Electrical Engineering Intern | Northampton, MA, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504549052) |
-| C | unspecified | MACOM | RF Product Engineering Intern | Lowell, MA, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504531737) |
-| C | unspecified | MACOM | Product Engineer Intern | Newport Beach, CA, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504533660) |
-| C | unspecified | MACOM | Diodes Product Engineering Intern | Lowell, MA, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504542258) |
-| C | unspecified | MACOM | Device Integration Intern | Lowell, MA, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504547133) |
-| C | unspecified | MACOM | Semiconductor Process Development Intern | Durham, NC, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504543222) |
-| C | unspecified | MACOM | GaN Device Characterization & Modeling Intern | Lowell, MA, USA | 2026-12-20 | [apply](https://www.linkedin.com/jobs/view/4504545243) |
+_nothing new today_
 
 ## All tracked
 
@@ -246,8 +226,8 @@
 | A | summer | Rocket Lab | Electrical Engineering Intern Summer 2027 | Pasadena, CA | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7998598003) |
 | A | summer | Rocket Lab | Electrical Engineering Intern Summer 2027 | Long Beach, CA | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990683003) |
 | A | spring | Rocket Lab | Ground Systems Engineering Intern Spring 2027 | Middle River, MD | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/8042094003) |
-| A | spring | Rocket Lab | Manufacturing Engineering Intern Spring 2027 | Long Beach, CA | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7984943003) |
 | A | spring | Rocket Lab | Manufacturing Engineering Intern Spring 2027 | Middle River, MD | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7987020003) |
+| A | spring | Rocket Lab | Manufacturing Engineering Intern Spring 2027 | Long Beach, CA | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7984943003) |
 | A | spring | Rocket Lab | Quality Engineering Intern Spring 2027 | Long Beach, CA | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/8042031003) |
 | A | spring | Salas O'Brien | Instrumentation and Controls Co-op - Spring 2027 | Cincinnati, OH, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4479189994) |
 | A | summer | SambaNova | AI Performance Engineer Intern  | Austin, Texas, United States; San Jose, California, United S | 2026-11-25 | [apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004) |
@@ -872,6 +852,7 @@
 | C | unspecified | Seagate | Electrical Engineering Intern - Equipment Engineering Team |  | 2026-11-06 | [apply](https://seagatecareers.com/job/Electrical-Engineering-Intern-Equipment-Engineering-Team/15461-en_US) |
 | C | unspecified | Seagate | Engineering Intern - Drive/System Process Engineer |  | 2026-11-04 | [apply](https://seagatecareers.com/job/Engineering-Intern-DriveSystem-Process-Engineer/15297-en_US) |
 | C | unspecified | Seagate | Failure Analysis Intern III (Auto Failure Analysis & Data Analytics) | Nakhon Ratchasima, THA,  | 2026-07-09 | [apply](https://seagatecareers.com/job/Failure-Analysis-Intern-III-%28Auto-Failure-Analysis-&amp;-Data-Analytics%29/14648-en_US) |
+| C | unspecified | Seagate | Head Failure Analysis Intern |  | 2026-09-15 | [apply](https://seagatecareers.com/job/Head-Failure-Analysis-Intern/15061-en_US) |
 | C | unspecified | Seagate | Industrial Engineering Intern (Wafer Operations and Technology Planning) | Derry/Londonderry, GBR, ; Derry/Londonderry, GBR, BT48 0BF<b | 2026-12-09 | [apply](https://seagatecareers.com/job/Industrial-Engineering-Intern-%28Wafer-Operations-and-Technology-Planning%29/15562-en_US) |
 | C | unspecified | Seagate | Intern - Advanced Signal Processing and Embedded Engineer |  | 2026-12-01 | [apply](https://seagatecareers.com/job/Intern-Advanced-Signal-Processing-and-Embedded-Engineer/15587-en_US) |
 | C | unspecified | Seagate | Intern - HOC Metrology Support (Materials Characterization & Data Analytics) | Nakhon Ratchasima, THA,  | 2026-11-16 | [apply](https://seagatecareers.com/job/Intern-HOC-Metrology-Support-%28Materials-Characterization-&amp;-Data-Analytics%29/15455-en_US) |
@@ -917,8 +898,8 @@
 | C | unspecified | Skyworks | Electrical Engineering Intern | Shenzen, GD, CHN     | 2026-10-15 | [apply](https://careers.skyworksinc.com/job/Electrical-Engineering-Intern/78680-en_US) |
 | C | unspecified | Skyworks | Physical Verification Intern | Greensboro, USA     | 2026-10-26 | [apply](https://careers.skyworksinc.com/job/Physical-Verification-Intern/78759-en_US) |
 | C | unspecified | Skyworks | Product Engineer Intern | Chelmsford, USA     | 2026-10-29 | [apply](https://careers.skyworksinc.com/job/Product-Engineer-Intern/78776-en_US) |
-| C | unspecified | Skyworks | Product Engineering Intern | Hillsboro, USA     | 2026-10-28 | [apply](https://careers.skyworksinc.com/job/Product-Engineering-Intern/78779-en_US) |
 | C | unspecified | Skyworks | Product Engineering Intern | Greensboro, USA     | 2026-10-28 | [apply](https://careers.skyworksinc.com/job/Product-Engineering-Intern/78778-en_US) |
+| C | unspecified | Skyworks | Product Engineering Intern | Hillsboro, USA     | 2026-10-28 | [apply](https://careers.skyworksinc.com/job/Product-Engineering-Intern/78779-en_US) |
 | C | unspecified | Skyworks | RF/Analog IC Design Intern | Fort Lauderdale, USA     | 2026-10-28 | [apply](https://careers.skyworksinc.com/job/RFAnalog-IC-Design-Intern/78750-en_US) |
 | C | unspecified | Skyworks | RFIC Design Engineering Intern | Greensboro, USA     | 2026-10-27 | [apply](https://careers.skyworksinc.com/job/RFIC-Design-Engineering-Intern/78729-en_US) |
 | C | unspecified | Skyworks | Si Mixed Signal/Digital Design Intern | Apopka, USA     | 2026-10-27 | [apply](https://careers.skyworksinc.com/job/Si-Mixed-SignalDigital-Design-Intern/78711-en_US) |
