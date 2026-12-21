@@ -1858,7 +1858,7 @@
 },
 "https://simplify.jobs/jobs/click/f8b52a77-ada4-4fa1-94b2-e82aca3d6e38": {
 "first_seen": "2026-09-18",
-"title": "Electrical Engineering Co-op",
+"title": "Electrical Engineering Spring Co-op 2027",
 "company": "CenterPoint Energy",
 "desc": ""
 },
@@ -32118,6 +32118,60 @@
 "first_seen": "2026-12-21",
 "title": "High School - Electrical Engineering Intern (C4ISR) - Summer 2027",
 "company": "BAE Systems",
+"desc": ""
+},
+"https://go.vansh.nyc/1lo": {
+"first_seen": "2026-12-21",
+"title": "Rust Software Engineering Intern, Chip Design Tools",
+"company": "fab2",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/bd6b74c9-c981-4c7e-b769-81665abf0286": {
+"first_seen": "2026-12-21",
+"title": "Packaging Engineer Co-op",
+"company": "TreeHouse Foods",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504040791": {
+"first_seen": "2026-12-21",
+"title": "Intern - Electrical Engineer - Spring 2027",
+"company": "Advanced Energy",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503105224": {
+"first_seen": "2026-12-21",
+"title": "Electrical Engineering Intern",
+"company": "Structonix Engineers",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502899602": {
+"first_seen": "2026-12-21",
+"title": "Logic Design Intern, Summer 2027 (North Reading, MA)",
+"company": "Teradyne",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4502893402": {
+"first_seen": "2026-12-21",
+"title": "Electrical Engineering Intern",
+"company": "MechNova",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504528885": {
+"first_seen": "2026-12-21",
+"title": "CAD Intern",
+"company": "MACOM",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504045385": {
+"first_seen": "2026-12-21",
+"title": "Electrical Engineering Intern",
+"company": "StructaLink Group",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4461452052": {
+"first_seen": "2026-12-21",
+"title": "Firmware Engineer Intern, BS - Summer 2027",
+"company": "Marvell Technology",
 "desc": ""
 }
 }
