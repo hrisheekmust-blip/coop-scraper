@@ -46,7 +46,6 @@
   "hw": "electrical engineer",
   "tier": "",
   "sources": [
-   "jobspy:indeed",
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-21",
@@ -877,23 +876,6 @@
  },
  {
   "company": "Astranis Space Technologies",
-  "title": "Electrical Integration Intern - RF (Summer 2027)",
-  "location": "San Francisco Bay Area",
-  "url": "https://www.linkedin.com/jobs/view/4470033537",
-  "posted": "2026-12-19",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "electrical,rf",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-11-29",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Astranis Space Technologies",
   "title": "FPGA Intern (Summer 2027)",
   "location": "San Francisco Bay Area",
   "url": "https://www.linkedin.com/jobs/view/4471186268",
@@ -1131,40 +1113,6 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "CMTA, Inc.",
-  "title": "Electrical Engineer Intern/Co-op Summer 2027",
-  "location": "West Fargo, ND, USA",
-  "url": "https://www.linkedin.com/jobs/view/4453133993",
-  "posted": "2026-12-21",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "electrical engineer",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-11-09",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "CMTA, Inc.",
-  "title": "Electrical Engineer Intern/Co-op Summer 2027",
-  "location": "Minneapolis, MN, USA",
-  "url": "https://www.linkedin.com/jobs/view/4453127993",
-  "posted": "2026-12-19",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "electrical engineer",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "CenterPoint Energy",
   "title": "Electrical Engineering Spring Co-op 2027",
   "location": "Houston, TX, USA",
@@ -1337,74 +1285,6 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Cummins Inc.",
-  "title": "Electronic Systems - Co-Op Positions",
-  "location": "Columbus, IN, USA",
-  "url": "https://www.linkedin.com/jobs/view/4470038548",
-  "posted": "2026-12-19",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "electronic",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-09-24",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Cummins Inc.",
-  "title": "Product Engineering - Co-op Positions",
-  "location": "Columbus, IN, USA",
-  "url": "https://www.linkedin.com/jobs/view/4470036647",
-  "posted": "2026-12-20",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "product engineering",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-09-24",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Cummins Inc.",
-  "title": "Product Systems Validation - Co-Op Positions",
-  "location": "Columbus, IN, USA",
-  "url": "https://www.linkedin.com/jobs/view/4470041397",
-  "posted": "2026-12-19",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "validation",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-09-24",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Diablo Tools",
-  "title": "Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools",
-  "location": "Atlanta, GA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4494571100",
-  "posted": "2026-12-21",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "digital design",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "DoorDash",
   "title": "Electrical Engineer, Intern - Labs (Summer 2027)",
   "location": "Oakland, CA, USA",
@@ -1419,23 +1299,6 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "DwyerOmega",
-  "title": "Sensors Engineering Intern",
-  "location": "Westerville, OH, USA",
-  "url": "https://www.linkedin.com/jobs/view/4488046923",
-  "posted": "2026-12-19",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "sensors",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-19",
   "last_seen": "2026-12-22"
  },
  {
@@ -1477,7 +1340,7 @@
   "title": "Summer 2027 Intern - Wealth Solutions (Boston, MA)",
   "location": "MA Boston - Federal St",
   "url": "https://empower.wd12.myworkdayjobs.com/empower/job/MA-Boston---Federal-St/Summer-2027-Intern---Wealth-Solutions--Boston--MA-_R0064252",
-  "posted": "Posted 5 Days Ago",
+  "posted": "Posted 6 Days Ago",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -1834,7 +1697,7 @@
   "title": "Hardware R&D Engineering Intern (Summer 2027)",
   "location": "Somerville, MA",
   "url": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
-  "posted": "2026-11-12",
+  "posted": "2026-12-22",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -2391,23 +2254,6 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Idaho National Laboratory",
-  "title": "Radiation-Hardened Electronics Simulation Intern - Summer 2027",
-  "location": "Idaho Falls, ID, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504306626",
-  "posted": "2026-12-19",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "electronics",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-19",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "Ingredion",
   "title": "Reliability Engineering Co-op",
   "location": "Indianapolis, IN, USA",
@@ -2529,8 +2375,8 @@
  {
   "company": "Lightmatter",
   "title": "Design Verification, Intern Summer 2027",
-  "location": "Mountain View, CA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
+  "location": "Boston, MA",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008",
   "posted": "2026-11-24",
   "deadline": "",
   "term": "summer",
@@ -2546,8 +2392,8 @@
  {
   "company": "Lightmatter",
   "title": "Design Verification, Intern Summer 2027",
-  "location": "Boston, MA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008",
+  "location": "Mountain View, CA",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
   "posted": "2026-11-24",
   "deadline": "",
   "term": "summer",
@@ -2937,31 +2783,14 @@
  },
  {
   "company": "Marvell Technology",
-  "title": "Firmware Engineer Intern, BS - Summer 2027",
+  "title": "Functional Validation Intern, BS - Summer 2027",
   "location": "Santa Clara, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4461452052",
+  "url": "https://www.linkedin.com/jobs/view/4461452053",
   "posted": "2026-12-21",
   "deadline": "",
   "term": "summer",
   "rank": "A",
-  "hw": "firmware",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-21",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Marvell Technology",
-  "title": "Firmware Engineer Intern, BS - Summer 2027",
-  "location": "Westlake Village, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4461455006",
-  "posted": "2026-12-20",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "firmware",
+  "hw": "validation",
   "tier": "",
   "sources": [
    "jobspy:linkedin"
@@ -3171,6 +3000,23 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "Materials Testing and Validation Intern, Liquid Cooling Lab - Summer 2027",
+  "location": "US, CA, Santa Clara",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Materials-Testing-and-Validation-Intern--Liquid-Cooling-Lab---Summer-2027_JR2031621-1",
+  "posted": "Posted 7 Days Ago",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "validation",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-12-18",
   "last_seen": "2026-12-22"
  },
  {
@@ -3430,27 +3276,10 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Rivian and Volkswagen Group Technologies",
-  "title": "Electromechanical Design Engineering Intern (Summer 2027)",
-  "location": "Palo Alto, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4481630923",
-  "posted": "2026-12-19",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "electromechanical",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-11-13",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "Rocket Lab",
   "title": "Electrical Engineering Intern Summer 2027",
-  "location": "Long Beach, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
+  "location": "Pasadena, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
   "posted": "2026-12-18",
   "deadline": "",
   "term": "summer",
@@ -3466,8 +3295,8 @@
  {
   "company": "Rocket Lab",
   "title": "Electrical Engineering Intern Summer 2027",
-  "location": "Pasadena, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+  "location": "Long Beach, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
   "posted": "2026-12-18",
   "deadline": "",
   "term": "summer",
@@ -3500,8 +3329,8 @@
  {
   "company": "Rocket Lab",
   "title": "Manufacturing Engineering Intern Spring 2027",
-  "location": "Long Beach, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
+  "location": "Middle River, MD",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
   "posted": "2026-12-18",
   "deadline": "",
   "term": "spring",
@@ -3517,8 +3346,8 @@
  {
   "company": "Rocket Lab",
   "title": "Manufacturing Engineering Intern Spring 2027",
-  "location": "Middle River, MD",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
+  "location": "Long Beach, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
   "posted": "2026-12-18",
   "deadline": "",
   "term": "spring",
@@ -3721,23 +3550,6 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Schaeffler",
-  "title": "Co-op Electrical Engineering - Summer 2027",
-  "location": "Troy, MI, USA",
-  "url": "https://www.linkedin.com/jobs/view/4452624155",
-  "posted": "2026-12-19",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "electrical engineering",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-11-06",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "Schneider Electric",
   "title": "Electronics Hardware Engineer Co-op",
   "location": "Raleigh, NC, USA; Cedar Rapids, IA, USA",
@@ -3905,6 +3717,23 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Seagate Technology",
+  "title": "Semiconductor Equipment Engineering Summer Intern",
+  "location": "Bloomington, MN, USA",
+  "url": "https://www.linkedin.com/jobs/view/4500791554",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "semiconductor",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-16",
   "last_seen": "2026-12-22"
  },
  {
@@ -4806,6 +4635,23 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Skyworks",
+  "title": "RF Module Design Engineer Co-op (Summer/Fall 2027)",
+  "location": "Cedar Rapids, IA, USA    ",
+  "url": "https://careers.skyworksinc.com/job/RF-Module-Design-Engineer-Co-op-%28SummerFall-2027%29/78154-en_US",
+  "posted": "2026-12-02",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "rf",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-12-03",
   "last_seen": "2026-12-22"
  },
  {
@@ -5765,23 +5611,6 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Westinghouse Electric Company",
-  "title": "Summer Intern - Advanced Sensors",
-  "location": "Pittsburgh, PA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504044663",
-  "posted": "2026-12-21",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "sensors",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "Zipline",
   "title": "Community Engagement Intern (Summer 2027)",
   "location": "Austin, Texas, USA; Dallas-Fort Worth, Texas, USA; Phoenix, Arizona, USA",
@@ -5929,6 +5758,7 @@
   "hw": "hardware",
   "tier": "big",
   "sources": [
+   "jobspy:linkedin",
    "lever"
   ],
   "first_seen": "2026-11-05",
@@ -6255,7 +6085,8 @@
   "hw": "cad",
   "tier": "",
   "sources": [
-   "internlist:coop"
+   "internlist:coop",
+   "jobspy:linkedin"
   ],
   "first_seen": "2026-09-18",
   "last_seen": "2026-12-22"
@@ -6309,23 +6140,6 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Analog Devices",
-  "title": "Equipment Engineering Co-Op GFU (May-Dec)",
-  "location": "Beaverton, OR, USA",
-  "url": "https://www.linkedin.com/jobs/view/4485883323",
-  "posted": "2026-12-19",
-  "deadline": "",
-  "term": "coop-unspecified",
-  "rank": "B",
-  "hw": "maybe",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-11-05",
   "last_seen": "2026-12-22"
  },
  {
@@ -7372,40 +7186,6 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "MSA Safety",
-  "title": "Electrical Engineering Intern/Co-op",
-  "location": "Cranberry Township, PA, USA",
-  "url": "https://simplify.jobs/jobs/click/6b257bab-c647-4853-8aa3-4ad9634b67fc",
-  "posted": "2026-11-19",
-  "deadline": "2027-11-19",
-  "term": "coop-unspecified",
-  "rank": "B",
-  "hw": "electrical engineering",
-  "tier": "",
-  "sources": [
-   "internlist:coop"
-  ],
-  "first_seen": "2026-11-21",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "MSA Safety",
-  "title": "Electrical Engineering Technology Intern Co-op",
-  "location": "Cranberry Township, PA, USA",
-  "url": "https://simplify.jobs/jobs/click/85631f1b-1a7f-4670-845b-9834b9116159",
-  "posted": "2026-11-11",
-  "deadline": "2027-11-11",
-  "term": "coop-unspecified",
-  "rank": "B",
-  "hw": "electrical engineering",
-  "tier": "",
-  "sources": [
-   "internlist:coop"
-  ],
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "Marathon Petroleum",
   "title": "Electrical Engineer Intern Co-op",
   "location": "Salt Lake City, UT, USA; El Paso, TX, USA; Detroit, MI, USA",
@@ -7420,6 +7200,40 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Marmon Holdings",
+  "title": "Controls Engineer Co-op",
+  "location": "Mt. Juliet, TN, USA",
+  "url": "https://simplify.jobs/jobs/click/dd3939b4-1bd4-4692-97a6-7f7432cc690e",
+  "posted": "2026-09-15",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "controls engineer",
+  "tier": "",
+  "sources": [
+   "internlist:coop"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "McClure Engineering",
+  "title": "Electrical Engineer Co-op",
+  "location": "",
+  "url": "https://simplify.jobs/jobs/click/687703e6-ac52-4452-9484-86acfd85f0ce",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "electrical engineer",
+  "tier": "",
+  "sources": [
+   "internlist:coop"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -7468,7 +7282,8 @@
   "hw": "fpga",
   "tier": "",
   "sources": [
-   "github:vanshb03-offseason"
+   "github:vanshb03-offseason",
+   "internlist:coop"
   ],
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-22"
@@ -7611,6 +7426,23 @@
  },
  {
   "company": "Nokia",
+  "title": "Fiber Optics Co-op",
+  "location": "New Providence, NJ, USA",
+  "url": "https://simplify.jobs/jobs/click/2c5413a8-2788-43f4-91f6-8c992b16d2d5",
+  "posted": "2026-12-16",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "optics",
+  "tier": "",
+  "sources": [
+   "internlist:coop"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Nokia",
   "title": "Optical Sensing Hardware Dev Co-Op",
   "location": "United States",
   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217",
@@ -7641,6 +7473,23 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-15",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Nokia",
+  "title": "Opto-Electronic Integration Research Co-op",
+  "location": "New Providence, NJ, USA",
+  "url": "https://simplify.jobs/jobs/click/4b1ac9bf-c179-484a-9d8e-e3a0944754dd",
+  "posted": "2026-12-16",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "electronic",
+  "tier": "",
+  "sources": [
+   "internlist:coop"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -7713,6 +7562,23 @@
  },
  {
   "company": "Nokia",
+  "title": "Photonics and Optics Co-op",
+  "location": "New Providence, NJ, USA",
+  "url": "https://simplify.jobs/jobs/click/23b01d8b-1b16-4f26-bcf1-c0cde7fa98f0",
+  "posted": "2026-12-16",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "optics,photonics",
+  "tier": "",
+  "sources": [
+   "internlist:coop"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Nokia",
   "title": "Photonics and Optics International Co-Op",
   "location": "United States",
   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42888",
@@ -7726,6 +7592,40 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-16",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Nokia",
+  "title": "Photonics and Optics International Co-op",
+  "location": "New Providence, NJ, USA",
+  "url": "https://simplify.jobs/jobs/click/3e3ca99d-4650-415f-b62c-f0ee1df296f7",
+  "posted": "2026-12-16",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "optics,photonics",
+  "tier": "",
+  "sources": [
+   "internlist:coop"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Nokia",
+  "title": "RFIC Research Co-op",
+  "location": "New Providence, NJ, USA",
+  "url": "https://simplify.jobs/jobs/click/9c1f761c-45a4-4f49-9e06-16869046fa62",
+  "posted": "2026-12-16",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "rfic",
+  "tier": "",
+  "sources": [
+   "internlist:coop"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -8169,23 +8069,6 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Schaeffler",
-  "title": "Co-op Electrical Engineering - Fall 2027",
-  "location": "Troy, MI, USA",
-  "url": "https://www.linkedin.com/jobs/view/4452611940",
-  "posted": "2026-12-19",
-  "deadline": "",
-  "term": "coop-unspecified",
-  "rank": "B",
-  "hw": "electrical engineering",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-09-24",
   "last_seen": "2026-12-22"
  },
  {
@@ -9109,6 +8992,23 @@
  },
  {
   "company": "AMETEK",
+  "title": "Electrical Engineer Intern, Power Electronics",
+  "location": "San Diego, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505148533",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electrical engineer,power electronics",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "AMETEK",
   "title": "FPGA Engineer Intern",
   "location": "San Diego, CA",
   "url": "https://go.vansh.nyc/20W?s=y",
@@ -9122,6 +9022,23 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-15",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "AMETEK",
+  "title": "Intern- Integrated Production Services Design",
+  "location": "Pasadena, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505134983",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -9942,6 +9859,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Avicena Tech",
+  "title": "Hardware Automation Software Engineering Intern",
+  "location": "Sunnyvale, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4459575797",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-09-23",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "BAE Systems",
   "title": "Electronics Test Technician Intern",
   "location": "Endicott, New York, United States",
@@ -10126,23 +10060,6 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Booz Allen Hamilton",
-  "title": "Design and Verification Engineer Intern",
-  "location": "Beavercreek, OH, USA",
-  "url": "https://www.linkedin.com/jobs/view/4487792112",
-  "posted": "2026-12-19",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "verification",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-11-05",
   "last_seen": "2026-12-22"
  },
  {
@@ -10758,6 +10675,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "General Atomics",
+  "title": "Intern - Electrical Engineer Materials Scientist",
+  "location": "San Diego, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4488044993",
+  "posted": "2026-12-19",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electrical engineer",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-06",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "General Dynamics Mission Systems",
   "title": "Linux Automation Intern, Linux Integration and Test Engineer",
   "location": "San Antonio, TX",
@@ -11370,23 +11304,6 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Intuitive Machines",
-  "title": "Intern, RF Design Engineering",
-  "location": "San Jose, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504315545",
-  "posted": "2026-12-19",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "rf",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-19",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "Ixana",
   "title": "Embedded Hardware Engineer Intern, FPGA Design",
   "location": "West Lafayette, IN",
@@ -11761,23 +11678,6 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Leica Biosystems",
-  "title": "Hardware Engineering Intern",
-  "location": "Vista, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4503134245",
-  "posted": "2026-12-21",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "hardware",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "Lockheed Martin",
   "title": "FPGA Engineer Intern, Security Focus",
   "location": "Owego, NY",
@@ -11829,61 +11729,10 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Lumentum",
-  "title": "Internship - MOCVD Process Engineer",
-  "location": "USA - NC- Greensboro",
-  "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---NC--Greensboro/Internship---MOCVD-Process-Engineer_20261460",
-  "posted": "Posted 30+ Days Ago",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "process engineer",
-  "tier": "big",
-  "sources": [
-   "workday"
-  ],
-  "first_seen": "2026-10-06",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Lumentum",
-  "title": "Internship - Test Development",
-  "location": "USA - CA - San Jose (Ridder)",
-  "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Test-Development_20261580",
-  "posted": "Posted 30+ Days Ago",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "test development",
-  "tier": "big",
-  "sources": [
-   "workday"
-  ],
-  "first_seen": "2026-11-21",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "MACOM",
-  "title": "CAD Intern",
-  "location": "Lowell, MA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504528885",
-  "posted": "2026-12-20",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "cad",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-21",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "MACOM",
   "title": "Design Engineer Intern",
   "location": "Newport Beach, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504511780",
+  "url": "https://www.linkedin.com/jobs/view/4504534582",
   "posted": "2026-12-20",
   "deadline": "",
   "term": "unspecified",
@@ -11898,14 +11747,14 @@
  },
  {
   "company": "MACOM",
-  "title": "GaN RF Power Amplifier Applications Intern",
-  "location": "Mesa, AZ, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504537520",
+  "title": "Failure Analysis Engineering Intern",
+  "location": "Newport Beach, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504535567",
   "posted": "2026-12-20",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
-  "hw": "rf",
+  "hw": "failure analysis",
   "tier": "",
   "sources": [
    "jobspy:linkedin"
@@ -11917,7 +11766,7 @@
   "company": "MACOM",
   "title": "IC Design Intern",
   "location": "Milpitas, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504518485",
+  "url": "https://www.linkedin.com/jobs/view/4504530804",
   "posted": "2026-12-20",
   "deadline": "",
   "term": "unspecified",
@@ -11949,6 +11798,23 @@
  },
  {
   "company": "MACOM",
+  "title": "MMIC Yield Improvement intern",
+  "location": "Durham, NC, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504519525",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "yield",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "MACOM",
   "title": "Photodetector Wafer Processing & Device Characterization Intern",
   "location": "Ann Arbor, MI, USA",
   "url": "https://www.linkedin.com/jobs/view/4504519521",
@@ -11962,23 +11828,6 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "MACOM",
-  "title": "SOI MMIC Design Intern",
-  "location": "Lowell, MA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504532695",
-  "posted": "2026-12-20",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "maybe",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-21",
   "last_seen": "2026-12-22"
  },
  {
@@ -12203,6 +12052,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "MechSpire",
+  "title": "Electrical Engineering Intern",
+  "location": "Chelmsford, MA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503164407",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Meta",
   "title": "ASIC EDA Infrastructure Engineer Intern",
   "location": "Sunnyvale, CA, USA",
@@ -12212,23 +12078,6 @@
   "term": "unspecified",
   "rank": "C",
   "hw": "asic,eda",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-11-05",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Meta",
-  "title": "Hardware Systems Architecture Intern, Performance & Workload Analysis",
-  "location": "Redmond, WA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4485836779",
-  "posted": "2026-12-19",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "hardware",
   "tier": "",
   "sources": [
    "jobspy:linkedin"
@@ -12286,6 +12135,23 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-29",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Micron Technology",
+  "title": "DOW SkillsBridge Intern \u2013 Semiconductor Equipment Technician",
+  "location": "Manassas, VA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4453581335",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "semiconductor",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-09-27",
   "last_seen": "2026-12-22"
  },
  {
@@ -12354,23 +12220,6 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Micron Technology",
-  "title": "Intern - DRAM Technology DTCO & PPA Assessment Engineer",
-  "location": "Boise, ID, USA",
-  "url": "https://www.linkedin.com/jobs/view/4460978308",
-  "posted": "2026-12-20",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "maybe",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-09-24",
   "last_seen": "2026-12-22"
  },
  {
@@ -12545,6 +12394,23 @@
  },
  {
   "company": "NVIDIA",
+  "title": "Computer Architecture Intern - 2027",
+  "location": "2 Locations",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Computer-Architecture-Intern---2027_JR2026052",
+  "posted": "Posted 30+ Days Ago",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "computer architecture",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-10-23",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "NVIDIA",
   "title": "Deep Learning Computer Architecture Intern",
   "location": "Santa Clara, CA",
   "url": "https://go.vansh.nyc/Rn?s=y",
@@ -12558,6 +12424,159 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "NVIDIA 2027 Internships: Computer Architecture",
+  "location": "US, CA, Santa Clara",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Computer-Architecture_JR2023489",
+  "posted": "Posted 27 Days Ago",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "computer architecture",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-09-17",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "NVIDIA 2027 Internships: Deep Learning Computer Architecture",
+  "location": "US, CA, Santa Clara",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning-Computer-Architecture_JR2023491",
+  "posted": "Posted 27 Days Ago",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "computer architecture",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-09-17",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "NVIDIA 2027 Internships: Digital Circuit Design",
+  "location": "US, CA, Santa Clara",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Digital-Circuit-Design_JR2023504",
+  "posted": "Posted 27 Days Ago",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "circuit",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-09-17",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "NVIDIA 2027 Internships: Hardware ASIC Design",
+  "location": "US, CA, Santa Clara",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-ASIC-Design_JR2023486",
+  "posted": "Posted 27 Days Ago",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "asic,hardware",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-09-17",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "NVIDIA 2027 Internships: Hardware Design for Test (DFT)",
+  "location": "US, CA, Santa Clara",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Design-for-Test--DFT-_JR2023487-1",
+  "posted": "Posted 27 Days Ago",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "dft,hardware",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-09-17",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "NVIDIA 2027 Internships: Hardware Engineering",
+  "location": "US, CA, Santa Clara",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Engineering_JR2023508-1",
+  "posted": "Posted 27 Days Ago",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-09-17",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "NVIDIA 2027 Internships: Hardware Physical Design / VLSI",
+  "location": "US, CA, Santa Clara",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Physical-Design---VLSI_JR2023501",
+  "posted": "Posted 27 Days Ago",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware,physical design,vlsi",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-09-17",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "NVIDIA 2027 Internships: Hardware Verification",
+  "location": "US, CA, Santa Clara",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Verification_JR2023500",
+  "posted": "Posted 27 Days Ago",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware,verification",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-09-17",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "NVIDIA 2027 Internships: Mixed Signal Design",
+  "location": "US, CA, Santa Clara",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Mixed-Signal-Design_JR2023502",
+  "posted": "Posted 27 Days Ago",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "mixed signal",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-09-17",
   "last_seen": "2026-12-22"
  },
  {
@@ -12765,23 +12784,6 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Northrop Grumman",
-  "title": "2027 H/W Electronics Engineering Intern \u2013 Buffalo NY",
-  "location": "Buffalo, NY, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504314707",
-  "posted": "2026-12-19",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "electronics",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-19",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "Oceaneering",
   "title": "Cybersecurity SOC Intern",
   "location": "Houston, TX",
@@ -12916,6 +12918,23 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Pioneers",
+  "title": "Electrical Engineering Intern",
+  "location": "Cypress, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503157865",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -13514,23 +13533,6 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Sandia National Laboratories",
-  "title": "Intern, R&D Graduate Year Round - Formal Verification",
-  "location": "Livermore, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4503351165",
-  "posted": "2026-12-19",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "verification",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-19",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "Schweitzer Engineering Laboratories",
   "title": "Electrical Engineer Intern",
   "location": "Wesley Chapel, FL, USA",
@@ -13885,23 +13887,6 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "SiTime",
-  "title": "Intern, Validation and Software | 1805",
-  "location": "Tempe, AZ, USA",
-  "url": "https://www.linkedin.com/jobs/view/4479362456",
-  "posted": "2026-12-20",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "maybe",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-10-16",
   "last_seen": "2026-12-22"
  },
  {
@@ -14316,8 +14301,8 @@
   "company": "Skyworks",
   "title": "Characterization Engineering Intern",
   "location": "Greensboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Characterization-Engineering-Intern/78726-en_US",
-  "posted": "2026-10-28",
+  "url": "https://careers.skyworksinc.com/job/Characterization-Engineering-Intern/78713-en_US",
+  "posted": "2026-10-27",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -14326,7 +14311,7 @@
   "sources": [
    "successfactors"
   ],
-  "first_seen": "2026-10-28",
+  "first_seen": "2026-10-27",
   "last_seen": "2026-12-22"
  },
  {
@@ -14583,6 +14568,23 @@
    "successfactors"
   ],
   "first_seen": "2026-12-10",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Structonix Engineers",
+  "title": "Electrical Engineering Intern",
+  "location": "Peachtree City, GA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503105224",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
   "last_seen": "2026-12-22"
  },
  {
@@ -15181,6 +15183,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Trane Technologies",
+  "title": "Electrical Engineering Intern",
+  "location": "Minneapolis, MN, USA",
+  "url": "https://www.linkedin.com/jobs/view/4492124646",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Trimble",
   "title": "Firmware Engineering Intern",
   "location": "Dayton, OH",
@@ -15288,23 +15307,6 @@
   "location": "Minneapolis, MN, USA",
   "url": "https://www.linkedin.com/jobs/view/4472069713",
   "posted": "2026-12-20",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "electrical engineer",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-09-25",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Veranex",
-  "title": "Electrical Engineer Intern 2027",
-  "location": "Providence, RI, USA",
-  "url": "https://www.linkedin.com/jobs/view/4472077367",
-  "posted": "2026-12-21",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
