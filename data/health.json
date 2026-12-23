@@ -1,10 +1,10 @@
 {
  "SpaceX": {
-  "best": 3625,
+  "best": 3628,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 3625
+  "last_n": 3628
  },
  "Astera Labs": {
   "best": 188,
@@ -28,11 +28,11 @@
   "last_n": 140
  },
  "Anduril": {
-  "best": 2650,
+  "best": 2651,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 2650
+  "last_n": 2651
  },
  "Hudson River Trading": {
   "best": 90,
@@ -60,14 +60,14 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 142
+  "last_n": 141
  },
  "Optiver": {
   "best": 172,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 131
+  "last_n": 130
  },
  "Zipline": {
   "best": 362,
@@ -102,7 +102,7 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 314
+  "last_n": 313
  },
  "Waymo": {
   "best": 382,
@@ -119,11 +119,11 @@
   "last_n": 97
  },
  "Lucid Motors": {
-  "best": 616,
+  "best": 623,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 616
+  "last_n": 623
  },
  "Epirus": {
   "best": 46,
@@ -144,7 +144,7 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 203
+  "last_n": 202
  },
  "Ursa Major": {
   "best": 137,
@@ -165,14 +165,14 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 589
+  "last_n": 587
  },
  "Apptronik": {
   "best": 91,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 83
+  "last_n": 84
  },
  "Figure AI": {
   "best": 117,
@@ -207,7 +207,7 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 97
+  "last_n": 98
  },
  "Anello Photonics": {
   "best": 8,
@@ -259,11 +259,11 @@
   "last_n": 151
  },
  "Anthropic": {
-  "best": 736,
+  "best": 737,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 736
+  "last_n": 737
  },
  "May Mobility": {
   "best": 47,
@@ -309,7 +309,7 @@
  },
  "Shield AI": {
   "best": 677,
-  "zero_runs": 182,
+  "zero_runs": 183,
   "fail_runs": 0,
   "err": "",
   "last_n": 0
@@ -340,7 +340,7 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 6
+  "last_n": 5
  },
  "Pickle Robot": {
   "best": 15,
@@ -473,7 +473,7 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 891
+  "last_n": 892
  },
  "Wayve": {
   "best": 199,
@@ -492,42 +492,42 @@
  "NVIDIA": {
   "best": 139,
   "zero_runs": 0,
-  "fail_runs": 0,
-  "err": "",
-  "last_n": 137
+  "fail_runs": 1,
+  "err": "HTTPError: HTTP Error 429: Too Many Requests",
+  "last_n": 0
  },
  "Intel": {
   "best": 96,
   "zero_runs": 0,
-  "fail_runs": 8,
+  "fail_runs": 9,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Analog Devices": {
   "best": 117,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Marvell": {
   "best": 76,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "NXP": {
   "best": 128,
   "zero_runs": 0,
-  "fail_runs": 215,
+  "fail_runs": 216,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Microchip": {
   "best": 84,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
@@ -541,21 +541,21 @@
  "Silicon Labs": {
   "best": 67,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Broadcom": {
   "best": 436,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Allegro MicroSystems": {
   "best": 68,
   "zero_runs": 0,
-  "fail_runs": 20,
+  "fail_runs": 21,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
@@ -569,56 +569,56 @@
  "Blue Origin": {
   "best": 140,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Draper": {
   "best": 76,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Boston Dynamics": {
   "best": 60,
   "zero_runs": 0,
-  "fail_runs": 11,
+  "fail_runs": 12,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "KLA": {
   "best": 147,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Applied Materials": {
   "best": 141,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Cadence": {
   "best": 112,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Cisco": {
   "best": 712,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Samsung Semiconductor": {
   "best": 147,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
@@ -627,40 +627,40 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 464
+  "last_n": 456
  },
  "onsemi": {
   "best": 415,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 342
+  "last_n": 340
  },
  "Skyworks": {
   "best": 299,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 245
+  "last_n": 243
  },
  "Teradyne": {
   "best": 0,
   "zero_runs": 0,
-  "fail_runs": 587,
+  "fail_runs": 588,
   "err": "HTTPError: HTTP Error 401: 401",
   "last_n": 0
  },
  "Infineon": {
   "best": 0,
   "zero_runs": 0,
-  "fail_runs": 587,
+  "fail_runs": 588,
   "err": "HTTPError: HTTP Error 403: FORBIDDEN",
   "last_n": 0
  },
  "AMD": {
   "best": 0,
   "zero_runs": 543,
-  "fail_runs": 41,
+  "fail_runs": 42,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>",
   "last_n": 0
  },
@@ -695,21 +695,21 @@
  "Micron": {
   "best": 0,
   "zero_runs": 0,
-  "fail_runs": 587,
+  "fail_runs": 588,
   "err": "HTTPError: HTTP Error 403: FORBIDDEN",
   "last_n": 0
  },
  "Qualcomm": {
   "best": 0,
   "zero_runs": 0,
-  "fail_runs": 587,
+  "fail_runs": 588,
   "err": "HTTPError: HTTP Error 403: FORBIDDEN",
   "last_n": 0
  },
  "Keysight": {
   "best": 0,
   "zero_runs": 544,
-  "fail_runs": 41,
+  "fail_runs": 42,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>",
   "last_n": 0
  },
@@ -718,19 +718,19 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 359
+  "last_n": 357
  },
  "Lam Research": {
   "best": 0,
   "zero_runs": 0,
-  "fail_runs": 586,
+  "fail_runs": 587,
   "err": "HTTPError: HTTP Error 403: FORBIDDEN",
   "last_n": 0
  },
  "Qorvo": {
   "best": 0,
   "zero_runs": 0,
-  "fail_runs": 586,
+  "fail_runs": 587,
   "err": "HTTPError: HTTP Error 401: 401",
   "last_n": 0
  },
@@ -739,26 +739,26 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 580
+  "last_n": 579
  },
  "GlobalFoundries": {
   "best": 82,
   "zero_runs": 0,
-  "fail_runs": 15,
+  "fail_runs": 16,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Arm": {
   "best": 0,
   "zero_runs": 543,
-  "fail_runs": 41,
+  "fail_runs": 42,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>",
   "last_n": 0
  },
  "Rambus": {
   "best": 0,
   "zero_runs": 544,
-  "fail_runs": 41,
+  "fail_runs": 42,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>",
   "last_n": 0
  },
@@ -772,190 +772,190 @@
  "MaxLinear": {
   "best": 0,
   "zero_runs": 543,
-  "fail_runs": 41,
+  "fail_runs": 42,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>",
   "last_n": 0
  },
  "Semtech": {
   "best": 74,
   "zero_runs": 0,
-  "fail_runs": 80,
+  "fail_runs": 81,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Vicor": {
   "best": 0,
   "zero_runs": 0,
-  "fail_runs": 586,
+  "fail_runs": 587,
   "err": "HTTPError: HTTP Error 401: 401",
   "last_n": 0
  },
  "Lumentum": {
   "best": 90,
   "zero_runs": 0,
-  "fail_runs": 7,
+  "fail_runs": 8,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "MKS Instruments": {
   "best": 76,
   "zero_runs": 0,
-  "fail_runs": 6,
+  "fail_runs": 7,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Entegris": {
   "best": 96,
   "zero_runs": 0,
-  "fail_runs": 66,
+  "fail_runs": 67,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "ASML": {
   "best": 599,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "FormFactor": {
   "best": 79,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Onto Innovation": {
   "best": 234,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "MIT Lincoln Laboratory": {
   "best": 0,
   "zero_runs": 0,
-  "fail_runs": 586,
+  "fail_runs": 587,
   "err": "HTTPError: HTTP Error 401: 401",
   "last_n": 0
  },
  "RTX": {
   "best": 1015,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Lockheed Martin": {
   "best": 0,
   "zero_runs": 0,
-  "fail_runs": 586,
+  "fail_runs": 587,
   "err": "HTTPError: HTTP Error 403: FORBIDDEN",
   "last_n": 0
  },
  "Northrop Grumman": {
   "best": 716,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Boeing": {
   "best": 147,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "GE Aerospace": {
   "best": 565,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Bose": {
   "best": 71,
   "zero_runs": 0,
-  "fail_runs": 0,
-  "err": "",
-  "last_n": 66
+  "fail_runs": 1,
+  "err": "HTTPError: HTTP Error 429: Too Many Requests",
+  "last_n": 0
  },
  "iRobot": {
   "best": 0,
   "zero_runs": 0,
-  "fail_runs": 586,
+  "fail_runs": 587,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Dell": {
   "best": 0,
   "zero_runs": 0,
-  "fail_runs": 586,
+  "fail_runs": 587,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "HP": {
   "best": 107,
   "zero_runs": 0,
-  "fail_runs": 83,
+  "fail_runs": 84,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "SiFive": {
   "best": 76,
   "zero_runs": 0,
-  "fail_runs": 83,
+  "fail_runs": 84,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Groq": {
   "best": 0,
   "zero_runs": 0,
-  "fail_runs": 586,
+  "fail_runs": 587,
   "err": "HTTPError: HTTP Error 404: Not Found",
   "last_n": 0
  },
  "Ciena": {
   "best": 67,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Garmin": {
   "best": 0,
   "zero_runs": 542,
-  "fail_runs": 41,
+  "fail_runs": 42,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>",
   "last_n": 0
  },
  "Sonos": {
   "best": 60,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Eaton": {
   "best": 0,
   "zero_runs": 0,
-  "fail_runs": 586,
+  "fail_runs": 587,
   "err": "HTTPError: HTTP Error 403: FORBIDDEN",
   "last_n": 0
  },
  "Waters Corporation": {
   "best": 0,
   "zero_runs": 539,
-  "fail_runs": 41,
+  "fail_runs": 42,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>",
   "last_n": 0
  },
  "Symbotic": {
   "best": 0,
   "zero_runs": 0,
-  "fail_runs": 586,
-  "err": "HTTPError: HTTP Error 429: Too Many Requests",
+  "fail_runs": 587,
+  "err": "HTTPError: HTTP Error 422: Unprocessable Entity",
   "last_n": 0
  },
  "Commonwealth Fusion Systems": {
@@ -975,7 +975,7 @@
  "Atomic Semi": {
   "best": 0,
   "zero_runs": 0,
-  "fail_runs": 586,
+  "fail_runs": 587,
   "err": "HTTPError: HTTP Error 404: Not Found",
   "last_n": 0
  },
@@ -996,7 +996,7 @@
  "Nexperia": {
   "best": 82,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
@@ -1023,7 +1023,7 @@
  },
  "Alphawave Semi": {
   "best": 0,
-  "zero_runs": 585,
+  "zero_runs": 586,
   "fail_runs": 0,
   "err": "",
   "last_n": 0
@@ -1045,28 +1045,28 @@
  "Leidos": {
   "best": 152,
   "zero_runs": 0,
-  "fail_runs": 0,
-  "err": "",
-  "last_n": 152
+  "fail_runs": 1,
+  "err": "HTTPError: HTTP Error 429: Too Many Requests",
+  "last_n": 0
  },
  "Curtiss-Wright": {
   "best": 103,
   "zero_runs": 0,
-  "fail_runs": 68,
+  "fail_runs": 69,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Moog": {
   "best": 474,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
  "Teledyne FLIR": {
   "best": 100,
   "zero_runs": 0,
-  "fail_runs": 99,
+  "fail_runs": 100,
   "err": "HTTPError: HTTP Error 429: Too Many Requests",
   "last_n": 0
  },
@@ -1079,7 +1079,7 @@
  },
  "Juniper Networks": {
   "best": 0,
-  "zero_runs": 586,
+  "zero_runs": 587,
   "fail_runs": 0,
   "err": "",
   "last_n": 0
@@ -1096,7 +1096,7 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 305
+  "last_n": 302
  },
  "Lattice Semiconductor": {
   "best": 14,
@@ -1110,19 +1110,19 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 208
+  "last_n": 212
  },
  "BAE Systems": {
   "best": 382,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 336
+  "last_n": 314
  },
  "General Dynamics Mission Systems": {
   "best": 77,
   "zero_runs": 0,
-  "fail_runs": 41,
+  "fail_runs": 42,
   "err": "URLError: <urlopen error [Errno -2] Name or service not known>",
   "last_n": 0
  },
@@ -1155,11 +1155,11 @@
   "last_n": 663
  },
  "Formlabs": {
-  "best": 301,
+  "best": 302,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 301
+  "last_n": 302
  },
  "Markforged": {
   "best": 4,
@@ -1180,7 +1180,7 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 313
+  "last_n": 311
  },
  "Rapid Micro Biosystems": {
   "best": 10,
@@ -1213,9 +1213,9 @@
  "Lumotive": {
   "best": 14,
   "zero_runs": 0,
-  "fail_runs": 1,
-  "err": "HTTPError: HTTP Error 502: Bad Gateway",
-  "last_n": 0
+  "fail_runs": 0,
+  "err": "",
+  "last_n": 14
  },
  "Substrate": {
   "best": 7,

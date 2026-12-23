@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Hardware Engineer (Summer Co-Op 2027)",
-"company": "Verkada",
+"title": "Electronics Hardware Engineer Intern",
+"company": "Eaton",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -32472,6 +32472,60 @@
 "first_seen": "2026-12-23",
 "title": "Electrical Engineering Internship",
 "company": "StructaLink Group",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505616889": {
+"first_seen": "2026-12-23",
+"title": "Intern, Electronics Design Engineer, Fall 2027",
+"company": "Heron Power",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504645290": {
+"first_seen": "2026-12-23",
+"title": "Electronic Engineer Intern",
+"company": "Stealth Robotics Startup",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503509832": {
+"first_seen": "2026-12-23",
+"title": "Electrical Engineering (Electronics) Intern",
+"company": "Lockheed Martin",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505625247": {
+"first_seen": "2026-12-23",
+"title": "Intern, Electronics Design Engineer, Spring 2028",
+"company": "Heron Power",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503530913": {
+"first_seen": "2026-12-23",
+"title": "Electrical Engineering Intern",
+"company": "FutureTech Insights",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505475911": {
+"first_seen": "2026-12-23",
+"title": "Electrical Engineering Intern",
+"company": "AV",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504615933": {
+"first_seen": "2026-12-23",
+"title": "2027 Summer Intern, SoC Modeling",
+"company": "Samsung Research America (SRA)",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505600133": {
+"first_seen": "2026-12-23",
+"title": "System Test Engineering Intern",
+"company": "Bloom Energy",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505607939": {
+"first_seen": "2026-12-23",
+"title": "Hardware Engineering Intern - Onsite",
+"company": "Palomar Products, Inc.",
 "desc": ""
 }
 }
