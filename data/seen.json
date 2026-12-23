@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Electronics Hardware Engineer Intern",
-"company": "Eaton",
+"title": "Hardware Engineer (Summer Co-Op 2027)",
+"company": "Verkada",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -2584,7 +2584,7 @@
 },
 "https://simplify.jobs/jobs/click/6440ccf7-4004-42c1-aa62-1f2df11117a5": {
 "first_seen": "2026-09-18",
-"title": "Test Product Engineer Intern",
+"title": "Test Product Engineering Intern",
 "company": "AeroVironment",
 "desc": ""
 },
@@ -32532,6 +32532,72 @@
 "first_seen": "2026-12-23",
 "title": "Applied AI Engineer-Intern",
 "company": "QuEra",
+"desc": ""
+},
+"https://go.vansh.nyc/282": {
+"first_seen": "2026-12-23",
+"title": "Product Engineer Intern",
+"company": "Nowadays",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/070638c2-f658-4c8c-a254-826094adb49d": {
+"first_seen": "2026-12-23",
+"title": "Summer Intern / Co-op - AI Evaluation and Test Engineering",
+"company": "Genentech",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503837058": {
+"first_seen": "2026-12-23",
+"title": "Hardware and Systems Developer Intern 2027 -Austin, TX",
+"company": "IBM",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504692088": {
+"first_seen": "2026-12-23",
+"title": "Intern - System Engineer, HBM",
+"company": "Micron Technology",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504679525": {
+"first_seen": "2026-12-23",
+"title": "Process Engineer Intern - VMEC",
+"company": "Crosslinked",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504916025": {
+"first_seen": "2026-12-23",
+"title": "Research Engineer - Intern (Video and Edge, Multimedia Lab) - 2027 Start (PhD) - Intern (Video and Edge, Multimedia Lab) - 2027 Start (PhD)",
+"company": "TikTok",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505963652": {
+"first_seen": "2026-12-23",
+"title": "Hardware Test Engineer Intern",
+"company": "Booz Allen Hamilton",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503801426": {
+"first_seen": "2026-12-23",
+"title": "Electronics Hardware Engineer Intern",
+"company": "Eaton",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503835195": {
+"first_seen": "2026-12-23",
+"title": "Electrical Engineering Intern",
+"company": "DwyerOmega",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496390937": {
+"first_seen": "2026-12-23",
+"title": "Intern, Electrical Engineer, Systems Engineering",
+"company": "Yazaki North America",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4489600570": {
+"first_seen": "2026-12-23",
+"title": "Analytical/Metrology Scientist Intern",
+"company": "Entegris",
 "desc": ""
 }
 }
