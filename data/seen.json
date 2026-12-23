@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Embedded System Intern",
-"company": "Element Biosciences Inc",
+"title": "Hardware Engineer (Summer Co-Op 2027)",
+"company": "Verkada",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -32460,6 +32460,18 @@
 "first_seen": "2026-12-23",
 "title": "Avionics Intern (Spring 2027)",
 "company": "Astranis",
+"desc": ""
+},
+"https://go.vansh.nyc/27N": {
+"first_seen": "2026-12-23",
+"title": "Embedded System Intern",
+"company": "Element Biosciences",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503538225": {
+"first_seen": "2026-12-23",
+"title": "Electrical Engineering Internship",
+"company": "StructaLink Group",
 "desc": ""
 }
 }
