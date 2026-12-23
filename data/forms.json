@@ -33142,7 +33142,7 @@
 "company": "Formlabs",
 "role": "Manufacturing Engineering Intern (Winter/Spring 2027)",
 "link": "https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817",
-"attempted": 1798048546,
+"attempted": 1798063862,
 "apply_url": "https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -40667,7 +40667,7 @@
 "company": "Quantinuum",
 "role": "Photonic Integrated Circuit Design Intern",
 "link": "https://simplify.jobs/jobs/click/7c5b5c68-c8bb-439a-8e46-f121d04eec2a",
-"attempted": 1798048546,
+"attempted": 1798063862,
 "apply_url": "https://jobs.eu.lever.co/quantinuum/ef4b4db2-4ce1-47f5-bfd1-12dfc8a90107/apply?lever-source=Simplify",
 "portal": "lever",
 "error": "ValueError: no company/id in url",
@@ -98680,7 +98680,7 @@
 "company": "Skyworks",
 "role": "Test Engineering Intern",
 "link": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78746-en_US",
-"attempted": 1797961664,
+"attempted": 1798063862,
 "apply_url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78746-en_US",
 "portal": "other",
 "fields": null,
@@ -112936,7 +112936,7 @@
 "company": "Formlabs",
 "role": "Hardware Systems Integration Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
-"attempted": 1798048546,
+"attempted": 1798063862,
 "apply_url": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -149734,7 +149734,7 @@
 "company": "Marvell Technology",
 "role": "Functional Validation Intern, BS - Summer 2027",
 "link": "https://www.linkedin.com/jobs/view/4461444171",
-"attempted": 1797962491,
+"attempted": 1798063862,
 "apply_url": "https://www.linkedin.com/jobs/view/4461444171",
 "portal": "linkedin",
 "fields": null,
@@ -150415,7 +150415,7 @@
 "company": "Formlabs",
 "role": "Electrical Engineering Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
-"attempted": 1798048546,
+"attempted": 1798063862,
 "apply_url": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150425,7 +150425,7 @@
 "company": "Formlabs",
 "role": "Hardware R&D Engineering Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
-"attempted": 1798048546,
+"attempted": 1798063862,
 "apply_url": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150435,7 +150435,7 @@
 "company": "Formlabs",
 "role": "Hardware Reliability Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
-"attempted": 1798048546,
+"attempted": 1798063862,
 "apply_url": "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -169080,7 +169080,7 @@
 "company": "Lightmatter",
 "role": "Analog Engineering Intern - Summer 2027",
 "link": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
-"attempted": 1797728500,
+"attempted": 1798063862,
 "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008",
 "portal": "greenhouse",
 "fields": [
@@ -169284,7 +169284,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-20T01:01Z"
+"fetched": "2026-12-23T22:11Z"
 },
 "22085fc112862c8a": {
 "company": "Lucid Motors",
@@ -176104,7 +176104,7 @@
 "company": "Mission Technologies, a division of HII",
 "role": "RF Engineering Intern - 31298",
 "link": "https://www.linkedin.com/jobs/view/4496252192",
-"attempted": 1797962491,
+"attempted": 1798063862,
 "apply_url": "https://www.linkedin.com/jobs/view/4496252192",
 "portal": "linkedin",
 "fields": null,
@@ -191952,7 +191952,7 @@
 "company": "Parsons",
 "role": "Electrical Engineering Co-op Trainee",
 "link": "https://simplify.jobs/jobs/click/9c25bf8a-343c-48ad-b43b-e8278ff2142e",
-"attempted": 1797962491,
+"attempted": 1798063862,
 "apply_url": "https://simplify.jobs/jobs/click/9c25bf8a-343c-48ad-b43b-e8278ff2142e",
 "portal": "other",
 "fields": null,
@@ -192607,21 +192607,23 @@
 "company": "Booz Allen Hamilton",
 "role": "Hardware Test Engineer Intern",
 "link": "https://www.linkedin.com/jobs/view/4505963652",
-"attempted": 1798048546,
+"attempted": 1798063862,
 "apply_url": "https://www.linkedin.com/jobs/view/4505963652",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 },
 "9ebc32c1ca7a3379": {
 "company": "DwyerOmega",
 "role": "Electrical Engineering Intern",
 "link": "https://www.linkedin.com/jobs/view/4503835195",
-"attempted": 1798048546,
+"attempted": 1798063862,
 "apply_url": "https://www.linkedin.com/jobs/view/4503835195",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 },
 "baeda9e864d31a7a": {
 "company": "Genentech",
@@ -192637,50 +192639,55 @@
 "company": "IBM",
 "role": "Hardware and Systems Developer Intern 2027 -Austin, TX",
 "link": "https://www.linkedin.com/jobs/view/4503837058",
-"attempted": 1798048546,
+"attempted": 1798063862,
 "apply_url": "https://www.linkedin.com/jobs/view/4503837058",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 },
 "b9488d932bc07cc6": {
 "company": "Eaton",
 "role": "Electronics Hardware Engineer Intern",
 "link": "https://www.linkedin.com/jobs/view/4503801426",
-"attempted": 1798048546,
+"attempted": 1798063862,
 "apply_url": "https://www.linkedin.com/jobs/view/4503801426",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 },
 "c8e980d0e8d14118": {
 "company": "Yazaki North America",
 "role": "Intern, Electrical Engineer, Systems Engineering",
 "link": "https://www.linkedin.com/jobs/view/4496390937",
-"attempted": 1798048546,
+"attempted": 1798063862,
 "apply_url": "https://www.linkedin.com/jobs/view/4496390937",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 },
 "fb0c61ad44c80d75": {
 "company": "Micron Technology",
 "role": "Intern - System Engineer, HBM",
 "link": "https://www.linkedin.com/jobs/view/4504692088",
-"attempted": 1798048546,
+"attempted": 1798063862,
 "apply_url": "https://www.linkedin.com/jobs/view/4504692088",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 },
 "57f27ae168602e43": {
 "company": "TikTok",
 "role": "Research Engineer - Intern (Video and Edge, Multimedia Lab) - 2027 Start (PhD) - Intern (Video and Edge, Multimedia Lab) - 2027 Start (PhD)",
 "link": "https://www.linkedin.com/jobs/view/4504916025",
-"attempted": 1798048546,
+"attempted": 1798063862,
 "apply_url": "https://www.linkedin.com/jobs/view/4504916025",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 }
 }
