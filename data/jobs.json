@@ -67,7 +67,7 @@
    "amazon"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Amazon",
@@ -84,7 +84,7 @@
    "amazon"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Amazon",
@@ -101,7 +101,7 @@
    "amazon"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Ambarella",
@@ -118,7 +118,7 @@
    "workday"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Ambiq",
@@ -135,7 +135,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Ambiq",
@@ -152,7 +152,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Ambiq",
@@ -169,7 +169,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Ambiq",
@@ -186,7 +186,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Ambiq",
@@ -203,7 +203,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Anduril",
@@ -217,11 +217,10 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Anduril",
@@ -235,11 +234,10 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Anduril",
@@ -253,11 +251,10 @@
   "hw": "firmware",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-14",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Anduril",
@@ -271,11 +268,10 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-15",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Anduril",
@@ -292,7 +288,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Anduril",
@@ -306,11 +302,10 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-07",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Anduril",
@@ -327,7 +322,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Anduril",
@@ -375,11 +370,10 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Anduril",
@@ -393,11 +387,10 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Anduril",
@@ -414,7 +407,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -431,7 +424,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -448,7 +441,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -465,7 +458,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -482,7 +475,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -499,7 +492,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -516,7 +509,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-23",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -533,7 +526,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -550,7 +543,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -567,7 +560,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-24",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -584,7 +577,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -601,7 +594,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -618,7 +611,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -635,7 +628,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -652,7 +645,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-24",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -669,7 +662,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -686,7 +679,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-22",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -703,7 +696,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-22",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -720,7 +713,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -737,7 +730,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-24",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -754,7 +747,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -771,7 +764,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -788,7 +781,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-24",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -805,7 +798,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -822,7 +815,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-23",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -839,7 +832,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -856,7 +849,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -873,7 +866,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astranis",
@@ -890,7 +883,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Axelera AI",
@@ -907,7 +900,7 @@
    "ashby"
   ],
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "BAE Systems",
@@ -924,7 +917,7 @@
    "phenom"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "BAE Systems",
@@ -941,7 +934,7 @@
    "phenom"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "BAE Systems",
@@ -958,7 +951,7 @@
    "phenom"
   ],
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "BAE Systems",
@@ -975,7 +968,7 @@
    "phenom"
   ],
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "BAE Systems",
@@ -992,7 +985,7 @@
    "phenom"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "BAE Systems",
@@ -1009,7 +1002,7 @@
    "phenom"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "BAE Systems",
@@ -1026,7 +1019,7 @@
    "phenom"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "BAE Systems",
@@ -1043,7 +1036,7 @@
    "phenom"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "BAE Systems",
@@ -1060,7 +1053,7 @@
    "phenom"
   ],
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "BAE Systems",
@@ -1077,7 +1070,7 @@
    "phenom"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "BAE Systems",
@@ -1094,7 +1087,7 @@
    "phenom"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Barry-Wehmiller",
@@ -1179,7 +1172,7 @@
    "lever"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Commonwealth Fusion Systems",
@@ -1196,7 +1189,7 @@
    "lever"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Corning",
@@ -1283,7 +1276,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Emerson Electric",
@@ -1317,7 +1310,7 @@
    "workday"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Etched",
@@ -1334,7 +1327,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Etched",
@@ -1351,7 +1344,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Etched",
@@ -1368,7 +1361,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Etched",
@@ -1385,7 +1378,7 @@
    "ashby"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Etched",
@@ -1402,7 +1395,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Etched",
@@ -1419,7 +1412,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Etched",
@@ -1436,7 +1429,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Etched",
@@ -1453,7 +1446,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Etched",
@@ -1470,7 +1463,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Figure AI",
@@ -1487,7 +1480,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Figure AI",
@@ -1504,7 +1497,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Figure AI",
@@ -1521,7 +1514,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-10-07",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Figure AI",
@@ -1538,7 +1531,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Figure AI",
@@ -1555,7 +1548,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-10-07",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Figure AI",
@@ -1572,7 +1565,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Figure AI",
@@ -1589,7 +1582,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-10-07",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Figure AI",
@@ -1606,7 +1599,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Figure AI",
@@ -1623,7 +1616,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Figure AI",
@@ -1640,7 +1633,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Formlabs",
@@ -1657,7 +1650,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Formlabs",
@@ -1674,7 +1667,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Formlabs",
@@ -1691,7 +1684,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Formlabs",
@@ -1708,7 +1701,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Formlabs",
@@ -1725,7 +1718,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "GPD Group",
@@ -1793,7 +1786,7 @@
    "lever"
   ],
   "first_seen": "2026-09-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -1810,7 +1803,7 @@
    "lever"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -1827,7 +1820,7 @@
    "lever"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -1844,7 +1837,7 @@
    "lever"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -1861,7 +1854,7 @@
    "lever"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -1878,7 +1871,7 @@
    "lever"
   ],
   "first_seen": "2026-09-29",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -1895,7 +1888,7 @@
    "lever"
   ],
   "first_seen": "2026-09-30",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -1912,7 +1905,7 @@
    "lever"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -1929,7 +1922,7 @@
    "lever"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -1946,7 +1939,7 @@
    "lever"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -1963,7 +1956,7 @@
    "lever"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -1980,7 +1973,7 @@
    "lever"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -1997,7 +1990,7 @@
    "lever"
   ],
   "first_seen": "2026-09-23",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -2014,7 +2007,7 @@
    "lever"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -2031,7 +2024,7 @@
    "lever"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -2048,7 +2041,7 @@
    "lever"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -2065,7 +2058,7 @@
    "lever"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -2082,7 +2075,7 @@
    "lever"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -2099,7 +2092,7 @@
    "lever"
   ],
   "first_seen": "2026-09-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -2116,7 +2109,7 @@
    "lever"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hermeus",
@@ -2133,7 +2126,7 @@
    "lever"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Honeywell",
@@ -2150,7 +2143,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Honeywell",
@@ -2167,7 +2160,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Honeywell",
@@ -2184,7 +2177,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Honeywell",
@@ -2201,7 +2194,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Honeywell",
@@ -2218,7 +2211,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-09-29",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Hudson River Trading",
@@ -2235,7 +2228,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "IMC Trading",
@@ -2303,7 +2296,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lightmatter",
@@ -2320,7 +2313,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lightmatter",
@@ -2337,7 +2330,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lightmatter",
@@ -2354,7 +2347,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lightmatter",
@@ -2371,7 +2364,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lightmatter",
@@ -2388,7 +2381,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lightmatter",
@@ -2405,7 +2398,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lightmatter",
@@ -2422,7 +2415,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lightmatter",
@@ -2439,7 +2432,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lightmatter",
@@ -2456,7 +2449,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lightmatter",
@@ -2473,7 +2466,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lightmatter",
@@ -2490,7 +2483,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lightmatter",
@@ -2507,7 +2500,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lightmatter",
@@ -2524,7 +2517,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lightmatter",
@@ -2541,7 +2534,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lucid Motors",
@@ -2558,7 +2551,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lucid Motors",
@@ -2575,7 +2568,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lucid Motors",
@@ -2592,7 +2585,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lucid Motors",
@@ -2609,7 +2602,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lucid Motors",
@@ -2626,7 +2619,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Mach Industries",
@@ -2643,7 +2636,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Mach Industries",
@@ -2660,7 +2653,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Mach Industries",
@@ -2677,7 +2670,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Mach Industries",
@@ -2694,7 +2687,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Mach Industries",
@@ -2711,7 +2704,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Mach Industries",
@@ -2728,7 +2721,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Marvell Technology",
@@ -2813,7 +2806,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Muon Space",
@@ -2830,7 +2823,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Muon Space",
@@ -2847,7 +2840,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Muon Space",
@@ -2864,7 +2857,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Muon Space",
@@ -2881,7 +2874,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Muon Space",
@@ -2898,7 +2891,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Muon Space",
@@ -2915,7 +2908,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Muon Space",
@@ -2932,7 +2925,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Muon Space",
@@ -2949,7 +2942,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "National Laboratory of the Rockies",
@@ -2983,7 +2976,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Nokia",
@@ -3000,7 +2993,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Nokia",
@@ -3017,7 +3010,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Nokia",
@@ -3034,7 +3027,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Nokia",
@@ -3051,7 +3044,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Pennsylvania State University",
@@ -3120,7 +3113,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Planet Labs",
@@ -3137,7 +3130,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "QuEra",
@@ -3154,7 +3147,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "QuEra",
@@ -3171,7 +3164,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "QuEra",
@@ -3188,7 +3181,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Real Alloy",
@@ -3239,7 +3232,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Rocket Lab",
@@ -3256,7 +3249,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Rocket Lab",
@@ -3273,7 +3266,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Rocket Lab",
@@ -3290,7 +3283,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Rocket Lab",
@@ -3307,7 +3300,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Rocket Lab",
@@ -3324,7 +3317,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "SambaNova",
@@ -3338,11 +3331,10 @@
   "hw": "maybe",
   "tier": "startup",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Samsara",
@@ -3356,11 +3348,10 @@
   "hw": "electrical engineering",
   "tier": "big",
   "sources": [
-   "greenhouse",
-   "internlist:coop"
+   "greenhouse"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Saronic",
@@ -3377,7 +3368,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Saronic",
@@ -3394,7 +3385,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Saronic",
@@ -3411,7 +3402,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Saronic",
@@ -3428,7 +3419,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Saronic",
@@ -3445,7 +3436,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Saronic",
@@ -3462,7 +3453,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Saronic",
@@ -3479,7 +3470,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Saronic",
@@ -3496,7 +3487,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Schneider Electric",
@@ -3530,7 +3521,7 @@
    "successfactors"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -3547,7 +3538,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -3564,7 +3555,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -3581,7 +3572,7 @@
    "successfactors"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -3598,7 +3589,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -3615,7 +3606,7 @@
    "successfactors"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -3632,7 +3623,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -3649,7 +3640,7 @@
    "successfactors"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -3666,7 +3657,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Second Order Effects",
@@ -3700,7 +3691,7 @@
    "ashby"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -3717,7 +3708,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -3734,7 +3725,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -3751,7 +3742,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -3768,7 +3759,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -3785,7 +3776,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -3802,7 +3793,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -3819,7 +3810,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -3836,7 +3827,7 @@
    "ashby"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -3853,7 +3844,7 @@
    "successfactors"
   ],
   "first_seen": "2026-09-24",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -3870,7 +3861,7 @@
    "successfactors"
   ],
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -3887,7 +3878,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -3921,7 +3912,7 @@
    "successfactors"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -3938,7 +3929,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -3955,7 +3946,7 @@
    "successfactors"
   ],
   "first_seen": "2026-10-14",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -3989,7 +3980,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4006,7 +3997,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4023,7 +4014,7 @@
    "successfactors"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4125,7 +4116,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4142,7 +4133,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4159,7 +4150,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4176,7 +4167,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4193,7 +4184,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4210,7 +4201,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4227,7 +4218,7 @@
    "successfactors"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4244,7 +4235,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4295,7 +4286,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4312,7 +4303,7 @@
    "successfactors"
   ],
   "first_seen": "2026-09-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4346,7 +4337,7 @@
    "successfactors"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4363,7 +4354,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4380,7 +4371,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4397,7 +4388,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4431,7 +4422,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4448,7 +4439,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4465,7 +4456,7 @@
    "successfactors"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4537,6 +4528,23 @@
  },
  {
   "company": "Skyworks",
+  "title": "RF Module Design Engineer Co-op (Summer/Fall 2027)",
+  "location": "Cedar Rapids, IA, USA    ",
+  "url": "https://careers.skyworksinc.com/job/RF-Module-Design-Engineer-Co-op-%28SummerFall-2027%29/78154-en_US",
+  "posted": "2026-12-02",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "rf",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-24"
+ },
+ {
+  "company": "Skyworks",
   "title": "RF Module Design Summer Intern",
   "location": "Cedar Rapids, IA, USA    ",
   "url": "https://careers.skyworksinc.com/job/RF-Module-Design-Summer-Intern/78370-en_US",
@@ -4550,7 +4558,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4567,7 +4575,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4584,7 +4592,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4601,7 +4609,7 @@
    "successfactors"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4618,7 +4626,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4652,7 +4660,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4686,7 +4694,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4703,7 +4711,7 @@
    "successfactors"
   ],
   "first_seen": "2026-09-22",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4720,7 +4728,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4805,7 +4813,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4822,7 +4830,7 @@
    "successfactors"
   ],
   "first_seen": "2026-09-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4856,7 +4864,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4873,7 +4881,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4890,7 +4898,7 @@
    "successfactors"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4907,7 +4915,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4924,7 +4932,7 @@
    "successfactors"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4941,7 +4949,7 @@
    "successfactors"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4958,7 +4966,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4975,7 +4983,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -4992,7 +5000,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -5009,7 +5017,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "SpaceX",
@@ -5060,7 +5068,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "SpaceX",
@@ -5077,7 +5085,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "SpaceX",
@@ -5091,11 +5099,10 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "SpaceX",
@@ -5109,11 +5116,10 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Stantec",
@@ -5233,7 +5239,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Varda Space",
@@ -5250,7 +5256,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Varda Space",
@@ -5267,7 +5273,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Varda Space",
@@ -5284,7 +5290,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Varda Space",
@@ -5301,7 +5307,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Varda Space",
@@ -5318,7 +5324,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Varda Space",
@@ -5335,7 +5341,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Varda Space",
@@ -5352,7 +5358,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Varda Space",
@@ -5369,7 +5375,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Varda Space",
@@ -5386,7 +5392,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Varda Space",
@@ -5403,7 +5409,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Varda Space",
@@ -5420,7 +5426,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Verkada",
@@ -5454,7 +5460,7 @@
    "smartrecruiters"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Western Digital",
@@ -5471,7 +5477,7 @@
    "smartrecruiters"
   ],
   "first_seen": "2026-09-28",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Zipline",
@@ -5488,7 +5494,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Zipline",
@@ -5505,7 +5511,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Zipline",
@@ -5522,7 +5528,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Zipline",
@@ -5539,7 +5545,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-21",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Zipline",
@@ -5556,7 +5562,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Zipline",
@@ -5573,7 +5579,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Zipline",
@@ -5590,7 +5596,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Zipline",
@@ -5607,7 +5613,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Zoox",
@@ -5624,7 +5630,7 @@
    "lever"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Zoox",
@@ -5641,7 +5647,7 @@
    "lever"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Zoox",
@@ -5658,7 +5664,7 @@
    "lever"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "iRhythm Technologies",
@@ -5693,7 +5699,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "onsemi",
@@ -5710,7 +5716,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "onsemi",
@@ -5727,7 +5733,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "ABB",
@@ -5829,7 +5835,7 @@
    "amazon"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Amazon",
@@ -5846,7 +5852,7 @@
    "amazon"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Amazon",
@@ -5863,7 +5869,7 @@
    "amazon"
   ],
   "first_seen": "2026-10-22",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Ameren",
@@ -5965,7 +5971,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Applied Materials",
@@ -6051,7 +6057,7 @@
    "phenom"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Bass Pro Shops",
@@ -6496,7 +6502,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Entrust",
@@ -6837,7 +6843,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Howmet Aerospace",
@@ -7093,7 +7099,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Neptune Medical",
@@ -7230,7 +7236,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Nokia",
@@ -7247,7 +7253,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Nokia",
@@ -7281,7 +7287,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Nokia",
@@ -7366,7 +7372,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Nokia",
@@ -7383,7 +7389,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Nokia",
@@ -7417,7 +7423,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Nokia",
@@ -7605,7 +7611,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-10-16",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Ralliant",
@@ -8132,7 +8138,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -8200,7 +8206,7 @@
    "successfactors"
   ],
   "first_seen": "2026-09-28",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -8234,7 +8240,7 @@
    "successfactors"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -8370,7 +8376,7 @@
    "successfactors"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -8557,7 +8563,7 @@
    "phenom"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Thermo Fisher Scientific",
@@ -8574,7 +8580,7 @@
    "phenom"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Thermo Fisher Scientific",
@@ -8591,7 +8597,7 @@
    "phenom"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Thermo Fisher Scientific",
@@ -8608,7 +8614,7 @@
    "phenom"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Thermo Fisher Scientific",
@@ -8643,7 +8649,7 @@
    "phenom"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Thermo Fisher Scientific",
@@ -8660,7 +8666,7 @@
    "phenom"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Tranter",
@@ -8932,7 +8938,7 @@
    "amazon"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Amazon",
@@ -8983,7 +8989,7 @@
    "amazon"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Amazon",
@@ -9017,7 +9023,7 @@
    "workday"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Ambarella",
@@ -9034,7 +9040,7 @@
    "workday"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Ambarella",
@@ -9051,7 +9057,7 @@
    "workday"
   ],
   "first_seen": "2026-10-22",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Ambarella",
@@ -9085,7 +9091,7 @@
    "workday"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Ambiq",
@@ -9358,7 +9364,7 @@
    "smartrecruiters"
   ],
   "first_seen": "2026-09-24",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Astera Labs",
@@ -9529,7 +9535,7 @@
    "phenom"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "BGE",
@@ -10143,7 +10149,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Etched",
@@ -10160,7 +10166,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Etched",
@@ -10177,7 +10183,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Etched",
@@ -10194,7 +10200,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Etched",
@@ -10211,7 +10217,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Etched",
@@ -10228,7 +10234,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Etched",
@@ -10245,7 +10251,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Falcomm",
@@ -10857,7 +10863,7 @@
    "ashby"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Indie",
@@ -11282,7 +11288,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Lanteris Space",
@@ -11605,7 +11611,7 @@
    "ashby"
   ],
   "first_seen": "2026-10-07",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Microchip Technology",
@@ -11843,7 +11849,7 @@
    "workday"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Moog",
@@ -11979,7 +11985,7 @@
    "smartrecruiters"
   ],
   "first_seen": "2026-10-13",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Neogen",
@@ -12064,7 +12070,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Nokia",
@@ -12081,7 +12087,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Nokia",
@@ -12098,7 +12104,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Nokia",
@@ -12115,7 +12121,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Nowadays",
@@ -12303,7 +12309,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "QuEra",
@@ -12320,7 +12326,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "QuEra",
@@ -12337,7 +12343,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "QuEra",
@@ -12354,7 +12360,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-27",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "QuEra",
@@ -12371,7 +12377,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-27",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "QuEra",
@@ -12388,7 +12394,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-27",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "QuEra",
@@ -12405,7 +12411,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "QuEra",
@@ -12422,7 +12428,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Qualcomm",
@@ -12592,7 +12598,7 @@
    "smartrecruiters"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Renesas",
@@ -12609,7 +12615,7 @@
    "smartrecruiters"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Rivian",
@@ -12864,7 +12870,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -12881,7 +12887,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -12898,7 +12904,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -12915,7 +12921,7 @@
    "successfactors"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -12932,7 +12938,7 @@
    "successfactors"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -12949,7 +12955,7 @@
    "successfactors"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -12966,7 +12972,7 @@
    "successfactors"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -12983,7 +12989,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -13000,7 +13006,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -13017,7 +13023,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -13034,7 +13040,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -13051,7 +13057,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -13068,24 +13074,7 @@
    "successfactors"
   ],
   "first_seen": "2026-10-14",
-  "last_seen": "2026-12-23"
- },
- {
-  "company": "Seagate",
-  "title": "Metrology maintenance engineering intern",
-  "location": "Nakhon Ratchasima, THA, ",
-  "url": "https://seagatecareers.com/job/Metrology-maintenance-engineering-intern/14919-en_US",
-  "posted": "2026-08-26",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "metrology",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -13102,7 +13091,7 @@
    "successfactors"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -13119,7 +13108,7 @@
    "successfactors"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -13136,7 +13125,7 @@
    "successfactors"
   ],
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Seagate",
@@ -13153,7 +13142,7 @@
    "successfactors"
   ],
   "first_seen": "2026-10-21",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "SharkNinja",
@@ -13188,6 +13177,23 @@
   ],
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-23"
+ },
+ {
+  "company": "SiFive",
+  "title": "Intern - Design Verification Infrastructure Engineer - Platform",
+  "location": "4 Locations",
+  "url": "https://sifive.wd1.myworkdayjobs.com/sifivecareers/job/Santa-Clara-California-United-States/Intern---Design-Verification-Infrastructure-Engineer---Platform_R-101291-1",
+  "posted": "",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "design verification",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-09-18",
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Siemens Digital Industries Software",
@@ -13255,7 +13261,7 @@
    "ashby"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -13272,7 +13278,7 @@
    "ashby"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -13289,7 +13295,7 @@
    "ashby"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -13306,7 +13312,7 @@
    "ashby"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -13323,7 +13329,7 @@
    "ashby"
   ],
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -13340,7 +13346,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -13357,7 +13363,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -13391,7 +13397,7 @@
    "ashby"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -13408,7 +13414,7 @@
    "ashby"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -13425,7 +13431,7 @@
    "ashby"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -13442,7 +13448,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -13459,7 +13465,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-09",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -13476,7 +13482,7 @@
    "ashby"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skydio",
@@ -13510,7 +13516,7 @@
    "successfactors"
   ],
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13527,7 +13533,7 @@
    "successfactors"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13544,7 +13550,7 @@
    "successfactors"
   ],
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13561,7 +13567,7 @@
    "successfactors"
   ],
   "first_seen": "2026-09-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13578,7 +13584,7 @@
    "successfactors"
   ],
   "first_seen": "2026-09-30",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13595,14 +13601,14 @@
    "successfactors"
   ],
   "first_seen": "2026-09-30",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
   "title": "Characterization Engineering Intern",
   "location": "Greensboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Characterization-Engineering-Intern/78726-en_US",
-  "posted": "2026-10-28",
+  "url": "https://careers.skyworksinc.com/job/Characterization-Engineering-Intern/78713-en_US",
+  "posted": "2026-10-27",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -13611,8 +13617,8 @@
   "sources": [
    "successfactors"
   ],
-  "first_seen": "2026-10-28",
-  "last_seen": "2026-12-23"
+  "first_seen": "2026-10-27",
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13629,7 +13635,7 @@
    "successfactors"
   ],
   "first_seen": "2026-10-15",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13646,7 +13652,7 @@
    "successfactors"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13663,7 +13669,7 @@
    "successfactors"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13680,7 +13686,7 @@
    "successfactors"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13697,7 +13703,7 @@
    "successfactors"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13714,7 +13720,7 @@
    "successfactors"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13731,7 +13737,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13748,7 +13754,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13765,7 +13771,7 @@
    "successfactors"
   ],
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13782,7 +13788,7 @@
    "successfactors"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13799,7 +13805,7 @@
    "successfactors"
   ],
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13816,7 +13822,7 @@
    "successfactors"
   ],
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13833,14 +13839,14 @@
    "successfactors"
   ],
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
   "title": "Test Engineering Intern",
   "location": "Greensboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78746-en_US",
-  "posted": "2026-10-28",
+  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78712-en_US",
+  "posted": "2026-10-27",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -13849,8 +13855,8 @@
   "sources": [
    "successfactors"
   ],
-  "first_seen": "2026-10-28",
-  "last_seen": "2026-12-23"
+  "first_seen": "2026-10-27",
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Skyworks",
@@ -13864,11 +13870,10 @@
   "hw": "validation",
   "tier": "big",
   "sources": [
-   "github:vanshb03-summer",
    "successfactors"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Synopsys",
@@ -14208,7 +14213,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Texas Instruments",
@@ -14225,7 +14230,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Texas Instruments",
@@ -14242,7 +14247,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Texas Instruments",
@@ -14259,7 +14264,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-10-07",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Texas Instruments",
@@ -14276,7 +14281,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Texas Instruments",
@@ -14293,7 +14298,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Texas Instruments",
@@ -14310,7 +14315,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Texas Instruments",
@@ -14361,7 +14366,7 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "The Aerospace Corporation",
@@ -14412,7 +14417,7 @@
    "phenom"
   ],
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Thermo Fisher Scientific",
@@ -14429,7 +14434,7 @@
    "phenom"
   ],
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Thermo Fisher Scientific",
@@ -14446,7 +14451,7 @@
    "phenom"
   ],
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Toshiba America Electronic Components",
@@ -14531,7 +14536,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Valmont",
@@ -14555,7 +14560,7 @@
   "title": "Emerging Talent - Manufacturing Engineering Internship",
   "location": "Long Beach, California, United States",
   "url": "https://boards.greenhouse.io/vast/jobs/4711403006?gh_jid=4711403006",
-  "posted": "2026-12-22",
+  "posted": "2026-12-23",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -14565,14 +14570,14 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Vast",
   "title": "Emerging Talent - Mechanical/Aerospace Engineering Internship",
   "location": "Long Beach, California, United States",
   "url": "https://boards.greenhouse.io/vast/jobs/4711400006?gh_jid=4711400006",
-  "posted": "2026-12-22",
+  "posted": "2026-12-23",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -14582,7 +14587,7 @@
    "greenhouse"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "ViaSat",
@@ -14667,7 +14672,7 @@
    "smartrecruiters"
   ],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Xscape Photonics",
@@ -14718,7 +14723,7 @@
    "lever"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "company": "Zoox",
