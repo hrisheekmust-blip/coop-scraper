@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Hardware Engineer (Summer Co-Op 2027)",
-"company": "Verkada",
+"title": "Summer 2027 Electrical Engineering Intern (May to August)",
+"company": "SharkNinja",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -32700,6 +32700,48 @@
 "first_seen": "2026-12-24",
 "title": "Product Engineering Internships - Summer 2027",
 "company": "FTI",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/9e4aa912-7755-4937-929a-d1cf67755756": {
+"first_seen": "2026-12-24",
+"title": "Electrical Engineer Co-op",
+"company": "McClure Engineering",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503878832": {
+"first_seen": "2026-12-24",
+"title": "Analog Design Engineer Intern",
+"company": "Analog Devices",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496913450": {
+"first_seen": "2026-12-24",
+"title": "INTERN - ATE PROCESS ENGINEER ID1",
+"company": "Micron Technology",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506133365": {
+"first_seen": "2026-12-24",
+"title": "Hardware Engineering Intern",
+"company": "Parker Hannifin",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503884511": {
+"first_seen": "2026-12-24",
+"title": "AI and Agentic Engineering Intern (PhD)",
+"company": "Analog Devices",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4503883515": {
+"first_seen": "2026-12-24",
+"title": "AI and Agentic Engineering Intern (PhD)",
+"company": "Analog Devices",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4489489845": {
+"first_seen": "2026-12-24",
+"title": "Metrology Scientist Intern",
+"company": "Entegris",
 "desc": ""
 }
 }
