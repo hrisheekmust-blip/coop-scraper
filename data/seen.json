@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Summer 2027 Electrical Engineering Intern (May to August)",
-"company": "SharkNinja",
+"title": "Hardware Engineer (Summer Co-Op 2027)",
+"company": "Verkada",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -29578,7 +29578,7 @@
 },
 "https://simplify.jobs/jobs/click/bcd8fe66-ebf3-4099-a4fa-ffc9ac59f4ea": {
 "first_seen": "2026-12-09",
-"title": "Electrical Engineering Co-op",
+"title": "Electrical Engineer Co-op",
 "company": "Shield AI",
 "desc": ""
 },
@@ -32742,6 +32742,84 @@
 "first_seen": "2026-12-24",
 "title": "Metrology Scientist Intern",
 "company": "Entegris",
+"desc": ""
+},
+"https://go.vansh.nyc/28Q": {
+"first_seen": "2026-12-24",
+"title": "Applied Scientist Intern, CV and Sensor Fusion",
+"company": "Evolve Technology",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/6a5cde80-1a2e-4988-ae19-9436973e1a01": {
+"first_seen": "2026-12-24",
+"title": "Process Engineer Intern Co-op",
+"company": "Dana",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/6b2c0019-cc27-448e-a36e-5d4cc229a9be": {
+"first_seen": "2026-12-24",
+"title": "Electrical Engineer Co-op",
+"company": "DMC Engineering",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/835ea994-d716-49da-a680-d0ecbbd514c9": {
+"first_seen": "2026-12-24",
+"title": "Electrical Engineering Co-op Trainee",
+"company": "Parsons",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504990372": {
+"first_seen": "2026-12-24",
+"title": "Electronic Systems - Co-Op Positions",
+"company": "Cummins Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504997107": {
+"first_seen": "2026-12-24",
+"title": "Product Engineering - Co-op Positions",
+"company": "Cummins Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506173035": {
+"first_seen": "2026-12-24",
+"title": "Summer 2027 Electrical Engineering Intern (May to August)",
+"company": "SharkNinja",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504220079": {
+"first_seen": "2026-12-24",
+"title": "2027 Summer Electrical Engineering Intern (R20817)",
+"company": "Crest Vale",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504205798": {
+"first_seen": "2026-12-24",
+"title": "Hardware Development Engineering Intern",
+"company": "Avynera Studios",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504983947": {
+"first_seen": "2026-12-24",
+"title": "Intern - AI Hardware and Memory Systems",
+"company": "Micron Technology",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505205056": {
+"first_seen": "2026-12-24",
+"title": "Server Hardware Development Intern",
+"company": "Lenovo",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505206000": {
+"first_seen": "2026-12-24",
+"title": "Internship - Process Engineer (Optical Coating)",
+"company": "Crosslinked",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506175873": {
+"first_seen": "2026-12-24",
+"title": "Applied Scientist Intern, CV & Sensor Fusion (Summer 27)",
+"company": "Evolv Technology",
 "desc": ""
 }
 }
