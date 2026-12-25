@@ -1,16 +1,8 @@
 # New postings — 2026-12-25
 
-7 new of 919 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
+0 new of 919 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
 
-| Rank | Term | Company | Role | Location | Posted | Link |
-|---|---|---|---|---|---|---|
-| C | unspecified | Siemens | Software Engineer Intern, Product Engineering Software | Costa Mesa, CA | Dec 25 | [apply](https://go.vansh.nyc/29k?s=y) |
-| C | unspecified | Siemens | Infrastructure & Security Software Engineer Intern, Electronic Board Systems | RemoteUnited States | Dec 25 | [apply](https://go.vansh.nyc/29m?s=y) |
-| C | unspecified | Siemens | Software Development Intern, EDA | Burlington, MA | Dec 25 | [apply](https://go.vansh.nyc/29o?s=y) |
-| C | unspecified | Siemens | Physical Design & Product Engineering Intern, EDA | Santa Clara, CA | Dec 25 | [apply](https://go.vansh.nyc/29p?s=y) |
-| C | unspecified | KLA | Electrical Engineering Intern | Ann Arbor, MI, USA | 2026-12-25 | [apply](https://www.linkedin.com/jobs/view/4488271082) |
-| C | unspecified | Vexra Engineering | Test Engineering Intern | Milwaukee, WI, USA | 2026-12-25 | [apply](https://www.linkedin.com/jobs/view/4504255603) |
-| C | unspecified | StructaLink Group | Electrical Engineerings Intern | Peachtree City, GA, USA | 2026-12-25 | [apply](https://www.linkedin.com/jobs/view/4504273081) |
+_nothing new today_
 
 ## All tracked
 
@@ -166,8 +158,8 @@
 | A | summer | Ingredion | Reliability Engineering Intern | Winston-Salem, NC, USA | 2026-10-08 | [apply](https://simplify.jobs/jobs/click/de869061-16df-49c0-a073-bf9f30307a3e) |
 | A | summer | Kenworth Truck Co. | Summer 2027 -  Electrical Design Engineer Intern | Kirkland, WA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4481770386) |
 | A | summer | Kiewit | Electrical Designer Intern - Kiewit Nuclear Solutions (Summer 2027) | Lenexa, KS, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4462909856) |
+| A | summer | Lightmatter | Analog Engineering Intern - Summer 2027 | Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008) |
 | A | summer | Lightmatter | Analog Engineering Intern - Summer 2027 | Boston, MA; Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008) |
-| A | summer | Lightmatter | Analog Engineering Intern - Summer 2027 | Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008) |
 | A | summer | Lightmatter | Chip Architecture Intern – Summer 2027 | Boston, MA; Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008) |
 | A | summer | Lightmatter | Design Verification, Intern Summer 2027 | Mountain View, CA | 2026-11-24 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008) |
 | A | summer | Lightmatter | Design Verification, Intern Summer 2027 | Boston, MA | 2026-11-24 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008) |
