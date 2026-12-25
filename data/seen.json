@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Hardware Engineer (Summer Co-Op 2027)",
-"company": "Verkada",
+"title": "Summer 2027 Electrical Engineering Intern (May to August)",
+"company": "SharkNinja",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -32862,6 +32862,12 @@
 "first_seen": "2026-12-24",
 "title": "Intern - DRAM and Emerging Memory Test Development Engineer",
 "company": "Micron Technology",
+"desc": ""
+},
+"https://go.vansh.nyc/298": {
+"first_seen": "2026-12-25",
+"title": "Applied Scientist Intern, CV & Sensor Fusion",
+"company": "Evolv Technologies",
 "desc": ""
 }
 }
