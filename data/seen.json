@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Electrical Components Engineer Intern (Summer 2027) (Onsite)",
-"company": "KIDDE-DEUGRA Brandschutzsysteme GmbH",
+"title": "Summer 2027 Electrical Engineering Intern (May to August)",
+"company": "SharkNinja",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -32868,6 +32868,48 @@
 "first_seen": "2026-12-25",
 "title": "Applied Scientist Intern, CV & Sensor Fusion",
 "company": "Evolv Technologies",
+"desc": ""
+},
+"https://go.vansh.nyc/29k": {
+"first_seen": "2026-12-25",
+"title": "Software Engineer Intern, Product Engineering Software",
+"company": "Siemens",
+"desc": ""
+},
+"https://go.vansh.nyc/29m": {
+"first_seen": "2026-12-25",
+"title": "Infrastructure & Security Software Engineer Intern, Electronic Board Systems",
+"company": "Siemens",
+"desc": ""
+},
+"https://go.vansh.nyc/29o": {
+"first_seen": "2026-12-25",
+"title": "Software Development Intern, EDA",
+"company": "Siemens",
+"desc": ""
+},
+"https://go.vansh.nyc/29p": {
+"first_seen": "2026-12-25",
+"title": "Physical Design & Product Engineering Intern, EDA",
+"company": "Siemens",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4488271082": {
+"first_seen": "2026-12-25",
+"title": "Electrical Engineering Intern",
+"company": "KLA",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504255603": {
+"first_seen": "2026-12-25",
+"title": "Test Engineering Intern",
+"company": "Vexra Engineering",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4504273081": {
+"first_seen": "2026-12-25",
+"title": "Electrical Engineerings Intern",
+"company": "StructaLink Group",
 "desc": ""
 }
 }
