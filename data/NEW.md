@@ -1,13 +1,8 @@
 # New postings — 2026-12-26
 
-4 new of 927 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
+0 new of 927 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
 
-| Rank | Term | Company | Role | Location | Posted | Link |
-|---|---|---|---|---|---|---|
-| C | unspecified | Sterling Bridge | Electrical Engineering Intern | Chelmsford, MA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4504296451) |
-| C | unspecified | L3Harris Technologies | Electrical Engineer Intern | Clifton, NJ, USA | 2026-12-25 | [apply](https://www.linkedin.com/jobs/view/4474193134) |
-| A | summer | sambanova | Physical Design Engineer Intern | San Jose, CA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4506396106) |
-| A | summer | sambanova | Physical Design Engineer Intern | Austin, TX, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4506390211) |
+_nothing new today_
 
 ## All tracked
 
