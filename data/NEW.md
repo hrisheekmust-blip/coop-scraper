@@ -1,18 +1,8 @@
 # New postings — 2026-12-26
 
-9 new of 927 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
+0 new of 927 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
 
-| Rank | Term | Company | Role | Location | Posted | Link |
-|---|---|---|---|---|---|---|
-| C | unspecified | STMicroelectronics | Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer | Santa Clara, CA | Dec 26 | [apply](https://go.vansh.nyc/2aH?s=y) |
-| C | unspecified | STMicroelectronics | ASIC Design Verification Intern, Mixed Verification Engineering | Coppell, TX | Dec 26 | [apply](https://go.vansh.nyc/2aK?s=y) |
-| C | unspecified | STMicroelectronics | Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer | Santa Clara, CA | Dec 26 | [apply](https://go.vansh.nyc/2aL?s=y) |
-| B | coop-unspecified | MIT Lincoln Laboratory | Printed Circuit Board Designer Co-op | Lexington, MA, USA | 2026-12-26 | [apply](https://simplify.jobs/jobs/click/1d09c469-1483-4b4f-9546-ca8585eef420) |
-| A | spring | MIT Lincoln Laboratory | Electronics for Contested Space Information Technology Co-op | Lexington, MA, USA | 2026-12-26 | [apply](https://simplify.jobs/jobs/click/607c4472-37f4-4cac-b747-6970d85a2d44) |
-| B | coop-unspecified | MIT Lincoln Laboratory | Rapid Prototyping Electrical Engineer Co-op | Lexington, MA, USA | 2026-12-26 | [apply](https://simplify.jobs/jobs/click/61e607bb-2ef8-4fea-8945-5f610fc160f9) |
-| B | coop-unspecified | MIT Lincoln Laboratory | CAD Design Specialist Co-op | Lexington, MA, USA | 2026-12-26 | [apply](https://simplify.jobs/jobs/click/7d15bf97-6682-4580-a084-880d5d531554) |
-| A | summer | Georgia-Pacific LLC | Georgia-Pacific Electrical Engineering Internship - Summer 2027 - Brewton, AL | Brewton, AL, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4488556051) |
-| A | summer | Applied Materials | 2027 Summer Electrical Engineering Intern - BS or MS (Gloucester, MA) | Gloucester, MA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4484384351) |
+_nothing new today_
 
 ## All tracked
 
@@ -161,8 +151,8 @@
 | A | summer | IMC Trading | Hardware Engineer Intern (Summer 2027) | Chicago, IL | 2026-06-28 | [apply](https://job-boards.eu.greenhouse.io/imc/jobs/4823945101) |
 | A | summer | Ingredion | Reliability Engineering Co-op | Indianapolis, IN, USA | 2026-10-27 | [apply](https://simplify.jobs/jobs/click/6a98a773-329a-4c8c-864c-168b2e7a2f12) |
 | A | summer | Ingredion | Reliability Engineering Intern | Winston-Salem, NC, USA | 2026-10-08 | [apply](https://simplify.jobs/jobs/click/de869061-16df-49c0-a073-bf9f30307a3e) |
+| A | summer | Lightmatter | Analog Engineering Intern - Summer 2027 | Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008) |
 | A | summer | Lightmatter | Analog Engineering Intern - Summer 2027 | Boston, MA; Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008) |
-| A | summer | Lightmatter | Analog Engineering Intern - Summer 2027 | Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008) |
 | A | summer | Lightmatter | Chip Architecture Intern – Summer 2027 | Boston, MA; Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008) |
 | A | summer | Lightmatter | Design Verification, Intern Summer 2027 | Mountain View, CA | 2026-11-24 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008) |
 | A | summer | Lightmatter | Design Verification, Intern Summer 2027 | Boston, MA | 2026-11-24 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008) |
@@ -874,7 +864,7 @@
 | C | unspecified | Skyworks | Analog Design Intern | Austin, TX, USA     | 2026-08-18 | [apply](https://careers.skyworksinc.com/job/Analog-Design-Intern/78173-en_US) |
 | C | unspecified | Skyworks | Analog/Mixed-Signal Intern | Nashua, NH, USA     | 2026-09-30 | [apply](https://careers.skyworksinc.com/job/AnalogMixed-Signal-Intern/78414-en_US) |
 | C | unspecified | Skyworks | Analog/mixed-signal Design Intern | Nashua, NH, USA     | 2026-09-30 | [apply](https://careers.skyworksinc.com/job/Analogmixed-signal-Design-Intern/78367-en_US) |
-| C | unspecified | Skyworks | Characterization Engineering Intern | Greensboro, USA     | 2026-10-28 | [apply](https://careers.skyworksinc.com/job/Characterization-Engineering-Intern/78726-en_US) |
+| C | unspecified | Skyworks | Characterization Engineering Intern | Greensboro, USA     | 2026-10-27 | [apply](https://careers.skyworksinc.com/job/Characterization-Engineering-Intern/78713-en_US) |
 | C | unspecified | Skyworks | Electrical Engineering Intern | Shenzen, GD, CHN     | 2026-10-15 | [apply](https://careers.skyworksinc.com/job/Electrical-Engineering-Intern/78680-en_US) |
 | C | unspecified | Skyworks | Physical Verification Intern | Greensboro, USA     | 2026-10-26 | [apply](https://careers.skyworksinc.com/job/Physical-Verification-Intern/78759-en_US) |
 | C | unspecified | Skyworks | Product Engineer Intern | Chelmsford, USA     | 2026-10-29 | [apply](https://careers.skyworksinc.com/job/Product-Engineer-Intern/78776-en_US) |
