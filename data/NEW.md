@@ -1,8 +1,15 @@
 # New postings — 2026-12-26
 
-0 new of 927 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
+6 new of 911 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
 
-_nothing new today_
+| Rank | Term | Company | Role | Location | Posted | Link |
+|---|---|---|---|---|---|---|
+| C | unspecified | MIT Lincoln Laboratory | Research Program Intern, Homeland Sensors and Analytics | Lexington, MA | Dec 26 | [apply](https://go.vansh.nyc/2ae?s=y) |
+| B | coop-unspecified | Sortation Labs | Controls Engineer Co-op | Louisville, KY, USA | 2026-02-13 | [apply](https://simplify.jobs/jobs/click/42692e6f-c357-4f3b-afce-3364ab6d0154) |
+| B | coop-unspecified | SetPoint Medical | Electrical Engineer Intern/Co-op | Valencia, Santa Clarita, CA, USA | 2026-12-19 | [apply](https://simplify.jobs/jobs/click/ae164eef-6d7f-45ac-add2-2ec2dd6d8d05) |
+| B | coop-unspecified | Hendrickson | Product Engineering Co-op | Ohio, USA | 2026-12-25 | [apply](https://simplify.jobs/jobs/click/3e446789-2de0-4774-968f-c3f384d9a820) |
+| B | coop-unspecified | Hendrickson | Product Engineering Co-op | Canton, OH, USA | 2026-12-25 | [apply](https://simplify.jobs/jobs/click/04ef5ab7-17b1-4235-a501-da91b1061583) |
+| A | summer | IBM | Control Electronics Engineer Intern 2027 | Poughkeepsie, NY, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4471226644) |
 
 ## All tracked
 
@@ -10,6 +17,7 @@ _nothing new today_
 |---|---|---|---|---|---|---|
 | A | summer | 10x Genomics | Electrical Engineering Intern | Pleasanton, CA, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4505985915) |
 | A | spring | AbbVie | Validation Engineer Co-op | Worcester, MA, USA | 2026-10-22 | [apply](https://simplify.jobs/jobs/click/7f79dfa7-9bba-4aba-a640-b2fdf2c0fcb7) |
+| A | spring | Advanced Energy | Intern - Firmware Engineer - Spring 2027 | Fort Collins, CO, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4497539768) |
 | A | spring | Advanced Energy | Intern - Firmware Engineer - Spring 2027 | Eden Prairie, MN, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4496983467) |
 | A | summer | Amazon | ASIC Engineer Intern, Summer 2027 | US, CA, Sunnyvale | 2026-10-13 | [apply](https://www.amazon.jobs/en/jobs/10576619/asic-engineer-intern-summer-2027) |
 | A | summer | Amazon | Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo | US, WA, Redmond | 2026-12-11 | [apply](https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) |
@@ -32,8 +40,7 @@ _nothing new today_
 | A | spring | Anduril | Winter 2027 Electrical Engineer Co-op | Costa Mesa, California, United States; Quincy, Massachusetts | 2026-12-22 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5236565007?gh_jid=5236565007) |
 | A | spring | Anduril | Winter 2027 Quality & Test Engineer Co-op | Ashville, Ohio, United States; Santa Ana, California, United | 2026-12-22 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5257571007?gh_jid=5257571007) |
 | A | spring | Anduril | Winter 2027 Test & Evaluation Engineer Co-op | Costa Mesa, California, United States | 2026-12-22 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5236583007?gh_jid=5236583007) |
-| A | summer | Anduril Industries | 2027 Electrical Engineer Intern | Seattle, WA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4427648537) |
-| A | spring | Applied Materials | 2027 Spring Process Engineer Co-op - Doctorate (Gloucester, MA) | Gloucester, MA, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4495408795) |
+| A | summer | Applied Materials | 2027 Summer Electrical Engineer Intern- Master's (Santa Clara, CA) | Santa Clara, CA, USA | 2026-12-25 | [apply](https://www.linkedin.com/jobs/view/4486272051) |
 | A | summer | Astranis | Assembly, Integration, and Test Intern (Summer 2027) | San Francisco | 2026-12-17 | [apply](https://job-boards.greenhouse.io/astranis/jobs/4704761006) |
 | A | spring | Astranis | Assembly, Integration, and Test Intern (Winter 2027) | San Francisco | 2026-12-17 | [apply](https://job-boards.greenhouse.io/astranis/jobs/4704759006) |
 | A | summer | Astranis | Automation & Controls Engineering Intern (Summer 2027) | San Francisco | 2026-12-17 | [apply](https://job-boards.greenhouse.io/astranis/jobs/4718206006) |
@@ -77,7 +84,6 @@ _nothing new today_
 | A | spring | BAE Systems | Material Engineering Co-op III (Spring/Summer 2027 or Summer/Fall 2027) | Cedar Rapids, Iowa, United States | 2026-12-09 | [apply](https://jobs.baesystems.com/global/en/job/129786BR/material-engineering-co-op-iii-spring-summer-2027-or-summer-fall-2027) |
 | A | spring | Barry-Wehmiller | Validation Engineer Intern Co-op | Raleigh, NC, USA | 2026-09-03 | [apply](https://simplify.jobs/jobs/click/b2545d26-df40-4a52-b189-30a48f145922) |
 | A | spring | CenterPoint Energy | Electrical Engineering Spring Co-op 2027 | Houston, TX, USA | 2026-12-16 | [apply](https://simplify.jobs/jobs/click/f8b52a77-ada4-4fa1-94b2-e82aca3d6e38) |
-| A | summer | Charter Casting | Electrical Maintenance Engineer Intern (Summer 2027) | Shawano, WI, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4478298816) |
 | A | spring | Chemours | Electrical Engineer Co-op | Washington, WV, USA | 2026-12-11 | [apply](https://simplify.jobs/jobs/click/b7bdb4b0-76b6-442b-b164-db32aa52fade) |
 | A | spring | Commonwealth Fusion Systems | Intern - Electrical Engineer - Spring 2027 | Devens, MA | 1795214427 | [apply](https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747) |
 | A | spring | Commonwealth Fusion Systems | Intern - Electrical Engineer, RF Heating Systems - Spring 2027 | Devens, MA | 1795214960 | [apply](https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0) |
@@ -85,11 +91,6 @@ _nothing new today_
 | A | spring | Cummins | Electronic Systems Co-op | Columbus, IN, USA | 2026-12-24 | [apply](https://simplify.jobs/jobs/click/343283d1-a695-442e-a975-9cfbf0c12604) |
 | A | spring | Cummins | Product Engineering Co-op | Columbus, IN, USA | 2026-12-24 | [apply](https://simplify.jobs/jobs/click/87ff3047-f0c9-40b6-aaf0-c0e0a29f1ca1) |
 | A | spring | Cummins | Product Systems Validation Co-op | Columbus, IN, USA | 2026-12-24 | [apply](https://simplify.jobs/jobs/click/1e731680-e668-4ad0-9b69-4bd4468fc5a5) |
-| A | spring | Cummins Inc. | Electronic Systems - Co-Op Positions | Columbus, IN, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4504990372) |
-| A | summer | Cummins Inc. | Electronic Systems - Summer Internship Positions | Columbus, IN, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4504992372) |
-| A | summer | Danfoss | Electrical Engineering Intern, Summer 2027 | Loves Park, IL, USA | 2026-12-25 | [apply](https://www.linkedin.com/jobs/view/4482128495) |
-| A | summer | DwyerOmega | Electrical Engineering Intern | Westerville, OH, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4503835195) |
-| A | spring | Eaton | Electronics Hardware Engineer Intern | Moon, PA, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4503801426) |
 | A | spring | Emerson | Research & Development Engineering Co-Op - Spring 2027 | Pittsburgh, PA, United States | 2026-09-11 | [apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010785) |
 | A | spring | Emerson Electric | RF Engineering Co-op | Santa Rosa, CA, USA | 2026-11-11 | [apply](https://simplify.jobs/jobs/click/cfea3841-dc32-4096-8298-0b784f864095) |
 | A | summer | Empower Semiconductor | Summer 2027 Intern - Wealth Solutions (Boston, MA) | MA Boston - Federal St | Posted 10 Days Ago | [apply](https://empower.wd12.myworkdayjobs.com/empower/job/MA-Boston---Federal-St/Summer-2027-Intern---Wealth-Solutions--Boston--MA-_R0064252) |
@@ -118,7 +119,6 @@ _nothing new today_
 | A | summer | Formlabs | Hardware Reliability Intern (Summer 2027) | Somerville, MA | 2026-11-12 | [apply](https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619) |
 | A | summer | Formlabs | Hardware Systems Integration Intern (Summer 2027) | Somerville, MA | 2026-11-12 | [apply](https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683) |
 | A | spring | Formlabs | Manufacturing Engineering Intern (Winter/Spring 2027) | Somerville, MA | 2026-11-12 | [apply](https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817) |
-| A | summer | Freeform | Electrical Engineering Intern (Summer 2027) | Los Angeles, CA, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4455471097) |
 | A | spring | GPD Group | Electrical Engineering Co-op: Power | Akron, OH, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4466102519) |
 | A | spring | GSK | Target Validation Co-op | Pennsylvania, USA | 2024-11-11 | [apply](https://simplify.jobs/jobs/click/7193134a-f74c-4501-bfea-e3f5a13c4fe1) |
 | A | summer | Genentech | Summer Intern / Co-op - AI Evaluation and Test Engineering | South San Francisco, CA, USA | 2026-12-17 | [apply](https://simplify.jobs/jobs/click/070638c2-f658-4c8c-a254-826094adb49d) |
@@ -149,14 +149,12 @@ _nothing new today_
 | A | summer | Honeywell | Embedded Engineer - Summer 2027 Intern (US Person Required) | United States | 2026-08-25 | [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/155561) |
 | A | spring | Honeywell | Spring 2027 Engineering Co-Op | United States | 2026-09-29 | [apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158959) |
 | A | summer | Hudson River Trading | Hardware Engineer Internship - Summer 2027 | New York, NY, United States | 2026-12-07 | [apply](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7899574) |
-| A | summer | IBM | Quantum Hardware Test Engineering Intern 2027 | Poughkeepsie, NY, USA | 2026-12-25 | [apply](https://www.linkedin.com/jobs/view/4471764764) |
+| A | summer | IBM | Control Electronics Engineer Intern 2027 | Poughkeepsie, NY, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4471226644) |
 | A | summer | IMC Trading | Hardware Engineer Intern (Summer 2027) | Chicago, IL | 2026-06-28 | [apply](https://job-boards.eu.greenhouse.io/imc/jobs/4823945101) |
 | A | summer | Ingredion | Reliability Engineering Co-op | Indianapolis, IN, USA | 2026-10-27 | [apply](https://simplify.jobs/jobs/click/6a98a773-329a-4c8c-864c-168b2e7a2f12) |
 | A | summer | Ingredion | Reliability Engineering Intern | Winston-Salem, NC, USA | 2026-10-08 | [apply](https://simplify.jobs/jobs/click/de869061-16df-49c0-a073-bf9f30307a3e) |
-| A | summer | KIDDE-DEUGRA Brandschutzsysteme GmbH | Summer 2027 RF Systems Engineer Intern - Onsite | Fort Wayne, IN, USA | 2026-12-24 | [apply](https://www.indeed.com/viewjob?jk=a5fbf3af090e04e1) |
-| A | summer | Kenworth Truck Co. | Summer 2027 -  Electrical Design Engineer Intern | Kirkland, WA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4481770386) |
+| A | summer | Lightmatter | Analog Engineering Intern - Summer 2027 | Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008) |
 | A | summer | Lightmatter | Analog Engineering Intern - Summer 2027 | Boston, MA; Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008) |
-| A | summer | Lightmatter | Analog Engineering Intern - Summer 2027 | Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008) |
 | A | summer | Lightmatter | Chip Architecture Intern – Summer 2027 | Boston, MA; Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008) |
 | A | summer | Lightmatter | Design Verification, Intern Summer 2027 | Mountain View, CA | 2026-11-24 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008) |
 | A | summer | Lightmatter | Design Verification, Intern Summer 2027 | Boston, MA | 2026-11-24 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008) |
@@ -166,7 +164,7 @@ _nothing new today_
 | A | summer | Lightmatter | Laser Development Intern – Summer 2027 | Mountain View, CA | 2026-12-09 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5506048008?gh_jid=5506048008) |
 | A | summer | Lightmatter | Optical Packaging Integration Internship – Summer 2027 | Mountain View, CA | 2026-11-16 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5478834008?gh_jid=5478834008) |
 | A | spring | Lightmatter | Package Layout Automation Internship - Summer 2027 | Mountain View, CA | 2026-11-11 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5473740008?gh_jid=5473740008) |
-| A | summer | Lightmatter | Package Layout Automation Internship - Summer 2027 | San Francisco, CA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4489048987) |
+| A | spring | Lightmatter | Package Layout Automation Internship - Summer 2027 | San Francisco, CA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4489048987) |
 | A | summer | Lightmatter | Packaging Thermal and Mechanical Analysis Internship - Summer 2027 | Mountain View, CA | 2026-11-11 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5473871008?gh_jid=5473871008) |
 | A | summer | Lightmatter | Physical Design, Intern (Summer 2027) | Boston, MA | 2026-11-13 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5481668008?gh_jid=5481668008) |
 | A | summer | Lightmatter | Supply Chain Internship - Summer 2027 | Mountain View, CA | 2026-12-23 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5475089008?gh_jid=5475089008) |
@@ -182,8 +180,8 @@ _nothing new today_
 | A | summer | Mach Industries | Summer 2027 Engineering Internship, Manufacturing | Huntington Beach, California, United States; Victorville, Ca | 2026-12-07 | [apply](https://job-boards.greenhouse.io/machindustries/jobs/4429928009) |
 | A | summer | Mach Industries | Summer 2027 Engineering Internship, Mechanical | Huntington Beach, California, United States; San Francisco,  | 2026-12-07 | [apply](https://job-boards.greenhouse.io/machindustries/jobs/4420611009) |
 | A | summer | Mach Industries | Summer 2027 Engineering Internship, Software/GNC | Huntington Beach, California, United States; San Francisco,  | 2026-12-07 | [apply](https://job-boards.greenhouse.io/machindustries/jobs/4420626009) |
+| A | summer | Marvell Technology | Hardware & Design Verification Intern, BS - Summer 2027 | Santa Clara, CA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4495710435) |
 | A | spring | Midmark | Firmware Engineering Co-op (Spring 2027) | Versailles, OH | 2026-06-22 | [apply](https://hcor.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4333) |
-| A | summer | Mission Critical Group | 2027 Summer Internship - Electrical Engineering | Belle Chasse, LA, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4497056629) |
 | A | summer | Muon Space | Electrical Engineering Intern (Summer 2027) | San Jose, CA | 2026-12-01 | [apply](https://job-boards.greenhouse.io/muonspace/jobs/5255112007) |
 | A | summer | Muon Space | Flight Software Engineering Intern (Summer 2027) | San Jose, CA | 2026-12-01 | [apply](https://job-boards.greenhouse.io/muonspace/jobs/5247725007) |
 | A | summer | Muon Space | Industrial Engineering Intern (Summer 2027) | San Jose, CA | 2026-12-01 | [apply](https://job-boards.greenhouse.io/muonspace/jobs/5256284007) |
@@ -199,8 +197,6 @@ _nothing new today_
 | A | summer | Nokia | NBL Opto-Electronic Integration Research Coop | United States | 2026-12-16 | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824) |
 | A | summer | Nokia | Opto-Electronic Subsystems Intern | United States | 2026-12-04 | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42179) |
 | A | summer | Nokia | Opto-Electronic Subsystems Intl. Co-op | United States | 2026-12-02 | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42146) |
-| A | summer | PACCAR Technical Center | Summer Internship 2027 - Control Systems Test Engineering | Mount Vernon, WA, USA | 2026-12-25 | [apply](https://www.linkedin.com/jobs/view/4498264031) |
-| A | summer | Parker Hannifin | Hardware Engineering Intern | Hauppauge, NY, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4506133365) |
 | A | spring | Pennsylvania State University | Electronic Systems and Hardware Co-op | Warminster Township, PA, USA | 2026-07-02 | [apply](https://simplify.jobs/jobs/click/8b147aea-c74c-428c-8253-1eb6b906d174) |
 | A | spring | Pennsylvania State University | Embedded Systems and Hardware Co-op | Warminster Township, PA, USA | 2026-06-20 | [apply](https://simplify.jobs/jobs/click/9b3a298c-8894-407e-bb7b-b72434713c39) |
 | A | summer | Peter Basso Associates | Electrical Engineer Co-op | Troy, MI, USA | 2026-09-18 | [apply](https://simplify.jobs/jobs/click/958b6433-4e9e-4d6b-9b81-edf1b82b8827) |
@@ -210,14 +206,12 @@ _nothing new today_
 | A | spring | QuEra | Internship – Data Management | Boston, MA, USA | 2026-12-03 | [apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008) |
 | A | summer | QuEra | Scientific Intern | Boston, MA, USA | 2026-12-03 | [apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5255320008) |
 | A | spring | Real Alloy | Electrical Engineer Intern/Co-op | Beachwood, OH, USA | 2026-11-05 | [apply](https://simplify.jobs/jobs/click/50e44cc5-709f-4a31-bcc9-c9ec3e559b93) |
-| A | spring | Rivian | UIUC Research Park Intern - FPGA Design | Champaign, IL, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4497287956) |
 | A | summer | Rocket Lab | Electrical Engineering Intern Summer 2027 | Pasadena, CA | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7998598003) |
 | A | summer | Rocket Lab | Electrical Engineering Intern Summer 2027 | Long Beach, CA | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990683003) |
 | A | spring | Rocket Lab | Ground Systems Engineering Intern Spring 2027 | Middle River, MD | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/8042094003) |
 | A | spring | Rocket Lab | Manufacturing Engineering Intern Spring 2027 | Middle River, MD | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7987020003) |
 | A | spring | Rocket Lab | Manufacturing Engineering Intern Spring 2027 | Long Beach, CA | 2026-12-23 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7984943003) |
 | A | spring | Rocket Lab | Quality Engineering Intern Spring 2027 | Long Beach, CA | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/8042031003) |
-| A | summer | Rocketdyne | Test Engineering Intern (Summer 2027) | Redmond, WA, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4503829869) |
 | A | spring | SK hynix memory solutions America Inc. | ECC Design Engineering Intern | San Jose, CA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4495435831) |
 | A | summer | SambaNova | AI Performance Engineer Intern  | Austin, Texas, United States; San Jose, California, United S | 2026-11-25 | [apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004) |
 | A | summer | Saronic | EHS Intern (Summer 2027) | Austin, TX | 2026-09-09 | [apply](https://jobs.ashbyhq.com/saronic/45058422-8f60-426d-af8a-a5567d68deb7) |
@@ -239,9 +233,7 @@ _nothing new today_
 | A | summer | Seagate | Semiconductor Equipment Engineering Summer Intern |  | 2026-12-15 | [apply](https://seagatecareers.com/job/Semiconductor-Equipment-Engineering-Summer-Intern/15705-en_US) |
 | A | summer | Seagate | Wafer Manufacturing Intern - Summer 2027 |  | 2026-10-28 | [apply](https://seagatecareers.com/job/Wafer-Manufacturing-Intern-Summer-2027/15463-en_US) |
 | A | summer | Second Order Effects | Electrical Engineering Intern (Summer 2027) | El Segundo, CA / Redmond, WA | 2026-07-19 | [apply](https://jobs.gem.com/soeffects/am9icG9zdDqLIuZagE8SU-HqhGf7TGYo) |
-| A | spring | SharkNinja | Spring 2027: Product Test Engineering Co-op (January through June) | Needham, MA, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4489939197) |
-| A | summer | SharkNinja | Summer 2027 Electrical Engineering Intern (May to August) | Needham, MA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4506173035) |
-| A | summer | SharkNinja France | SUMMER 2027 ELECTRICAL ENGINEERING INTERN (MAY TO AUGUST) | Needham, MA, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4503873069) |
+| A | summer | SharkNinja | Summer 2027 Electrical Engineering Intern (May to August) | Needham, MA, USA | 2026-12-24 | [apply](https://www.indeed.com/viewjob?jk=651c7fdaa715f994) |
 | A | summer | Skydio | Camera Systems Engineering Intern - Summer 2027 | San Mateo, California, United States | 2026-12-15 | [apply](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52) |
 | A | spring | Skydio | Hardware In Loop (HIL) Software Engineer Intern - Winter 2027 | San Mateo, California, United States | 2026-11-10 | [apply](https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded) |
 | A | summer | Skydio | Manufacturing Intern - Summer 2027 | Hayward, California, United States | 2026-10-26 | [apply](https://jobs.ashbyhq.com/skydio/8f4f62b0-a2ea-498d-b78f-6f661b724a3c) |
@@ -328,9 +320,8 @@ _nothing new today_
 | A | spring | SpaceX | Spring 2027 Silicon Engineering Internship/Co-op | Flexible - Any SpaceX Site | 2026-12-12 | [apply](https://boards.greenhouse.io/spacex/jobs/8636134002?gh_jid=8636134002) |
 | A | summer | SpaceX | Summer 2027 Silicon Engineering Internship/Co-op | Flexible - Any SpaceX Site | 2026-12-12 | [apply](https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002) |
 | A | summer | Stantec | Electrical Engineer Intern Co-op | Rochester, NY, USA; Albany, NY, USA; Binghamton, NY, USA | 2026-09-18 | [apply](https://simplify.jobs/jobs/click/2971dcaa-4000-40a8-b926-19e2258e2990) |
-| A | spring | StructaLink Group | Electrical Engineering Intern | Peachtree City, GA, USA | 2026-12-25 | [apply](https://www.linkedin.com/jobs/view/4504273081) |
 | A | spring | TTM Technologies | Product Engineer Co-op | North Jackson, Jackson Township, OH, USA | 2026-11-06 | [apply](https://simplify.jobs/jobs/click/019f20fc-a8b8-40ae-b65b-c5a92df30e80) |
-| A | spring | Teradyne | Test Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA) | North Reading, MA, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4495126510) |
+| A | summer | Teradyne | Mixed-Signal and Analog Circuit Design Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA) | Agoura Hills, CA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4496148140) |
 | A | spring | The Campbell's Company | Packaging Engineer Co-op | Camden, NJ, USA | 2026-09-15 | [apply](https://simplify.jobs/jobs/click/02ca0447-1b8e-4ca0-9b5f-a7a9284c63ea) |
 | A | summer | Vannevar Labs | MBA Intern Summer 2027 (Mission Lead - Clearance Required) | Remote | 2026-09-17 | [apply](https://job-boards.greenhouse.io/vannevarlabs/jobs/5240982007) |
 | A | summer | Varda Space | Aerodynamics & Analysis Engineering Internship - Summer 2027 | El Segundo, California, United States | 2026-12-16 | [apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010632003?gh_jid=8010632003) |
@@ -346,7 +337,6 @@ _nothing new today_
 | A | summer | Varda Space | Vehicle Integration & Test Internship - Summer 2027 | El Segundo, California, United States | 2026-12-21 | [apply](https://job-boards.greenhouse.io/vardaspace/jobs/8010170003?gh_jid=8010170003) |
 | A | summer | Verkada | Hardware Engineer Co-op | San Mateo, CA, USA | 2026-12-21 | [apply](https://simplify.jobs/jobs/click/19f3e5d5-4b4a-4bad-9abe-5e8ffef24256) |
 | A | summer | WD | Summer 2027 Intern - Hardware Engineering | San Jose, CA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4487838126) |
-| A | spring | WSP in the U.S. | Electrical Engineering (Substation) Intern - Spring 2027 | Fort Worth, TX, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4496762516) |
 | A | summer | Western Digital | Summer 2027 Intern - Hardware Engineering | San Jose, CA, United States | 2026-11-10 | [apply](https://jobs.smartrecruiters.com/WesternDigital/744000160975864) |
 | A | spring | Western Digital | Winter 2027 Intern/Co-op Development Engineer  | Rochester, MN, United States | 2026-09-28 | [apply](https://jobs.smartrecruiters.com/WesternDigital/744000152261929) |
 | A | summer | Zipline | Community Engagement Intern (Summer 2027) | Austin, Texas, USA; Dallas-Fort Worth, Texas, USA; Phoenix,  | 2026-12-17 | [apply](https://www.zipline.com/open-roles/7868195003?gh_jid=7868195003) |
@@ -365,8 +355,8 @@ _nothing new today_
 | A | summer | onsemi | Summer 2027 - Device and Layout Engineering Intern | Scottsdale, AZ, United States | 2026-12-15 | [apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291) |
 | A | summer | onsemi | Summer 2027 - Validation Engineering Intern | Nampa, ID, United States | 2026-11-09 | [apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506606) |
 | A | summer | sambanova | Physical Design Engineer Intern | San Jose, CA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4506396106) |
-| A | summer | sambanova | Physical Design Engineer Intern | Austin, TX, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4506390211) |
 | A | summer | sambanova | Post-Silicon Validation Engineer Intern | Austin, TX, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4506363668) |
+| A | summer | sambanova | Post-Silicon Validation Engineer Intern | San Jose, CA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4506371573) |
 | B | coop-unspecified | ABB | Electrical Engineering Co-op | Mebane, NC, USA | 2026-11-12 | [apply](https://simplify.jobs/jobs/click/ce22aafd-5c92-468b-babc-8735f7ed44d4) |
 | B | coop-unspecified | AMETEK | Electrical Engineering Co-op | Kent, OH, USA | 2026-12-15 | [apply](https://simplify.jobs/jobs/click/bca550ee-7f0a-4acd-b275-13249437fc00) |
 | B | coop-unspecified | ASML | Optical Engineer Co-op Intern | Wilton, CT, USA | 2026-12-18 | [apply](https://simplify.jobs/jobs/click/6be84a8a-5d92-4606-b670-4bb5e434f57d) |
@@ -381,6 +371,7 @@ _nothing new today_
 | B | coop-unspecified | Ameren | Power Emphasis Electrical Engineering Co-op | Missouri, USA; Illinois, USA | 2026-10-19 | [apply](https://simplify.jobs/jobs/click/46f71085-b4ad-486a-b20e-199aeaf2c13f) |
 | B | coop-unspecified | Analog Devices | Embedded Systems Co-op | Boston, MA | Oct 26 | [apply](https://go.vansh.nyc/Qg?s=z) |
 | B | coop-unspecified | Anduril | Fall 2027 Manufacturing Engineer Co-op | Ashville, Ohio, United States; Quincy, Massachusetts, United | 2026-12-22 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5280611007?gh_jid=5280611007) |
+| B | coop-unspecified | Applied Materials | 2027 Spring Process Engineer Co-op - Doctorate (Gloucester, MA) | Gloucester, MA, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4495408795) |
 | B | coop-unspecified | Applied Materials | Process Engineer Co-op | Gloucester, MA, USA | 2026-11-07 | [apply](https://simplify.jobs/jobs/click/13a9ac72-4c6b-435e-b752-c00c8a1e1a4d) |
 | B | coop-unspecified | Arconic | Electrical Engineer Co-op | Davenport, IA, USA | 2026-09-12 | [apply](https://simplify.jobs/jobs/click/15c41dc4-7618-4a49-97b6-8ffb9d5180f1) |
 | B | coop-unspecified | Astera Labs | Hardware Lab Engineer Intern Co-op | San Jose, CA, USA | 2026-11-16 | [apply](https://simplify.jobs/jobs/click/1748e528-227f-4607-81ef-3e2b89c74a28) |
@@ -394,6 +385,7 @@ _nothing new today_
 | B | coop-unspecified | Boston Dynamics | Platform Electrical Engineer Co-op | Waltham, MA, USA | 2026-12-07 | [apply](https://simplify.jobs/jobs/click/842f27c6-f5ed-4dc4-8776-42ff6e1f090c) |
 | B | coop-unspecified | Bracco | Firmware Engineer Co-op | Eden Prairie, MN, USA | 2026-09-15 | [apply](https://simplify.jobs/jobs/click/da78593a-9350-4be3-a985-4a7b0dfd74f6) |
 | B | coop-unspecified | Bristol Myers Squibb | Discovery Immunology Co-op: 3D Culture & Target Validation | Lawrence Township, NJ, USA | 2026-12-09 | [apply](https://simplify.jobs/jobs/click/f5a82fee-061a-479b-9c14-3cf915606d1e) |
+| B | coop-unspecified | CAE | Electrical Engineering Co-Op-EN | Arlington, TX, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4472631897) |
 | B | coop-unspecified | CAE | Electrical Engineering Co-op | Arlington, TX, USA | 2026-09-30 | [apply](https://simplify.jobs/jobs/click/77683a46-3905-4bb2-8804-a1a8b4ac003a) |
 | B | coop-unspecified | CDM Smith | Electrical Engineering Co-op | Boston, MA, USA | 2026-09-04 | [apply](https://simplify.jobs/jobs/click/fc2b9f0e-8223-40c5-a952-c280e0f3245c) |
 | B | coop-unspecified | CLAAS | Agricultural Machinery Test Technician Co-op | Omaha, NE, USA | 2026-12-21 | [apply](https://simplify.jobs/jobs/click/8aabd67c-3260-4b0d-8c8f-5eb9c14c9f70) |
@@ -404,9 +396,7 @@ _nothing new today_
 | B | coop-unspecified | Constellation Energy | Electrical Engineer Co-op | Eddystone, PA, USA | 2026-10-15 | [apply](https://simplify.jobs/jobs/click/a5195471-523a-435d-a3e9-c727771c98fe) |
 | B | coop-unspecified | Constellation Energy | Electrical Engineering Co-op | Kennett Square, PA, USA | 2026-10-15 | [apply](https://simplify.jobs/jobs/click/914e4aca-ec16-4f0b-bb2b-882d64364763) |
 | B | coop-unspecified | ControlTouch Systems | Controls Engineer Co-op | Louisville, KY, USA | 2026-05-21 | [apply](https://simplify.jobs/jobs/click/ebbda9e4-94fd-494b-97d1-722e96003a1d) |
-| B | coop-unspecified | Crane Currency | Process Engineer Intern or Co-Op | Alpharetta, GA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4497851653) |
-| B | coop-unspecified | Cummins Inc. | Product Engineering - Co-op Positions | Columbus, IN, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4504997107) |
-| B | coop-unspecified | Cummins Inc. | Product Systems Validation - Co-Op Positions | Columbus, IN, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4504987553) |
+| B | coop-unspecified | Cummins Inc. | Electronic Systems - Co-Op Positions | Columbus, IN, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4504990372) |
 | B | coop-unspecified | DGL Consulting Engineers | CAD Technician Co-op | Ohio, USA; Indiana, USA | 2026-08-03 | [apply](https://simplify.jobs/jobs/click/2c8457a5-c9c9-432d-9628-f655425e35b3) |
 | B | coop-unspecified | DMC Engineering | Electrical Engineer Co-op | Cincinnati, OH, USA | 2026-12-17 | [apply](https://simplify.jobs/jobs/click/6b2c0019-cc27-448e-a36e-5d4cc229a9be) |
 | B | coop-unspecified | Dana | Process Engineer Intern Co-op | Fort Wayne, IN, USA | 2026-12-17 | [apply](https://simplify.jobs/jobs/click/6a5cde80-1a2e-4988-ae19-9436973e1a01) |
@@ -429,12 +419,12 @@ _nothing new today_
 | B | coop-unspecified | Globus Medical | Electrical Engineering Co-op | Methuen, MA, USA | 2026-12-02 | [apply](https://simplify.jobs/jobs/click/fb12822a-20d7-4fde-8c10-389c8a352ce6) |
 | B | coop-unspecified | Gorbel | Electrical Engineering Co-op | Victor, NY, USA | 2026-09-21 | [apply](https://simplify.jobs/jobs/click/3a00bf93-9628-4dbf-baa2-19da862e2949) |
 | B | coop-unspecified | Green Bay Packaging | Process Engineer Intern Co-op | Fort Atkinson, WI, USA; Richfield, WI, USA; Franksville, Cal | 2026-11-20 | [apply](https://simplify.jobs/jobs/click/5998ca19-f66f-47a8-a6c7-a36443120c03) |
-| B | coop-unspecified | Greenheck Group | Controls Engineer Co-op | Schofield, WI, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4495430303) |
 | B | coop-unspecified | Hargrove | Electrical & Instrumentation Co-op | Mobile, AL, USA | 2026-11-05 | [apply](https://simplify.jobs/jobs/click/45ff78f7-3c7a-4ee2-a266-2ea65e0b0e67) |
 | B | coop-unspecified | Hargrove | Electrical & Instrumentation Engineering Co-op | Philadelphia, PA, USA | 2026-12-21 | [apply](https://simplify.jobs/jobs/click/fd1d55bb-3159-4905-aa66-45b3a31efc50) |
 | B | coop-unspecified | Hargrove | Electrical Engineering Co-op | New Johnsonville, TN, USA | 2026-11-12 | [apply](https://simplify.jobs/jobs/click/2d3caa76-12c1-4d85-89f6-dd5f63b14e0b) |
 | B | coop-unspecified | Hendrickson | Electrical Engineering Co-op | North Canton, OH, USA | 2026-12-25 | [apply](https://simplify.jobs/jobs/click/7fd2eebb-bb65-4e0c-acdd-105a28532cbc) |
-| B | coop-unspecified | Hendrickson | Product Engineering Co-op | Canton, OH, USA | 2026-12-25 | [apply](https://simplify.jobs/jobs/click/26629b01-e356-4e5f-9bac-7c98793d6bc3) |
+| B | coop-unspecified | Hendrickson | Product Engineering Co-op | Ohio, USA | 2026-12-25 | [apply](https://simplify.jobs/jobs/click/3e446789-2de0-4774-968f-c3f384d9a820) |
+| B | coop-unspecified | Hendrickson | Product Engineering Co-op | Canton, OH, USA | 2026-12-25 | [apply](https://simplify.jobs/jobs/click/04ef5ab7-17b1-4235-a501-da91b1061583) |
 | B | coop-unspecified | Hershey | Electrical Controls Co-op | Hershey, PA, USA | 2026-10-02 | [apply](https://simplify.jobs/jobs/click/186b4619-69c3-47a5-8bd8-5a26e8ef33a1) |
 | B | coop-unspecified | Hitachi Energy | Controls Engineer Intern Co-op | Holland, MI, USA | 2026-10-05 | [apply](https://simplify.jobs/jobs/click/2ceceac3-6a21-4982-a3d6-c80e8509652c) |
 | B | coop-unspecified | Hitachi Energy | Controls Engineer Intern Co-op | Auburn Hills, MI, USA | 2026-10-05 | [apply](https://simplify.jobs/jobs/click/c7741209-39e1-4a51-8870-947e10bc3baa) |
@@ -478,7 +468,7 @@ _nothing new today_
 | B | coop-unspecified | Nokia | Photonics and Optics International Co-Op | United States | 2026-12-16 | [apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42888) |
 | B | coop-unspecified | Nokia | Photonics and Optics International Co-op | New Providence, NJ, USA | 2026-12-16 | [apply](https://simplify.jobs/jobs/click/3e3ca99d-4650-415f-b62c-f0ee1df296f7) |
 | B | coop-unspecified | Nokia | RFIC Research Co-op | New Providence, NJ, USA | 2026-12-16 | [apply](https://simplify.jobs/jobs/click/9c1f761c-45a4-4f49-9e06-16869046fa62) |
-| B | coop-unspecified | Nowadays | Product Engineer Co-op | San Francisco, CA, USA | 2026-12-23 | [apply](https://simplify.jobs/jobs/click/e679ba09-13c0-4f48-846f-6f96bfa4b872) |
+| B | coop-unspecified | Nowadays | Product Engineering Co-op | San Francisco, CA, USA | 2026-12-23 | [apply](https://simplify.jobs/jobs/click/e679ba09-13c0-4f48-846f-6f96bfa4b872) |
 | B | coop-unspecified | PM Group | Electrical Engineer Co-op | Conshohocken, PA, USA | 2026-10-23 | [apply](https://simplify.jobs/jobs/click/06141d5d-3709-4f2e-8978-c3d8baf21918) |
 | B | coop-unspecified | Parsons | Electrical Engineering Co-op Trainee | Abha Saudi Arabia | 2026-12-24 | [apply](https://simplify.jobs/jobs/click/835ea994-d716-49da-a680-d0ecbbd514c9) |
 | B | coop-unspecified | Parsons | Electrical Engineering Co-op Trainee | Riyadh Saudi Arabia | 2026-12-22 | [apply](https://simplify.jobs/jobs/click/9c25bf8a-343c-48ad-b43b-e8278ff2142e) |
@@ -506,9 +496,11 @@ _nothing new today_
 | B | coop-unspecified | Salas O'Brien | Instrumentation and Controls Co-op | Cincinnati, OH, USA | 2026-11-20 | [apply](https://simplify.jobs/jobs/click/1422af82-12d4-4f1d-9c29-6e4668a5f96a) |
 | B | coop-unspecified | Schneider Electric | Power Electronics Co-op | Andover, MA, USA | 2026-11-12 | [apply](https://simplify.jobs/jobs/click/afb64b08-799c-40a3-813c-b970349d2d11) |
 | B | coop-unspecified | Sehlhorst Equipment Services | Layout Engineer Co-op | Cleves, OH, USA | 2026-12-04 | [apply](https://simplify.jobs/jobs/click/0ed4f8d6-4e17-4adf-9c21-d6fac4259ed4) |
+| B | coop-unspecified | SetPoint Medical | Electrical Engineer Intern/Co-op | Valencia, Santa Clarita, CA, USA | 2026-12-19 | [apply](https://simplify.jobs/jobs/click/ae164eef-6d7f-45ac-add2-2ec2dd6d8d05) |
 | B | coop-unspecified | SharkNinja | Product Test Engineering Co-op | Needham, MA, USA | 2026-11-10 | [apply](https://simplify.jobs/jobs/click/4c145819-bb1c-4c66-835e-7b64fa52594a) |
 | B | coop-unspecified | SharkNinja | Software Development Test Engineering Co-op | Needham, MA | Nov 23 | [apply](https://go.vansh.nyc/1HH?s=y) |
 | B | coop-unspecified | Shield | 2027 June Co-op - Electrical Engineering, Hardware Test - 6382 | Seattle, WA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4498108369) |
+| B | coop-unspecified | Shield | Electrical Engineering - 2027 January Co-Op | San Diego, CA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4490788973) |
 | B | coop-unspecified | Shield | Software Engineer Co-op, Hardware Test | Seattle, WA | Dec 15 | [apply](https://go.vansh.nyc/21D?s=y) |
 | B | coop-unspecified | Shield AI | Electrical Engineer Co-op | Seattle, WA, USA | 2026-12-02 | [apply](https://simplify.jobs/jobs/click/bcd8fe66-ebf3-4099-a4fa-ffc9ac59f4ea) |
 | B | coop-unspecified | Shield AI | Electrical Engineering Co-op | Dallas, TX, USA | 2026-11-09 | [apply](https://simplify.jobs/jobs/click/1957eb78-5ff5-4d8b-bd0f-24f0d05a9ad6) |
@@ -536,6 +528,7 @@ _nothing new today_
 | B | coop-unspecified | Skyworks | Radio Frequency Electromagnetic Design Co-op | Irvine, CA, USA | 2026-09-03 | [apply](https://simplify.jobs/jobs/click/b5ed8dd7-cd55-4392-97e9-834adfa0e43e) |
 | B | coop-unspecified | Skyworks | Reliability Lab Co-op |  | 2026-09-21 | [apply](https://simplify.jobs/jobs/click/fd183c02-c355-4d42-83af-62d93cf48495) |
 | B | coop-unspecified | Skyworks | Test Engineering Co-op |  | 2026-12-07 | [apply](https://simplify.jobs/jobs/click/22216e16-bdfb-41a8-aee7-bda093558724) |
+| B | coop-unspecified | Sortation Labs | Controls Engineer Co-op | Louisville, KY, USA | 2026-02-13 | [apply](https://simplify.jobs/jobs/click/42692e6f-c357-4f3b-afce-3364ab6d0154) |
 | B | coop-unspecified | Southern States, LLC | Electrical Engineering Intern Co-op | Hampton, GA, USA | 2026-11-16 | [apply](https://simplify.jobs/jobs/click/e61a13dc-c8c0-48f8-8e28-91afe63983a1) |
 | B | coop-unspecified | Specter Aerospace | Electrical Engineering Co-op | Boston, MA, USA | 2026-08-13 | [apply](https://simplify.jobs/jobs/click/c2a98bdc-8bce-4c3d-b3fe-5e8241c59c21) |
 | B | coop-unspecified | Specter Aerospace | Propulsion Test Engineer Co-op | Peabody, MA, USA | 2026-08-13 | [apply](https://simplify.jobs/jobs/click/8d25fd92-9935-464c-99be-f6ed2cdcf910) |
@@ -578,9 +571,8 @@ _nothing new today_
 | C | unspecified | Ambarella | Verification Engineer Intern | US Headquarters | Posted 30+ Days Ago | [apply](https://ambarella.wd108.myworkdayjobs.com/Ambarella/job/US-Headquarters/Verification-Engineer-Intern_JR100364) |
 | C | unspecified | Ambiq | Physical Design Intern | Austin, TX | Dec 08 | [apply](https://go.vansh.nyc/1Vv?s=y) |
 | C | unspecified | American Electric Power | Electrical Designer Intern | Tulsa, OK, USA | 2026-09-17 | [apply](https://simplify.jobs/jobs/click/da7c7d2b-bced-4608-a3d5-26a4e2609c29) |
-| C | unspecified | Analog Devices | AI and Agentic Engineering Intern (PhD) | Boston, MA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4503883515) |
-| C | unspecified | Analog Devices | AI and Agentic Engineering Intern (PhD) | San Jose, CA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4503884511) |
 | C | unspecified | Analog Devices | Analog Design Engineer Intern | San Jose, CA, USA; Wilmington, MA, USA; Durham, NC, USA | 2026-08-21 | [apply](https://simplify.jobs/jobs/click/7b4326db-4150-48f3-a6af-a5492b8a0b2a) |
+| C | unspecified | Analog Devices | Analog Design Engineer Intern | Chandler, AZ, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4503878832) |
 | C | unspecified | Analog Devices | Design Verification Engineering Intern | Chandler, AZ, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4503539182) |
 | C | unspecified | Analog Devices | Digital Design Engineer Intern | Austin, TX | Nov 17 | [apply](https://go.vansh.nyc/1LT?s=y) |
 | C | unspecified | Analog Devices | Test Engineering Intern | Wilmington, MA, USA; Durham, NC, USA | 2026-09-16 | [apply](https://simplify.jobs/jobs/click/83127520-9aed-4eb4-a7c5-63d711f65e1f) |
@@ -591,7 +583,6 @@ _nothing new today_
 | C | unspecified | Apple | Hardware Engineering Intern | United States | May 21 | [apply](https://go.vansh.nyc/1tl?s=y) |
 | C | unspecified | Apple | Hardware Technologies Engineering Intern | United States | May 21 | [apply](https://go.vansh.nyc/1tk?s=y) |
 | C | unspecified | Apple | Hardware Undergrad Engineering Internship | hardware intern (undergrad) | rolling | [apply](https://jobs.apple.com/en-us/details/200663981-3810/hardware-undergrad-engineering-internships) |
-| C | unspecified | Applied Materials | 2027 Summer Electrical Engineer Intern- Master's (Santa Clara, CA) | Santa Clara, CA, USA | 2026-12-25 | [apply](https://www.linkedin.com/jobs/view/4486272051) |
 | C | unspecified | Applied Visions & Software Design Solutions | Embedded Systems Engineering Intern | Pittsburgh, PA | Dec 17 | [apply](https://go.vansh.nyc/25U?s=y) |
 | C | unspecified | Arista Networks | Hardware Engineering Intern | Nashua, NH | Sep 24 | [apply](https://go.vansh.nyc/1tu?s=y) |
 | C | unspecified | Arista Networks | Hardware Engineering Intern | Nashua, NH, USA | 2026-09-24 | [apply](https://simplify.jobs/jobs/click/22abac0f-72db-4d52-9db2-7c66356d9182) |
@@ -620,10 +611,10 @@ _nothing new today_
 | C | unspecified | Blueprint AI (Mental Health) | Product Engineering Intern | RemoteUnited States | Nov 23 | [apply](https://go.vansh.nyc/20y?s=y) |
 | C | unspecified | Booz Allen Hamilton | Electronic Warfare FPGA Engineer Intern | Beavercreek, OH | Sep 02 | [apply](https://go.vansh.nyc/M1?s=z) |
 | C | unspecified | Booz Allen Hamilton | Hardware Test Engineer Intern | Rome, NY | Dec 22 | [apply](https://go.vansh.nyc/29C?s=y) |
-| C | unspecified | BorgWarner | Advanced Inverter Electrical Engineering Intern | Kokomo, IN, USA | 2026-12-25 | [apply](https://www.linkedin.com/jobs/view/4481157884) |
 | C | unspecified | Bosch Home Comfort | Plastics Process Engineer Intern | Albion, IN, USA | 2026-09-03 | [apply](https://simplify.jobs/jobs/click/e3a21677-3000-4abb-b4f5-4ddfa0eb70b1) |
 | C | unspecified | Bosch Home Comfort | Test Engineer Intern | Vernon Hills, IL, USA | 2026-09-08 | [apply](https://simplify.jobs/jobs/click/a8a9105e-8ef6-4e5d-856d-8fdb4109f805) |
 | C | unspecified | Brookhaven Lab | Student Assistant Intern, High-Frequency ASIC Design | Upton, NY | Dec 17 | [apply](https://go.vansh.nyc/251?s=z) |
+| C | unspecified | ByteDance | ASIC Design Engineer Intern (Video Silicon IP) - 2027 Summer | San Jose, CA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4490503238) |
 | C | unspecified | ByteDance | ASIC Design Engineer Intern, Video Silicon IP | San Jose, CA | Nov 01 | [apply](https://go.vansh.nyc/14u?s=y) |
 | C | unspecified | CF Industries | Instrumentation and Electrical Engineer Intern | Claremore, OK, USA | 2026-07-04 | [apply](https://simplify.jobs/jobs/click/d6f0d000-c4a1-4f4e-acf1-35decca625ec) |
 | C | unspecified | Cadence | CST Application Engineer Intern, Silicon | San Jose, CA | Oct 26 | [apply](https://go.vansh.nyc/Sz?s=y) |
@@ -633,6 +624,7 @@ _nothing new today_
 | C | unspecified | CannonDesign | Electrical Intern | Buffalo, NY, USA | 2026-09-29 | [apply](https://simplify.jobs/jobs/click/c316f82d-7979-45a1-9adc-2e74bbd7c41b) |
 | C | unspecified | CannonDesign | Electrical Intern | Chicago, IL, USA | 2026-09-29 | [apply](https://simplify.jobs/jobs/click/c3cff8bf-39b8-4c41-973c-0690998136dc) |
 | C | unspecified | Cantor Fitzgerald | FPGA Technology Intern | New York, NY | Dec 03 | [apply](https://go.vansh.nyc/1YL?s=y) |
+| C | unspecified | Coherent Corp. | Electrical Engineer Intern | Fremont, CA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4496140745) |
 | C | unspecified | Corsair | Test Automation Engineer Intern | Milpitas, CA | Dec 17 | [apply](https://go.vansh.nyc/24w?s=y) |
 | C | unspecified | DPR Family of Companies | Electrical Design Intern | California, USA; Austin, TX, USA; Baltimore, MD, USA | 2026-09-08 | [apply](https://simplify.jobs/jobs/click/929d9fe2-8779-4f5c-9431-027d390afb91) |
 | C | unspecified | DRW | FPGA Intern | Chicago, IL | Jul 31 | [apply](https://go.vansh.nyc/5n?s=y) |
@@ -662,7 +654,6 @@ _nothing new today_
 | C | unspecified | General Dynamics Mission Systems | Ontology Data Analysis and Validation Intern | Chantilly, VAPittsfield, MAScottsdale, AZ | Nov 09 | [apply](https://go.vansh.nyc/1pQ?s=y) |
 | C | unspecified | General Motors | AI & Hardware Analytics Intern | Milford, MIWarren, MI | Oct 04 | [apply](https://go.vansh.nyc/EF?s=y) |
 | C | unspecified | General Motors | Software Verification Engineer Intern, AV/AI Platform | Warren, MI | Nov 24 | [apply](https://go.vansh.nyc/1Ir?s=y) |
-| C | unspecified | Georgia-Pacific LLC | Electrical Engineer Intern | Zachary, LA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4489660881) |
 | C | unspecified | GlobalFoundries | Design Verification Engineer Intern | Richardson, TX | Nov 01 | [apply](https://go.vansh.nyc/1ba?s=y) |
 | C | unspecified | GlobalFoundries | Foundation IP Design Verification Intern | Santa Clara, CA | Oct 15 | [apply](https://go.vansh.nyc/CM?s=y) |
 | C | unspecified | Graco | Electrical Engineer Intern | Dexter, MI, USA | 2026-09-15 | [apply](https://simplify.jobs/jobs/click/e040bce8-cb7a-4395-ae5a-4bd67a686445) |
@@ -687,9 +678,7 @@ _nothing new today_
 | C | unspecified | Honeywell Aerospace | Embedded Engineering Intern | United States | Aug 27 | [apply](https://go.vansh.nyc/1ws?s=y) |
 | C | unspecified | Honeywell Aerospace | Semiconductor Engineer Intern | United States | Nov 19 | [apply](https://go.vansh.nyc/1E3?s=y) |
 | C | unspecified | Hudson River Trading | FPGA Verification and Developer Intern | New York, NY | Oct 01 | [apply](https://go.vansh.nyc/QI?s=y) |
-| C | unspecified | Humanscale | Electrical Design Engineering Intern | New York, NY, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4497445491) |
 | C | unspecified | IBM | Hardware and Systems Developer Intern 2027 -Austin, TX | Austin, TX, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4503837058) |
-| C | unspecified | IBM | Quantum Hardware EDA & Circuit Design Intern - 2027 | Yorktown Heights, NY, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4461412068) |
 | C | unspecified | Impulse Space | General Application – Engineering (Full-Time + Internships) | San Francisco | 2025-05-02 | [apply](https://jobs.ashbyhq.com/impulse/0b03563e-e0b8-4774-b3da-5a072170614f) |
 | C | unspecified | Indie | Design Verification Engineer Intern | Aliso Viejo, CA | Oct 14 | [apply](https://go.vansh.nyc/1td?s=y) |
 | C | unspecified | Integration Innovation (i3) | Embedded Systems Reverse Engineer Intern | Washington, DC | Nov 16 | [apply](https://go.vansh.nyc/1AB?s=y) |
@@ -717,14 +706,13 @@ _nothing new today_
 | C | unspecified | Keysight Technologies | Semiconductor Systems Automation Intern | Santa Rosa, CA, USA | 2026-09-23 | [apply](https://simplify.jobs/jobs/click/0b1fe42d-8ea6-4c68-bbf7-5ba32bf4a030) |
 | C | unspecified | Keysight Technologies | Software Verification Engineering Intern | Santa Rosa, CA | Dec 15 | [apply](https://go.vansh.nyc/21G?s=y) |
 | C | unspecified | Kodiak | Hardware Internships - General Application | Mountain View, CA | 2026-12-21 | [apply](https://job-boards.greenhouse.io/kodiak/jobs/4562504009) |
-| C | unspecified | L3Harris Technologies | Electrical Engineer Intern | Clifton, NJ, USA | 2026-12-25 | [apply](https://www.linkedin.com/jobs/view/4474193134) |
 | C | unspecified | Lanteris Space | Electrical Hardware Engineering Intern, Digital | San Jose, CA | Dec 16 | [apply](https://go.vansh.nyc/24T?s=y) |
 | C | unspecified | Legrand | Firmware Engineering Intern | Reno, NV | Nov 04 | [apply](https://go.vansh.nyc/1iV?s=y) |
-| C | unspecified | Lenovo | Server Hardware Development Intern | Morrisville, NC, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4505205056) |
 | C | unspecified | Lockheed Martin | FPGA Engineer Intern, Security Focus | Owego, NY | Nov 25 | [apply](https://go.vansh.nyc/1Ke?s=y) |
 | C | unspecified | Lucid Motors | Infotainment SW Validation Automation Intern | Newark, CA | Nov 19 | [apply](https://go.vansh.nyc/1E2?s=y) |
 | C | unspecified | Lucid Motors | OTA Test and Validation Automation Intern | Newark, CA | Nov 19 | [apply](https://go.vansh.nyc/1DJ?s=y) |
 | C | unspecified | MACOM | Linear Photonics Software Engineering Intern | Hamilton Township, NJ | Dec 21 | [apply](https://go.vansh.nyc/28r?s=y) |
+| C | unspecified | MIT Lincoln Laboratory | Research Program Intern, Homeland Sensors and Analytics | Lexington, MA | Dec 26 | [apply](https://go.vansh.nyc/2ae?s=y) |
 | C | unspecified | MITRE | Embedded Security Intern, Electronics Prototype | Bedford, MA | Nov 21 | [apply](https://go.vansh.nyc/1GA?s=y) |
 | C | unspecified | Marvell | Advanced Packaging & Physical Integration Intern | Austin, TX, USA; Irvine, CA, USA; Santa Clara, CA, USA | 2026-09-10 | [apply](https://simplify.jobs/jobs/click/c19ad514-a4fd-4e47-a2ae-ab57347804ad) |
 | C | unspecified | Marvell | Analog, Mixed Signal & Circuit Design Intern | Irvine, CA, USA; Santa Clara, CA, USA; Westlake Village, CA, | 2026-09-04 | [apply](https://simplify.jobs/jobs/click/ce92705c-8ef8-41b9-b977-84b925ad7137) |
@@ -745,12 +733,15 @@ _nothing new today_
 | C | unspecified | Micron Technology | Design Engineer Intern | Richardson, TX, USA | 2026-09-21 | [apply](https://simplify.jobs/jobs/click/5ab50af0-6624-45da-94e7-9d8f26ad8a17) |
 | C | unspecified | Micron Technology | Electrical Engineer Intern | Boise, ID, USA | 2026-09-01 | [apply](https://simplify.jobs/jobs/click/1332c5af-a188-4adc-b53a-332d33165496) |
 | C | unspecified | Micron Technology | HBM Memory Design Engineer Intern | Richardson, TX | Oct 03 | [apply](https://go.vansh.nyc/Ev?s=y) |
-| C | unspecified | Micron Technology | INTERN - ATE PROCESS ENGINEER ID1 | Boise, ID, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4496913450) |
+| C | unspecified | Micron Technology | INTERN - ATE PROCESS ENGINEER ID1 | Boise, ID, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4496917281) |
 | C | unspecified | Micron Technology | Intern - AI Hardware and Memory Systems | Folsom, CA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4504983947) |
+| C | unspecified | Micron Technology | Intern - DRAM and Emerging Memory Test Development Engineer | Boise, ID, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4504987766) |
+| C | unspecified | Micron Technology | Intern - Design Engineer, HBM | Richardson, TX, USA | 2026-12-25 | [apply](https://www.linkedin.com/jobs/view/4480464449) |
 | C | unspecified | Micron Technology | Intern - ID1 ATE PH PROCESS | Boise, ID, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4496904870) |
 | C | unspecified | Micron Technology | Process Engineer Intern | Boise, ID, USA | 2026-09-23 | [apply](https://simplify.jobs/jobs/click/4d195743-341d-4a80-b38f-12a24eb12dc7) |
 | C | unspecified | Micron Technology | SSD Firmware Intern, CICD | Longmont, CO | Nov 02 | [apply](https://go.vansh.nyc/1d7?s=y) |
 | C | unspecified | Micron Technology | SSD Hardware Engineering Intern | Longmont, CO | Nov 16 | [apply](https://go.vansh.nyc/1QH?s=y) |
+| C | unspecified | Microsoft | Research Intern - AI-Assisted Hardware Design and Security | Redmond, WA, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4497664815) |
 | C | unspecified | Microsoft | Research Intern - Crypto Agility for Hardware Root of Trust | Redmond, WA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4497666484) |
 | C | unspecified | Microsoft | Research Intern, Firmware Security | Redmond, WA | Nov 17 | [apply](https://go.vansh.nyc/1BR?s=y) |
 | C | unspecified | Mill | Hardware Systems Engineering Intern | San Bruno, CA, USA | 2026-09-14 | [apply](https://simplify.jobs/jobs/click/5022b65e-70e5-4903-bc07-7f927be663f2) |
@@ -760,6 +751,8 @@ _nothing new today_
 | C | unspecified | Motorola | SOC Analyst Intern | San Antonio, TX | Dec 01 | [apply](https://go.vansh.nyc/1Oc?s=y) |
 | C | unspecified | Murata | Test Engineering Software Development Intern | United States | Dec 15 | [apply](https://go.vansh.nyc/28o?s=y) |
 | C | unspecified | NVIDIA | Deep Learning Computer Architecture Intern | Santa Clara, CA | Oct 18 | [apply](https://go.vansh.nyc/Rn?s=y) |
+| C | unspecified | NVIDIA | NVIDIA 2027 Internships: Digital Circuit Design | Santa Clara, CA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4455483200) |
+| C | unspecified | NVIDIA | NVIDIA 2027 Internships: Hardware Engineering | Santa Clara, CA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4455482190) |
 | C | unspecified | NXP | HW/SW System and Application Engineer Intern | Chandler, AZ | Nov 02 | [apply](https://go.vansh.nyc/19K?s=y) |
 | C | unspecified | National Laboratory of the Rockies | Post Undergraduate Electrical Engineering Intern | Boulder, CO, USA | 2026-09-15 | [apply](https://simplify.jobs/jobs/click/3f81238f-1c11-4457-85c0-e7056c728e07) |
 | C | unspecified | Navitas Semiconductor | Manager - Student Life & Wellbeing  | Sri Jayawardenepura Kotte, WP, Sri Lanka | 2026-10-13 | [apply](https://jobs.smartrecruiters.com/navitas/6000000001482881) |
@@ -806,7 +799,7 @@ _nothing new today_
 | C | unspecified | Rockwell Automation | Hardware Development Engineer Intern | Mayfield Heights, OH | Oct 19 | [apply](https://go.vansh.nyc/d1?s=y) |
 | C | unspecified | RosaicLabs | CPU Design Verification Engineer Intern | Austin, TXSanta Clara, CA | Oct 28 | [apply](https://go.vansh.nyc/Xn?s=y) |
 | C | unspecified | SK Hynix Memory Solution | SSD Firmware Development Engineer Intern | San Jose, CA | Aug 30 | [apply](https://go.vansh.nyc/OS?s=z) |
-| C | unspecified | STMicroelectronics | Preamp Validation Engineer Intern | Santa Clara, CA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4473577246) |
+| C | unspecified | STMicroelectronics | Preamp Validation Engineer Intern | Santa Clara, CA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4473578169) |
 | C | unspecified | SambaNova | DFT Engineer Intern | Austin, TXSan Jose, CA | Nov 25 | [apply](https://go.vansh.nyc/1JL?s=y) |
 | C | unspecified | SambaNova | Physical Design Engineer Intern | Austin, TXSan Jose, CA | Nov 25 | [apply](https://go.vansh.nyc/1JK?s=y) |
 | C | unspecified | SambaNova | Post-Silicon Validation Engineer Intern | Austin, TXSan Jose, CA | Nov 25 | [apply](https://go.vansh.nyc/1JJ?s=y) |
@@ -878,7 +871,6 @@ _nothing new today_
 | C | unspecified | Skyworks | Test Engineering Intern | Richardson, USA     | 2026-11-04 | [apply](https://careers.skyworksinc.com/job/Test-Engineering-Intern/79036-en_US) |
 | C | unspecified | Skyworks | Test Engineering Intern | Greensboro, USA     | 2026-10-27 | [apply](https://careers.skyworksinc.com/job/Test-Engineering-Intern/78712-en_US) |
 | C | unspecified | Skyworks | Validation Automation Intern | Hillsboro, OR, USA     | 2026-12-09 | [apply](https://careers.skyworksinc.com/job/Validation-Automation-Intern/79237-en_US) |
-| C | unspecified | Sterling Bridge | Electrical Engineering Intern | Chelmsford, MA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4504296451) |
 | C | unspecified | Synopsys | GPU-Accelerated Design Analysis & Verification Intern | Sunnyvale, CA | Dec 11 | [apply](https://go.vansh.nyc/1YF?s=y) |
 | C | unspecified | Synopsys | Hardware-Assisted Verification & Agentic AI Intern | Sunnyvale, CA | Dec 10 | [apply](https://go.vansh.nyc/1Xw?s=y) |
 | C | unspecified | TASI Measurement | Embedded Engineer Intern | Kent, WA | Nov 20 | [apply](https://go.vansh.nyc/1Fr?s=y) |
@@ -912,7 +904,6 @@ _nothing new today_
 | C | unspecified | Thermo Fisher Scientific | Intern - Operations Engineering – Hardware & Software | Brno, Czechia | 2026-12-14 | [apply](https://jobs.thermofisher.com/global/en/job/R-01373995/intern-operations-engineering-hardware-software) |
 | C | unspecified | Thermo Fisher Scientific | Intern – Electronics Design | Brno, Czechia | 2026-11-18 | [apply](https://jobs.thermofisher.com/global/en/job/R-01374036/intern-electronics-design) |
 | C | unspecified | Thermo Fisher Scientific | Intern – Verification & Validation - Mass Spectrometer | Brno, Czechia | 2026-11-25 | [apply](https://jobs.thermofisher.com/global/en/job/R-01374022/intern-verification-validation-mass-spectrometer) |
-| C | unspecified | TikTok | Research Engineer - Intern (Video and Edge, Multimedia Lab) - 2027 Start (PhD) - Intern (Video and Edge, Multimedia Lab) - 2027 Start (PhD) | San Diego, CA, USA | 2026-12-23 | [apply](https://www.linkedin.com/jobs/view/4504916025) |
 | C | unspecified | Toshiba America Electronic Components | Firmware Engineer Intern | San Jose, CA | Nov 23 | [apply](https://go.vansh.nyc/1Kk?s=y) |
 | C | unspecified | Trace Labs | Robotics Engineer Intern, Hardware & Software | New York, NY | Oct 22 | [apply](https://go.vansh.nyc/hp?s=y) |
 | C | unspecified | Trimble | Firmware Engineering Intern | Dayton, OH | Nov 30 | [apply](https://go.vansh.nyc/1Mn?s=y) |
@@ -933,5 +924,5 @@ _nothing new today_
 | C | unspecified | fab2 | Rust Software Engineering Intern, Chip Design Tools | Austin, TXSan Francisco, CA | Sep 05 | [apply](https://go.vansh.nyc/1lo?s=y) |
 | C | unspecified | i3 | Embedded Systems Reverse Engineer Intern | Washington, DC | Nov 16 | [apply](https://go.vansh.nyc/1Af?s=y) |
 | C | unspecified | onsemi | Validation Engineer Intern | Nampa, ID | Sep 25 | [apply](https://go.vansh.nyc/1nW?s=y) |
-| C | unspecified | sambanova | Post-Silicon Validation Engineer Intern | San Jose, CA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4506371573) |
+| C | unspecified | sambanova | Physical Design Engineer Intern | Austin, TX, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4506390211) |
 | C | unspecified | stealth-startup-community | Embedded Firmware and Controls Engineer Intern | Austin, TX | Oct 26 | [apply](https://go.vansh.nyc/X4?s=y) |

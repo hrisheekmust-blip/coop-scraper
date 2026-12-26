@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Summer 2027 RF Systems Engineer Intern - Onsite",
-"company": "KIDDE-DEUGRA Brandschutzsysteme GmbH",
+"title": "Summer 2027 Electrical Engineering Intern (May to August)",
+"company": "SharkNinja",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -32944,7 +32944,7 @@
 },
 "https://simplify.jobs/jobs/click/e679ba09-13c0-4f48-846f-6f96bfa4b872": {
 "first_seen": "2026-12-25",
-"title": "Product Engineer Co-op",
+"title": "Product Engineering Co-op",
 "company": "Nowadays",
 "desc": ""
 },
@@ -33042,6 +33042,42 @@
 "first_seen": "2026-12-26",
 "title": "Physical Design Engineer Intern",
 "company": "sambanova",
+"desc": ""
+},
+"https://go.vansh.nyc/2ae": {
+"first_seen": "2026-12-26",
+"title": "Research Program Intern, Homeland Sensors and Analytics",
+"company": "MIT Lincoln Laboratory",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/42692e6f-c357-4f3b-afce-3364ab6d0154": {
+"first_seen": "2026-12-26",
+"title": "Controls Engineer Co-op",
+"company": "Sortation Labs",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/ae164eef-6d7f-45ac-add2-2ec2dd6d8d05": {
+"first_seen": "2026-12-26",
+"title": "Electrical Engineer Intern/Co-op",
+"company": "SetPoint Medical",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/3e446789-2de0-4774-968f-c3f384d9a820": {
+"first_seen": "2026-12-26",
+"title": "Product Engineering Co-op",
+"company": "Hendrickson",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/04ef5ab7-17b1-4235-a501-da91b1061583": {
+"first_seen": "2026-12-26",
+"title": "Product Engineering Co-op",
+"company": "Hendrickson",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4471226644": {
+"first_seen": "2026-12-26",
+"title": "Control Electronics Engineer Intern 2027",
+"company": "IBM",
 "desc": ""
 }
 }
