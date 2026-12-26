@@ -232,7 +232,6 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -250,7 +249,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-20",
@@ -268,7 +266,6 @@
   "hw": "firmware",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-14",
@@ -286,7 +283,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-15",
@@ -321,7 +317,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-07",
@@ -390,7 +385,6 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -408,7 +402,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-06",
@@ -1031,7 +1024,7 @@
   "title": "Electrical Engineering Internship Summer 2027",
   "location": "Wayne, New Jersey, United States",
   "url": "https://jobs.baesystems.com/global/en/job/132094BR/electrical-engineering-internship-summer-2027",
-  "posted": "2026-12-02",
+  "posted": "2026-12-26",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -1048,7 +1041,7 @@
   "title": "Embedded Software Engineering Co-Op II (Summer/Fall 2027) , Navigation and Sensor Systems",
   "location": "Cedar Rapids, Iowa, United States",
   "url": "https://jobs.baesystems.com/global/en/job/129771BR/embedded-software-engineering-co-op-ii-summer-fall-2027-navigation-and-sensor-sy",
-  "posted": "2026-12-02",
+  "posted": "2026-12-26",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -1065,7 +1058,7 @@
   "title": "Embedded Software Engineering Co-Op III (Summer/Fall 2027) , Navigation and Sensor Systems",
   "location": "Cedar Rapids, Iowa, United States",
   "url": "https://jobs.baesystems.com/global/en/job/129772BR/embedded-software-engineering-co-op-iii-summer-fall-2027-navigation-and-sensor-s",
-  "posted": "2026-12-02",
+  "posted": "2026-12-26",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -1082,7 +1075,7 @@
   "title": "Hardware Engineering Intern III, Summer 2027 (Onsite)",
   "location": "San Diego, California, United States",
   "url": "https://jobs.baesystems.com/global/en/job/129896BR/hardware-engineering-intern-iii-summer-2027-onsite",
-  "posted": "2026-12-09",
+  "posted": "2026-12-26",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -1133,7 +1126,7 @@
   "title": "Material Engineering Co-op III (Spring/Summer 2027 or Summer/Fall 2027)",
   "location": "Cedar Rapids, Iowa, United States",
   "url": "https://jobs.baesystems.com/global/en/job/129786BR/material-engineering-co-op-iii-spring-summer-2027-or-summer-fall-2027",
-  "posted": "2026-12-09",
+  "posted": "2026-12-26",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -2356,8 +2349,8 @@
  {
   "company": "Lightmatter",
   "title": "Analog Engineering Intern - Summer 2027",
-  "location": "Mountain View, CA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008",
+  "location": "Boston, MA; Mountain View, CA",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
   "posted": "2026-11-19",
   "deadline": "",
   "term": "summer",
@@ -2373,8 +2366,8 @@
  {
   "company": "Lightmatter",
   "title": "Analog Engineering Intern - Summer 2027",
-  "location": "Boston, MA; Mountain View, CA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
+  "location": "Mountain View, CA",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
   "posted": "2026-11-19",
   "deadline": "",
   "term": "summer",
@@ -2384,7 +2377,7 @@
   "sources": [
    "greenhouse"
   ],
-  "first_seen": "2026-11-19",
+  "first_seen": "2026-11-20",
   "last_seen": "2026-12-26"
  },
  {
@@ -3386,7 +3379,6 @@
   "hw": "maybe",
   "tier": "startup",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-25",
@@ -3863,8 +3855,7 @@
   "hw": "hardware",
   "tier": "startup",
   "sources": [
-   "ashby",
-   "jobspy:linkedin"
+   "ashby"
   ],
   "first_seen": "2026-11-05",
   "last_seen": "2026-12-26"
@@ -5156,7 +5147,6 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -5174,7 +5164,6 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
@@ -6224,6 +6213,23 @@
  },
  {
   "company": "Boston Dynamics",
+  "title": "Compute Electrical Engineer Co-Op",
+  "location": "Waltham Office (POST)",
+  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488",
+  "posted": "",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "electrical engineer",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Boston Dynamics",
   "title": "Compute Electrical Engineer Co-op",
   "location": "Waltham, MA, USA",
   "url": "https://simplify.jobs/jobs/click/c16b9385-fef1-474f-9403-a11567dd9701",
@@ -6237,6 +6243,23 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-15",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Boston Dynamics",
+  "title": "Electrical Engineer Co-Op",
+  "location": "Waltham Office (POST)",
+  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Electrical-Engineer-Co-Op_R3432",
+  "posted": "",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "electrical engineer",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-12-21",
   "last_seen": "2026-12-26"
  },
  {
@@ -6255,6 +6278,40 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-09",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Boston Dynamics",
+  "title": "Mechanical Engineer Co-op, Atlas Hardware- Head",
+  "location": "Waltham Office (POST)",
+  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Mechanical-Engineer-Co-op--Atlas-Hardware--Head_R3489",
+  "posted": "",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "maybe",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Boston Dynamics",
+  "title": "Platform Electrical Engineer Co-Op",
+  "location": "Waltham Office (POST)",
+  "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465",
+  "posted": "",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "electrical engineer",
+  "tier": "big",
+  "sources": [
+   "workday"
+  ],
+  "first_seen": "2026-12-21",
   "last_seen": "2026-12-26"
  },
  {
@@ -14534,6 +14591,23 @@
  {
   "company": "Skyworks",
   "title": "Test Engineering Intern",
+  "location": "Greensboro, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78746-en_US",
+  "posted": "2026-10-28",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "test engineering",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-10-28",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "company": "Skyworks",
+  "title": "Test Engineering Intern",
   "location": "Richardson, USA    ",
   "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/79036-en_US",
   "posted": "2026-11-04",
@@ -14550,23 +14624,6 @@
  },
  {
   "company": "Skyworks",
-  "title": "Test Engineering Intern",
-  "location": "Greensboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78712-en_US",
-  "posted": "2026-10-27",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "test engineering",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-10-27",
-  "last_seen": "2026-12-26"
- },
- {
-  "company": "Skyworks",
   "title": "Validation Automation Intern",
   "location": "Hillsboro, OR, USA    ",
   "url": "https://careers.skyworksinc.com/job/Validation-Automation-Intern/79237-en_US",
@@ -14577,7 +14634,6 @@
   "hw": "validation",
   "tier": "big",
   "sources": [
-   "github:vanshb03-summer",
    "successfactors"
   ],
   "first_seen": "2026-12-10",
