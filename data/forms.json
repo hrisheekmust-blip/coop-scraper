@@ -5854,7 +5854,7 @@
 "company": "Hermeus",
 "role": "Environmental, Health, and Safety (EHS) Intern - 2027",
 "link": "https://jobs.lever.co/hermeus/7a0408e7-700c-4206-85d6-62f71f625652",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.lever.co/hermeus/7a0408e7-700c-4206-85d6-62f71f625652/apply",
 "portal": "lever",
 "fields": [
@@ -6423,14 +6423,14 @@
 }
 ],
 "error": "",
-"fetched": "2026-12-23T17:41Z",
+"fetched": "2026-12-26T20:48Z",
 "closed": false
 },
 "195882dc93ad64e6": {
 "company": "Hermeus",
 "role": "Flight Operations & Airworthiness Engineering Intern - Summer/Fall 2027",
 "link": "https://jobs.lever.co/hermeus/944918b0-17ca-46ec-9413-5acd7086addf",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.lever.co/hermeus/944918b0-17ca-46ec-9413-5acd7086addf/apply",
 "portal": "lever",
 "fields": [
@@ -6999,7 +6999,7 @@
 }
 ],
 "error": "",
-"fetched": "2026-12-23T17:41Z",
+"fetched": "2026-12-26T20:48Z",
 "closed": false
 },
 "ef1cfe38495c4f52": {
@@ -33142,7 +33142,7 @@
 "company": "Formlabs",
 "role": "Manufacturing Engineering Intern (Winter/Spring 2027)",
 "link": "https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817",
-"attempted": 1798317100,
+"attempted": 1798318112,
 "apply_url": "https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -40667,7 +40667,7 @@
 "company": "Quantinuum",
 "role": "Photonic Integrated Circuit Design Intern",
 "link": "https://simplify.jobs/jobs/click/7c5b5c68-c8bb-439a-8e46-f121d04eec2a",
-"attempted": 1798317100,
+"attempted": 1798318112,
 "apply_url": "https://jobs.eu.lever.co/quantinuum/ef4b4db2-4ce1-47f5-bfd1-12dfc8a90107/apply?lever-source=Simplify",
 "portal": "lever",
 "error": "ValueError: no company/id in url",
@@ -71647,7 +71647,7 @@
 "company": "NVIDIA",
 "role": "NVIDIA 2027 Internships: Hardware ASIC Design",
 "link": "https://www.linkedin.com/jobs/view/4455469781",
-"attempted": 1796604627,
+"attempted": 1798318112,
 "apply_url": "https://www.linkedin.com/jobs/view/4455469781",
 "portal": "linkedin",
 "fields": null,
@@ -72130,7 +72130,7 @@
 "company": "TTM Technologies",
 "role": "RF/Microwave Engineering Intern",
 "link": "https://www.linkedin.com/jobs/view/4465084697",
-"attempted": 1798194328,
+"attempted": 1798318112,
 "apply_url": "https://www.linkedin.com/jobs/view/4465084697",
 "portal": "linkedin",
 "fields": null,
@@ -73012,7 +73012,7 @@
 "company": "Marvell Technology",
 "role": "Ph.D. Intern - AI/ML & Design Automation",
 "link": "https://www.linkedin.com/jobs/view/4463911968",
-"attempted": 1796498068,
+"attempted": 1798318112,
 "apply_url": "https://www.linkedin.com/jobs/view/4463911968",
 "portal": "linkedin",
 "fields": null,
@@ -73846,7 +73846,7 @@
 "company": "Marvell Technology",
 "role": "Ph.D. Intern - AI/ML & Design Automation",
 "link": "https://www.linkedin.com/jobs/view/4463953113",
-"attempted": 1796557827,
+"attempted": 1798318112,
 "apply_url": "https://www.linkedin.com/jobs/view/4463953113",
 "portal": "linkedin",
 "fields": null,
@@ -98058,7 +98058,7 @@
 "company": "Skyworks",
 "role": "Test Engineering Intern",
 "link": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78712-en_US",
-"attempted": 1798219688,
+"attempted": 1798318112,
 "apply_url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78712-en_US",
 "portal": "other",
 "fields": null,
@@ -98670,7 +98670,7 @@
 "company": "Skyworks",
 "role": "Characterization Engineering Intern",
 "link": "https://careers.skyworksinc.com/job/Characterization-Engineering-Intern/78726-en_US",
-"attempted": 1798165618,
+"attempted": 1798318112,
 "apply_url": "https://careers.skyworksinc.com/job/Characterization-Engineering-Intern/78726-en_US",
 "portal": "other",
 "fields": null,
@@ -103224,7 +103224,7 @@
 "company": "Tenstorrent",
 "role": "Hardware Intern",
 "link": "https://simplify.jobs/jobs/click/7482de07-822e-4441-b97e-1d36e1c60853",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://boards.greenhouse.io/tenstorrentuniversity/jobs/5256691007",
 "portal": "greenhouse",
 "fields": [
@@ -103510,7 +103510,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:41Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "21d8ce13234c0624": {
 "company": "Eaton",
@@ -103598,7 +103598,7 @@
 "company": "Skydio",
 "role": "Product Design Engineer Intern ",
 "link": "https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f/application",
 "portal": "ashby",
 "fields": [
@@ -103669,13 +103669,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:42Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "7cc0c733ee75451e": {
 "company": "Saronic",
 "role": "Enterprise Technology Intern - AI and Automation (Summer 2027)",
 "link": "https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1/application",
 "portal": "ashby",
 "fields": [
@@ -103824,7 +103824,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:41Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "17b1701c0a691aa3": {
 "company": "Wabtec",
@@ -112936,7 +112936,7 @@
 "company": "Formlabs",
 "role": "Hardware Systems Integration Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
-"attempted": 1798317100,
+"attempted": 1798318112,
 "apply_url": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -130304,7 +130304,7 @@
 "company": "Skydio",
 "role": "Electrical Engineer Intern",
 "link": "https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4/application",
 "portal": "ashby",
 "fields": [
@@ -130377,7 +130377,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:42Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "f065f05b53e8a564": {
 "company": "Skydio",
@@ -132961,7 +132961,7 @@
 "company": "Skydio",
 "role": "Frontend Software Engineer Intern",
 "link": "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd/application",
 "portal": "ashby",
 "fields": [
@@ -133036,7 +133036,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:42Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "b557e2e7759f2031": {
 "company": "Mach Industries",
@@ -134577,7 +134577,7 @@
 "company": "Vannevar Labs",
 "role": "MBA Intern Summer 2027 (Mission Lead - Clearance Required)",
 "link": "https://job-boards.greenhouse.io/vannevarlabs/jobs/5240982007",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://boards.greenhouse.io/vannevarlabs/jobs/5240982007",
 "portal": "greenhouse",
 "fields": [
@@ -134718,13 +134718,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:41Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "72ead51c9043296a": {
 "company": "Saronic",
 "role": "EHS Intern (Summer 2027)",
 "link": "https://jobs.ashbyhq.com/saronic/45058422-8f60-426d-af8a-a5567d68deb7",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/saronic/45058422-8f60-426d-af8a-a5567d68deb7/application",
 "portal": "ashby",
 "fields": [
@@ -134842,7 +134842,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:41Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "0aac39ebb6df2815": {
 "company": "Saronic",
@@ -134972,7 +134972,7 @@
 "company": "Saronic",
 "role": "Information Technology Intern (Summer 2027)",
 "link": "https://jobs.ashbyhq.com/saronic/0fa1ca8f-0dca-43cc-a5fa-59c40840986f",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/saronic/0fa1ca8f-0dca-43cc-a5fa-59c40840986f/application",
 "portal": "ashby",
 "fields": [
@@ -135121,13 +135121,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:41Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "78159655ba4adb3c": {
 "company": "Saronic",
 "role": "Manufacturing Engineer Intern (Summer 2027)",
 "link": "https://jobs.ashbyhq.com/saronic/2b037fca-754c-4077-b224-eb35cf2b2b97",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/saronic/2b037fca-754c-4077-b224-eb35cf2b2b97/application",
 "portal": "ashby",
 "fields": [
@@ -135238,13 +135238,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:41Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "8ea5cecac63ad20b": {
 "company": "Saronic",
 "role": "Mechanical Engineer Intern (Summer 2027)",
 "link": "https://jobs.ashbyhq.com/saronic/f52ae6eb-7eba-4c64-97c7-57e2a234e088",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/saronic/f52ae6eb-7eba-4c64-97c7-57e2a234e088/application",
 "portal": "ashby",
 "fields": [
@@ -135379,13 +135379,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:41Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "9e421f44feece88c": {
 "company": "Saronic",
 "role": "Naval Architect Intern (Summer 2027)",
 "link": "https://jobs.ashbyhq.com/saronic/fc6124a1-85a2-4c3f-82f5-4534ae443411",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/saronic/fc6124a1-85a2-4c3f-82f5-4534ae443411/application",
 "portal": "ashby",
 "fields": [
@@ -135534,13 +135534,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:41Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "734edb6c22f8de33": {
 "company": "Saronic",
 "role": "Software Engineer Intern (Summer 2027)",
 "link": "https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2/application",
 "portal": "ashby",
 "fields": [
@@ -135701,7 +135701,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:41Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "033395961bf80b53": {
 "company": "Skydio",
@@ -146904,7 +146904,7 @@
 "company": "Etched",
 "role": "Core Engineering Intern",
 "link": "https://jobs.ashbyhq.com/Etched/494546ec-de37-46a2-b450-692c23b7b0c8",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/Etched/494546ec-de37-46a2-b450-692c23b7b0c8/application",
 "portal": "ashby",
 "fields": [
@@ -147089,13 +147089,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:42Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "64af38c7b0edeaba": {
 "company": "Etched",
 "role": "Mechanical / Thermal Intern",
 "link": "https://jobs.ashbyhq.com/Etched/f05e3218-5ec7-41d1-bc99-bb7014422229",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/Etched/f05e3218-5ec7-41d1-bc99-bb7014422229/application",
 "portal": "ashby",
 "fields": [
@@ -147283,13 +147283,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:41Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "f9cbde0a390fe952": {
 "company": "Etched",
 "role": "Inference Intern",
 "link": "https://jobs.ashbyhq.com/Etched/6f23713f-5409-45b7-aae8-adb8710cdbc3",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/Etched/6f23713f-5409-45b7-aae8-adb8710cdbc3/application",
 "portal": "ashby",
 "fields": [
@@ -147477,7 +147477,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:41Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "073866d886e961c0": {
 "company": "Entegris",
@@ -148134,7 +148134,7 @@
 "company": "Etched",
 "role": "Infrastructure Engineering & Projects Intern",
 "link": "https://jobs.ashbyhq.com/Etched/1a92048c-60e0-445b-a84e-8f008f1cf47b",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/Etched/1a92048c-60e0-445b-a84e-8f008f1cf47b/application",
 "portal": "ashby",
 "fields": [
@@ -148319,13 +148319,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:42Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "a12e84283e989688": {
 "company": "Etched",
 "role": "IA Research Engineer Intern ",
 "link": "https://jobs.ashbyhq.com/Etched/05d67dff-a7a4-4ece-a809-3200d95e7440",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/Etched/05d67dff-a7a4-4ece-a809-3200d95e7440/application",
 "portal": "ashby",
 "fields": [
@@ -148510,7 +148510,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:42Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "bfd1f1c3f857ce51": {
 "company": "Silicon Labs",
@@ -148590,7 +148590,7 @@
 "company": "Etched",
 "role": "People Operations Intern",
 "link": "https://jobs.ashbyhq.com/Etched/dc036272-19b8-464f-a22d-2505c14b5270",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/Etched/dc036272-19b8-464f-a22d-2505c14b5270/application",
 "portal": "ashby",
 "fields": [
@@ -148775,13 +148775,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:42Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "f6e9a9e7c4590bca": {
 "company": "Etched",
 "role": "Lab Operations Intern",
 "link": "https://jobs.ashbyhq.com/Etched/7d400861-c124-475f-8cef-73b9fd5199cf",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/Etched/7d400861-c124-475f-8cef-73b9fd5199cf/application",
 "portal": "ashby",
 "fields": [
@@ -148966,13 +148966,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:42Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "26b0d13c6f302da0": {
 "company": "Etched",
 "role": "Performance Tools Intern",
 "link": "https://jobs.ashbyhq.com/Etched/f02e8035-7dc9-4b0c-aab7-75bbb4e975b8",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/Etched/f02e8035-7dc9-4b0c-aab7-75bbb4e975b8/application",
 "portal": "ashby",
 "fields": [
@@ -149160,7 +149160,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:42Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "e4fb99d60cbb1731": {
 "company": "Marvell Technology",
@@ -149566,7 +149566,7 @@
 "company": "Skydio",
 "role": "Systems Engineering Intern",
 "link": "https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a/application",
 "portal": "ashby",
 "fields": [
@@ -149637,7 +149637,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:42Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "0a7bb63fc68c2639": {
 "company": "General Dynamics Mission Systems",
@@ -150415,7 +150415,7 @@
 "company": "Formlabs",
 "role": "Electrical Engineering Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
-"attempted": 1798317100,
+"attempted": 1798318112,
 "apply_url": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150425,7 +150425,7 @@
 "company": "Formlabs",
 "role": "Hardware R&D Engineering Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
-"attempted": 1798317100,
+"attempted": 1798318112,
 "apply_url": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150435,7 +150435,7 @@
 "company": "Formlabs",
 "role": "Hardware Reliability Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
-"attempted": 1798317100,
+"attempted": 1798318112,
 "apply_url": "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -157183,7 +157183,7 @@
 "company": "Zoox",
 "role": "Contract Student Worker  \u2013 Firmware Engineer (FW Core System Services)",
 "link": "https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68/apply",
 "portal": "lever",
 "fields": [
@@ -157357,7 +157357,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:42Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "fcbfcf834c47d01d": {
 "company": "IBM",
@@ -157537,7 +157537,7 @@
 "company": "MediaTek",
 "role": "(2027 Intern) \u2013 Analog and Mixed Signal Design",
 "link": "https://www.linkedin.com/jobs/view/4489513107",
-"attempted": 1796604627,
+"attempted": 1798318112,
 "apply_url": "https://www.linkedin.com/jobs/view/4489513107",
 "portal": "linkedin",
 "fields": null,
@@ -157579,7 +157579,7 @@
 "company": "MediaTek",
 "role": "(2027 Intern) \u2013 Package Architect",
 "link": "https://www.linkedin.com/jobs/view/4489518016",
-"attempted": 1796498068,
+"attempted": 1798318112,
 "apply_url": "https://www.linkedin.com/jobs/view/4489518016",
 "portal": "linkedin",
 "fields": null,
@@ -157654,7 +157654,7 @@
 "company": "SharkNinja",
 "role": "Product Test Engineering Co-op",
 "link": "https://simplify.jobs/jobs/click/4c145819-bb1c-4c66-835e-7b64fa52594a",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726209006",
 "portal": "greenhouse",
 "fields": [
@@ -159732,7 +159732,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:42Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "c0c6eefa2f44e9f5": {
 "company": "Lightmatter",
@@ -164321,7 +164321,7 @@
 "company": "Marvell Technology",
 "role": "Ph.D. Intern - AI/ML & Design Automation",
 "link": "https://www.linkedin.com/jobs/view/4463931042",
-"attempted": 1796498068,
+"attempted": 1798318112,
 "apply_url": "https://www.linkedin.com/jobs/view/4463931042",
 "portal": "linkedin",
 "fields": null,
@@ -164494,7 +164494,7 @@
 "company": "BAE Systems, Inc.",
 "role": "Embedded Software Engineering Co-Op II (Summer/Fall 2027) , Navigation and Sensor Systems",
 "link": "https://www.linkedin.com/jobs/view/4463047391",
-"attempted": 1796584169,
+"attempted": 1798318112,
 "apply_url": "https://www.linkedin.com/jobs/view/4463047391",
 "portal": "linkedin",
 "fields": null,
@@ -167126,7 +167126,7 @@
 "company": "Morph Labs",
 "role": "Electrical Engineer Intern",
 "link": "https://simplify.jobs/jobs/click/aa2c7268-6de0-4779-a6f3-3bb996208ee7",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://boards.greenhouse.io/morph/jobs/4467369009",
 "portal": "greenhouse",
 "fields": [
@@ -167217,7 +167217,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:42Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "392978183f10fccb": {
 "company": "Lightmatter",
@@ -169996,7 +169996,7 @@
 "company": "Etched",
 "role": "Production Intern",
 "link": "https://jobs.ashbyhq.com/Etched/bd570162-4143-42ac-be87-a473075749b9",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://jobs.ashbyhq.com/Etched/bd570162-4143-42ac-be87-a473075749b9/application",
 "portal": "ashby",
 "fields": [
@@ -170058,13 +170058,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:42Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "aef77d92f7ba23fd": {
 "company": "QuEra",
 "role": "Intern, Quantum Calibrations, Quantum Computing Services ",
 "link": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5490107008",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://boards.greenhouse.io/queracomputinginc/jobs/5490107008",
 "portal": "greenhouse",
 "fields": [
@@ -170235,7 +170235,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:42Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "be952c578d0f1fbf": {
 "company": "AMETEK",
@@ -171085,7 +171085,7 @@
 "company": "Muon Space",
 "role": "Harness Design Co-Op",
 "link": "https://job-boards.greenhouse.io/muonspace/jobs/5304452007",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://boards.greenhouse.io/muonspace/jobs/5304452007",
 "portal": "greenhouse",
 "fields": [
@@ -171234,7 +171234,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:42Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "a0b171712d20e37f": {
 "company": "NVIDIA",
@@ -175870,7 +175870,7 @@
 "company": "Astera Labs",
 "role": "Hardware Lab Engineer Intern Co-op",
 "link": "https://simplify.jobs/jobs/click/1748e528-227f-4607-81ef-3e2b89c74a28",
-"attempted": 1798047698,
+"attempted": 1798318112,
 "apply_url": "https://boards.greenhouse.io/asteraearlycareer2027/jobs/4729020005",
 "portal": "greenhouse",
 "fields": [
@@ -175952,7 +175952,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-23T17:41Z"
+"fetched": "2026-12-26T20:48Z"
 },
 "9f9366849cc50986": {
 "company": "APTIM",
@@ -193795,6 +193795,86 @@
 "link": "https://simplify.jobs/jobs/click/ae164eef-6d7f-45ac-add2-2ec2dd6d8d05",
 "attempted": 1798304013,
 "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746279?utm_source=Simplify",
+"portal": "other",
+"fields": null,
+"error": "form not public for this portal"
+},
+"8944754741bfa204": {
+"company": "Applied Materials",
+"role": "2027 Summer Electrical Engineering Intern - BS or MS (Gloucester, MA)",
+"link": "https://www.linkedin.com/jobs/view/4484384351",
+"attempted": 1798318112,
+"apply_url": "https://www.linkedin.com/jobs/view/4484384351",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"85414a1a28d51164": {
+"company": "Georgia-Pacific LLC",
+"role": "Georgia-Pacific Electrical Engineering Internship - Summer 2027 - Brewton, AL",
+"link": "https://www.linkedin.com/jobs/view/4488556051",
+"attempted": 1798318112,
+"apply_url": "https://www.linkedin.com/jobs/view/4488556051",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"2f6ee21fdd1528b9": {
+"company": "MIT Lincoln Laboratory",
+"role": "Electronics for Contested Space Information Technology Co-op",
+"link": "https://simplify.jobs/jobs/click/607c4472-37f4-4cac-b747-6970d85a2d44",
+"attempted": 1798318112,
+"apply_url": "https://careers.ll.mit.edu/job/Lexington-Electronics-for-Contested-Space-IT-Co-Op-(Spring-2027)-Group-09-94-MA-02420/1316028700/?ats=successfactors&utm_source=Simplify",
+"portal": "successfactors",
+"fields": null,
+"error": "form not public for this portal"
+},
+"9a67d1ea3d3810d0": {
+"company": "MIT Lincoln Laboratory",
+"role": "Printed Circuit Board Designer Co-op",
+"link": "https://simplify.jobs/jobs/click/1d09c469-1483-4b4f-9546-ca8585eef420",
+"attempted": 1798318112,
+"apply_url": "https://careers.ll.mit.edu/job/Lexington-Printed%C2%A0Circuit%C2%A0Board-Designer-Co-Op-(6-month-term)-Group-07-76-MA-02420/1431440800/?ats=successfactors&utm_source=Simplify",
+"portal": "successfactors",
+"fields": null,
+"error": "form not public for this portal"
+},
+"602d439fa63e081f": {
+"company": "MIT Lincoln Laboratory",
+"role": "Rapid Prototyping Electrical Engineer Co-op",
+"link": "https://simplify.jobs/jobs/click/61e607bb-2ef8-4fea-8945-5f610fc160f9",
+"attempted": 1798318112,
+"apply_url": "https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-Electrical-Engineer-Co-Op-(SpringSummer)-Group-07-77-MA-02420/1451381000/?ats=successfactors&utm_source=Simplify",
+"portal": "successfactors",
+"fields": null,
+"error": "form not public for this portal"
+},
+"8bd05a45bea42f27": {
+"company": "STMicroelectronics",
+"role": "ASIC Design Verification Intern, Mixed Verification Engineering",
+"link": "https://go.vansh.nyc/2aK?s=y",
+"attempted": 1798318112,
+"apply_url": "https://go.vansh.nyc/2aK?s=y",
+"portal": "other",
+"fields": null,
+"error": "form not public for this portal"
+},
+"4cac4b9cfea61685": {
+"company": "STMicroelectronics",
+"role": "Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer",
+"link": "https://go.vansh.nyc/2aL?s=y",
+"attempted": 1798318112,
+"apply_url": "https://go.vansh.nyc/2aL?s=y",
+"portal": "other",
+"fields": null,
+"error": "form not public for this portal"
+},
+"13f7860b1c11a718": {
+"company": "STMicroelectronics",
+"role": "Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer",
+"link": "https://go.vansh.nyc/2aH?s=y",
+"attempted": 1798318112,
+"apply_url": "https://go.vansh.nyc/2aH?s=y",
 "portal": "other",
 "fields": null,
 "error": "form not public for this portal"
