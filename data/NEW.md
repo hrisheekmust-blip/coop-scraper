@@ -1,21 +1,8 @@
 # New postings — 2026-12-27
 
-12 new of 948 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
+0 new of 948 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
 
-| Rank | Term | Company | Role | Location | Posted | Link |
-|---|---|---|---|---|---|---|
-| A | summer | Enervexa PowerLabs | Electrical Engineering Intern | Milpitas, CA, USA | 2026-12-27 | [apply](https://www.linkedin.com/jobs/view/4504742351) |
-| C | unspecified | OCLC | Test Engineer Intern | Dublin, OH, USA | 2026-12-27 | [apply](https://www.linkedin.com/jobs/view/4498828506) |
-| A | summer | Vertiv | System Test Engineering Intern (Summer 2027) | Huntsville, AL, USA | 2026-12-27 | [apply](https://www.linkedin.com/jobs/view/4475044038) |
-| A | summer | VAA LLC | Electrical Engineering Intern – Summer | Minneapolis, MN, USA | 2026-12-27 | [apply](https://www.linkedin.com/jobs/view/4464888396) |
-| A | summer | Vertiv | Electrical Engineering Intern – Product Architecture (Summer 2027) | Delaware, OH, USA | 2026-12-27 | [apply](https://www.linkedin.com/jobs/view/4475035409) |
-| C | unspecified | Solar Turbines | 2027 Gas Turbine Product Engineering Internship | San Diego, CA, USA | 2026-12-27 | [apply](https://www.linkedin.com/jobs/view/4441426827) |
-| A | summer | Kiewit | Electrical Designer Intern - Kiewit Nuclear Solutions (Summer 2027) | Oak Ridge, TN, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4462913840) |
-| C | unspecified | Marvell Technology | Ph.D. Intern - Advanced Packaging & Physical Integration | Irvine, CA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4463911972) |
-| C | unspecified | Intel | Intel Foundry/PCC Semiconductor Manufacturing Student Technician – ICE Program | Hillsboro, OR, USA | 2026-12-27 | [apply](https://www.linkedin.com/jobs/view/4481642130) |
-| A | summer | Bloom Energy | Electrical Engineering Intern, Inverters | Fremont, CA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4498831486) |
-| A | summer | Bloom Energy | Electrical Engineering Intern, Microgrids | Fremont, CA, USA | 2026-12-26 | [apply](https://www.linkedin.com/jobs/view/4498833441) |
-| A | summer | KLA | Chemistry R&D Intern | Totowa, NJ, USA | 2026-12-27 | [apply](https://www.linkedin.com/jobs/view/4480687916) |
+_nothing new today_
 
 ## All tracked
 
@@ -169,8 +156,8 @@
 | A | summer | KLA | Chemistry R&D Intern | Totowa, NJ, USA | 2026-12-27 | [apply](https://www.linkedin.com/jobs/view/4480687916) |
 | A | summer | Kenworth Truck Co. | Summer 2027 -  Electrical Design Engineer Intern | Kirkland, WA, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4481770386) |
 | A | summer | Kiewit | Electrical Designer Intern - Kiewit Nuclear Solutions (Summer 2027) | Oak Ridge, TN, USA | 2026-12-24 | [apply](https://www.linkedin.com/jobs/view/4462913840) |
-| A | summer | Lightmatter | Analog Engineering Intern - Summer 2027 | Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008) |
 | A | summer | Lightmatter | Analog Engineering Intern - Summer 2027 | Boston, MA; Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008) |
+| A | summer | Lightmatter | Analog Engineering Intern - Summer 2027 | Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008) |
 | A | summer | Lightmatter | Chip Architecture Intern – Summer 2027 | Boston, MA; Mountain View, CA | 2026-11-19 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008) |
 | A | summer | Lightmatter | Design Verification, Intern Summer 2027 | Mountain View, CA | 2026-11-24 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008) |
 | A | summer | Lightmatter | Design Verification, Intern Summer 2027 | Boston, MA | 2026-11-24 | [apply](https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008) |
