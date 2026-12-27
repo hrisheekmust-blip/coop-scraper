@@ -51,23 +51,6 @@
   "last_seen": "2026-12-27"
  },
  {
-  "company": "Advanced Energy",
-  "title": "Intern - Firmware Engineer - Spring 2027",
-  "location": "Eden Prairie, MN, USA",
-  "url": "https://www.linkedin.com/jobs/view/4496983467",
-  "posted": "2026-12-24",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "firmware",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-27"
- },
- {
   "company": "Amazon",
   "title": "ASIC Engineer Intern, Summer 2027",
   "location": "US, CA, Sunnyvale",
@@ -221,6 +204,23 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Amrize",
+  "title": "Electrical Engineer Intern (Summer 2027)",
+  "location": "Florence, CO, USA",
+  "url": "https://www.linkedin.com/jobs/view/4479449163",
+  "posted": "2026-12-25",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electrical engineer",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Anduril",
   "title": "2027 Electrical Engineer Intern",
   "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
@@ -232,6 +232,7 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -249,6 +250,7 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-20",
@@ -266,6 +268,7 @@
   "hw": "firmware",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-14",
@@ -283,6 +286,7 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-15",
@@ -317,6 +321,7 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-07",
@@ -385,6 +390,7 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -402,6 +408,7 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-06",
@@ -425,23 +432,6 @@
   "last_seen": "2026-12-27"
  },
  {
-  "company": "Anduril Industries",
-  "title": "2027 Electrical Engineer Intern",
-  "location": "Seattle, WA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4427648537",
-  "posted": "2026-12-24",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "electrical engineer",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-10-20",
-  "last_seen": "2026-12-27"
- },
- {
   "company": "Applied Materials",
   "title": "2027 Summer Electrical Engineer Intern- Master's (Santa Clara, CA)",
   "location": "Santa Clara, CA, USA",
@@ -456,6 +446,23 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-14",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Applied Materials",
+  "title": "2027 Summer Electrical Engineering Intern - BS or MS (Gloucester, MA)",
+  "location": "Gloucester, MA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4484384351",
+  "posted": "2026-12-26",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-26",
   "last_seen": "2026-12-27"
  },
  {
@@ -1156,23 +1163,6 @@
   "last_seen": "2026-12-27"
  },
  {
-  "company": "BAE Systems, Inc.",
-  "title": "Embedded Software Engineering Co-Op II (Summer/Fall 2027) , Navigation and Sensor Systems",
-  "location": "Cedar Rapids, IA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4463047391",
-  "posted": "2026-12-26",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "sensor",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-11-16",
-  "last_seen": "2026-12-27"
- },
- {
   "company": "Barry-Wehmiller",
   "title": "Validation Engineer Intern Co-op",
   "location": "Raleigh, NC, USA",
@@ -1187,6 +1177,57 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Bloom Energy",
+  "title": "Electrical Engineering Intern, Inverters",
+  "location": "Fremont, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4498831486",
+  "posted": "2026-12-26",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Bloom Energy",
+  "title": "Electrical Engineering Intern, Microgrids",
+  "location": "Fremont, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4498833441",
+  "posted": "2026-12-26",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "BorgWarner",
+  "title": "Advanced Inverter Electrical Engineering Intern",
+  "location": "Kokomo, IN, USA",
+  "url": "https://www.linkedin.com/jobs/view/4481157884",
+  "posted": "2026-12-25",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-12",
   "last_seen": "2026-12-27"
  },
  {
@@ -1207,6 +1248,23 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Charter Casting",
+  "title": "Controls Engineer Intern (Summer 2027)",
+  "location": "Shawano, WI, USA",
+  "url": "https://www.linkedin.com/jobs/view/4473199243",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "controls engineer",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Chemours",
   "title": "Electrical Engineer Co-op",
   "location": "Washington, WV, USA",
@@ -1221,6 +1279,23 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-15",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Coherent Corp.",
+  "title": "Electrical Engineer Intern",
+  "location": "Fremont, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4496140745",
+  "posted": "2026-12-26",
+  "deadline": "",
+  "term": "spring",
+  "rank": "A",
+  "hw": "electrical engineer",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-05",
   "last_seen": "2026-12-27"
  },
  {
@@ -1327,40 +1402,6 @@
   "last_seen": "2026-12-27"
  },
  {
-  "company": "Cummins Inc.",
-  "title": "Electronic Systems - Co-Op Positions",
-  "location": "Columbus, IN, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504990372",
-  "posted": "2026-12-24",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "electronic",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "Cummins Inc.",
-  "title": "Electronic Systems - Summer Internship Positions",
-  "location": "Columbus, IN, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504992372",
-  "posted": "2026-12-24",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "electronic",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-27"
- },
- {
   "company": "Danfoss",
   "title": "Electrical Engineering Intern, Summer 2027",
   "location": "Loves Park, IL, USA",
@@ -1426,6 +1467,23 @@
    "workday"
   ],
   "first_seen": "2026-12-17",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Enervexa PowerLabs",
+  "title": "Electrical Engineering Intern",
+  "location": "Milpitas, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504742351",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-27",
   "last_seen": "2026-12-27"
  },
  {
@@ -1868,6 +1926,23 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-23",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Hendrickson",
+  "title": "Product Engineering Co-Op (Spring 2027)",
+  "location": "Canton, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4473524926",
+  "posted": "2026-12-24",
+  "deadline": "",
+  "term": "spring",
+  "rank": "A",
+  "hw": "product engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-09-29",
   "last_seen": "2026-12-27"
  },
  {
@@ -2330,6 +2405,23 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "IBM",
+  "title": "Quantum Hardware Test Engineering Intern 2027",
+  "location": "Poughkeepsie, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4471764764",
+  "posted": "2026-12-25",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "quantum hardware,test engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-12",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "IMC Trading",
   "title": "Hardware Engineer Intern (Summer 2027)",
   "location": "Chicago, IL",
@@ -2381,10 +2473,61 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "KLA",
+  "title": "Chemistry R&D Intern",
+  "location": "Totowa, NJ, USA",
+  "url": "https://www.linkedin.com/jobs/view/4480687916",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Kenworth Truck Co.",
+  "title": "Summer 2027 -  Electrical Design Engineer Intern",
+  "location": "Kirkland, WA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4481770386",
+  "posted": "2026-12-24",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electrical",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-12",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Kiewit",
+  "title": "Electrical Designer Intern - Kiewit Nuclear Solutions (Summer 2027)",
+  "location": "Oak Ridge, TN, USA",
+  "url": "https://www.linkedin.com/jobs/view/4462913840",
+  "posted": "2026-12-24",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electrical",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Lightmatter",
   "title": "Analog Engineering Intern - Summer 2027",
-  "location": "Boston, MA; Mountain View, CA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
+  "location": "Mountain View, CA",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008",
   "posted": "2026-11-19",
   "deadline": "",
   "term": "summer",
@@ -2400,8 +2543,8 @@
  {
   "company": "Lightmatter",
   "title": "Analog Engineering Intern - Summer 2027",
-  "location": "Mountain View, CA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
+  "location": "Boston, MA; Mountain View, CA",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
   "posted": "2026-11-19",
   "deadline": "",
   "term": "summer",
@@ -2411,7 +2554,7 @@
   "sources": [
    "greenhouse"
   ],
-  "first_seen": "2026-11-20",
+  "first_seen": "2026-11-19",
   "last_seen": "2026-12-27"
  },
  {
@@ -2562,7 +2705,8 @@
   "hw": "layout",
   "tier": "startup",
   "sources": [
-   "greenhouse"
+   "greenhouse",
+   "jobspy:linkedin"
   ],
   "first_seen": "2026-11-12",
   "last_seen": "2026-12-27"
@@ -2570,9 +2714,9 @@
  {
   "company": "Lightmatter",
   "title": "Package Layout Automation Internship - Summer 2027",
-  "location": "San Francisco, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4489048987",
-  "posted": "2026-12-24",
+  "location": "Santa Clara, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4489065127",
+  "posted": "2026-12-25",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -2614,6 +2758,23 @@
   "tier": "startup",
   "sources": [
    "greenhouse"
+  ],
+  "first_seen": "2026-11-13",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Lightmatter",
+  "title": "Physical Design, Intern (Summer 2027)",
+  "location": "Boston, MA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4489594537",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "physical design",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
   ],
   "first_seen": "2026-11-13",
   "last_seen": "2026-12-27"
@@ -2871,6 +3032,23 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-04",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Micron Technology",
+  "title": "Physical Failure Analysis Technician - 6 Month Intern 2027",
+  "location": "Boise, ID, USA",
+  "url": "https://www.linkedin.com/jobs/view/4489575415",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "spring",
+  "rank": "A",
+  "hw": "failure analysis",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-16",
   "last_seen": "2026-12-27"
  },
  {
@@ -3143,6 +3321,23 @@
    "oracle_hcm"
   ],
   "first_seen": "2026-12-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "PACCAR Technical Center",
+  "title": "Summer Internship 2027 - Control Systems Test Engineering",
+  "location": "Mount Vernon, WA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4498264031",
+  "posted": "2026-12-25",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "systems test",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-06",
   "last_seen": "2026-12-27"
  },
  {
@@ -3447,6 +3642,7 @@
   "hw": "maybe",
   "tier": "startup",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-25",
@@ -3776,11 +3972,11 @@
   "last_seen": "2026-12-27"
  },
  {
-  "company": "SharkNinja",
-  "title": "Summer 2027 Electrical Engineering Intern (May to August)",
-  "location": "Needham, MA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4506173035",
-  "posted": "2026-12-24",
+  "company": "Shield",
+  "title": "Summer 2027 - Electrical Engineering Intern",
+  "location": "Dallas, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4491008243",
+  "posted": "2026-12-27",
   "deadline": "",
   "term": "summer",
   "rank": "A",
@@ -3789,7 +3985,7 @@
   "sources": [
    "jobspy:linkedin"
   ],
-  "first_seen": "2026-12-24",
+  "first_seen": "2026-11-14",
   "last_seen": "2026-12-27"
  },
  {
@@ -5215,6 +5411,7 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -5232,6 +5429,7 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
@@ -5272,6 +5470,23 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "TTM Technologies",
+  "title": "RF/Microwave Engineering Intern",
+  "location": "Syracuse, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4465084697",
+  "posted": "2026-12-25",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "rf",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-10-02",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Teradyne",
   "title": "Mixed-Signal and Analog Circuit Design Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA)",
   "location": "Agoura Hills, CA, USA",
@@ -5304,6 +5519,23 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "VAA LLC",
+  "title": "Electrical Engineering Intern \u2013 Summer",
+  "location": "Minneapolis, MN, USA",
+  "url": "https://www.linkedin.com/jobs/view/4464888396",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-27",
   "last_seen": "2026-12-27"
  },
  {
@@ -5525,6 +5757,40 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Vertiv",
+  "title": "Electrical Engineering Intern \u2013 Product Architecture (Summer 2027)",
+  "location": "Delaware, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4475035409",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Vertiv",
+  "title": "System Test Engineering Intern (Summer 2027)",
+  "location": "Huntsville, AL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4475044038",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "test engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-27",
   "last_seen": "2026-12-27"
  },
  {
@@ -5836,6 +6102,23 @@
  },
  {
   "company": "sambanova",
+  "title": "Physical Design Engineer Intern",
+  "location": "San Jose, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4506396106",
+  "posted": "2026-12-26",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "physical design",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "sambanova",
   "title": "Post-Silicon Validation Engineer Intern",
   "location": "Austin, TX, USA",
   "url": "https://www.linkedin.com/jobs/view/4506363668",
@@ -5918,6 +6201,23 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-12-24",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Alliance Laundry Systems",
+  "title": "Embedded Firmware Co-op",
+  "location": "Ripon, WI",
+  "url": "https://go.vansh.nyc/1nC?s=y",
+  "posted": "Oct 06",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "embedded,firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-09",
   "last_seen": "2026-12-27"
  },
  {
@@ -6057,6 +6357,23 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Analog Devices",
+  "title": "Embedded Systems Co-op",
+  "location": "Boston, MA",
+  "url": "https://go.vansh.nyc/Qg?s=z",
+  "posted": "Oct 26",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Anduril",
   "title": "Fall 2027 Manufacturing Engineer Co-op",
   "location": "Ashville, Ohio, United States; Quincy, Massachusetts, United States; Santa Ana, California, United States",
@@ -6175,6 +6492,23 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Bose",
+  "title": "Electrical Engineering Co-op, FPGA and Audio Research Platforms",
+  "location": "Framingham, MA",
+  "url": "https://go.vansh.nyc/1dW?s=z",
+  "posted": "Nov 03",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "electrical engineering,fpga",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-11-03",
   "last_seen": "2026-12-27"
  },
  {
@@ -6452,40 +6786,6 @@
   "last_seen": "2026-12-27"
  },
  {
-  "company": "Crane Currency",
-  "title": "Process Engineer Intern or Co-Op",
-  "location": "Alpharetta, GA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4497851653",
-  "posted": "2026-12-24",
-  "deadline": "",
-  "term": "coop-unspecified",
-  "rank": "B",
-  "hw": "process engineer",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-05",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "Cummins Inc.",
-  "title": "Product Engineering - Co-op Positions",
-  "location": "Columbus, IN, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504997107",
-  "posted": "2026-12-24",
-  "deadline": "",
-  "term": "coop-unspecified",
-  "rank": "B",
-  "hw": "product engineering",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-24",
-  "last_seen": "2026-12-27"
- },
- {
   "company": "DGL Consulting Engineers",
   "title": "CAD Technician Co-op",
   "location": "Ohio, USA; Indiana, USA",
@@ -6572,6 +6872,23 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Danaher Corporation",
+  "title": "Firmware Engineer Co-op",
+  "location": "Indianapolis, IN",
+  "url": "https://go.vansh.nyc/1kG?s=z",
+  "posted": "Nov 06",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-11-06",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Dell Technologies",
   "title": "Global Operations Supplier Process Engineer Co-op",
   "location": "Franklin, MA, USA",
@@ -6654,6 +6971,23 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-14",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Entrust",
+  "title": "Firmware Engineer Co-op",
+  "location": "Shakopee, MN",
+  "url": "https://go.vansh.nyc/FH?s=z",
+  "posted": "Oct 06",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-10-26",
   "last_seen": "2026-12-27"
  },
  {
@@ -6893,6 +7227,23 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Hendrickson",
+  "title": "Product Engineering Co-Op (Fall 2027)",
+  "location": "Canton, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4474528242",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "product engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-07",
   "last_seen": "2026-12-27"
  },
  {
@@ -7322,6 +7673,23 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Mercury Systems",
+  "title": "2027 Electrical Engineering Co-Op",
+  "location": "Gulf Breeze, FL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4464161859",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-10-01",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Mesh Optical Technologies",
   "title": "Associate Electrical Engineer Intern Co-op",
   "location": "Gardena, CA, USA",
@@ -7375,18 +7743,19 @@
  {
   "company": "Neptune Medical",
   "title": "FPGA and Embedded Vision Engineer Co-op",
-  "location": "Burlingame, CA, USA",
-  "url": "https://simplify.jobs/jobs/click/79f212dc-1c24-4d04-95fa-4d3b0daf622d",
-  "posted": "2026-12-15",
+  "location": "Burlingame, CA",
+  "url": "https://go.vansh.nyc/21O?s=z",
+  "posted": "Dec 15",
   "deadline": "",
   "term": "coop-unspecified",
   "rank": "B",
   "hw": "fpga",
   "tier": "",
   "sources": [
+   "github:vanshb03-offseason",
    "internlist:coop"
   ],
-  "first_seen": "2026-12-27",
+  "first_seen": "2026-12-16",
   "last_seen": "2026-12-27"
  },
  {
@@ -7919,6 +8288,40 @@
  },
  {
   "company": "Ralliant",
+  "title": "Firmware Engineering Co-op",
+  "location": "Solon, OH",
+  "url": "https://go.vansh.nyc/200?s=z",
+  "posted": "Dec 13",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Ralliant",
+  "title": "Hardware Verification Engineer Co-op",
+  "location": "Solon, OH",
+  "url": "https://go.vansh.nyc/20x?s=y",
+  "posted": "Nov 16",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "hardware,verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Ralliant",
   "title": "Hardware Verification Engineer Co-op",
   "location": "Solon, OH, USA",
   "url": "https://simplify.jobs/jobs/click/4beffbcd-b583-4c3f-b07f-414684404061",
@@ -8207,20 +8610,20 @@
   "last_seen": "2026-12-27"
  },
  {
-  "company": "Shield",
-  "title": "2027 June Co-op - Electrical Engineering, Hardware Test - 6382",
-  "location": "Seattle, WA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4498108369",
-  "posted": "2026-12-24",
+  "company": "SharkNinja",
+  "title": "Software Development Test Engineering Co-op",
+  "location": "Needham, MA",
+  "url": "https://go.vansh.nyc/1HH?s=y",
+  "posted": "Nov 23",
   "deadline": "",
   "term": "coop-unspecified",
   "rank": "B",
-  "hw": "electrical engineering,hardware",
+  "hw": "test engineering",
   "tier": "",
   "sources": [
-   "jobspy:linkedin"
+   "github:vanshb03-summer"
   ],
-  "first_seen": "2026-12-04",
+  "first_seen": "2026-11-24",
   "last_seen": "2026-12-27"
  },
  {
@@ -8238,6 +8641,40 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-14",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Shield",
+  "title": "June 2027 Co-Op - Electrical Engineering Inter",
+  "location": "Dallas, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4491016055",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Shield",
+  "title": "Software Engineer Co-op, Hardware Test",
+  "location": "Seattle, WA",
+  "url": "https://go.vansh.nyc/21D?s=y",
+  "posted": "Dec 15",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-15",
   "last_seen": "2026-12-27"
  },
  {
@@ -8306,6 +8743,23 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Skyworks",
+  "title": "Analog IC Design Co-op",
+  "location": "Irvine, CA",
+  "url": "https://go.vansh.nyc/1u?s=y",
+  "posted": "Apr 20",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "analog,ic design",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
   "last_seen": "2026-12-27"
  },
  {
@@ -8973,6 +9427,40 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "iRhythm Technologies",
+  "title": "Embedded SDET Co-op",
+  "location": "San Francisco, CA",
+  "url": "https://go.vansh.nyc/K0?s=z",
+  "posted": "Sep 24",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "nVent",
+  "title": "Electrical/Controls Engineering Co-Op (January - August 2027)",
+  "location": "Anoka, MN, USA",
+  "url": "https://www.linkedin.com/jobs/view/4475031735",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "electrical",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-10-04",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "nVent",
   "title": "Electrical/Controls Engineering Co-op",
   "location": "Anoka, MN, USA",
@@ -8987,6 +9475,57 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-07",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "ADT",
+  "title": "Hardware Engineering & Connected Devices Intern",
+  "location": "Boca Raton, FL",
+  "url": "https://go.vansh.nyc/b9?s=y",
+  "posted": "Oct 16",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "AMETEK",
+  "title": "FPGA Engineer Intern",
+  "location": "San Diego, CA",
+  "url": "https://go.vansh.nyc/20W?s=y",
+  "posted": "Dec 14",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "fpga",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "ASML",
+  "title": "Firmware Engineer Intern",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/1NN?s=y",
+  "posted": "Dec 01",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-01",
   "last_seen": "2026-12-27"
  },
  {
@@ -9007,6 +9546,40 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "ASML",
+  "title": "Timing and Energy Software Intern",
+  "location": "San Diego, CA",
+  "url": "https://go.vansh.nyc/1KY?s=y",
+  "posted": "Nov 25",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "timing",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Advanced Energy",
+  "title": "Firmware Engineer Intern",
+  "location": "Fort Collins, CO",
+  "url": "https://go.vansh.nyc/1IO?s=z",
+  "posted": "Nov 24",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-11-25",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "AeroVironment",
   "title": "Test Product Engineering Intern",
   "location": "Simi Valley, CA, USA",
@@ -9021,6 +9594,74 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Aerospace Corporation",
+  "title": "Embedded Engineering Intern",
+  "location": "United States",
+  "url": "https://go.vansh.nyc/OQ?s=y",
+  "posted": "Aug 28",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Aerospace Corporation",
+  "title": "Semiconductor Engineering Intern",
+  "location": "United States",
+  "url": "https://go.vansh.nyc/Q9?s=y",
+  "posted": "Aug 28",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "semiconductor",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Amazon",
+  "title": "ASIC Engineer Intern",
+  "location": "Seattle, WAAustin, TXCupertino, CA",
+  "url": "https://go.vansh.nyc/hA?s=y",
+  "posted": "Oct 22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "asic",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Amazon",
+  "title": "ASIC Engineer Intern",
+  "location": "Sunnyvale, CA",
+  "url": "https://go.vansh.nyc/gF?s=y",
+  "posted": "Oct 22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "asic",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
   "last_seen": "2026-12-27"
  },
  {
@@ -9042,6 +9683,40 @@
  },
  {
   "company": "Amazon",
+  "title": "Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo",
+  "location": "Redmond, WA",
+  "url": "https://go.vansh.nyc/1XU?s=y",
+  "posted": "Dec 10",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "asic,circuit",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Amazon",
+  "title": "Cloud Hardware Development Engineer Intern",
+  "location": "Austin, TXCupertino, CA",
+  "url": "https://go.vansh.nyc/gL?s=y",
+  "posted": "Oct 22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Amazon",
   "title": "Cloud Hardware Development Engineer Intern, Annapurna Labs - 2027",
   "location": "US, TX, Austin",
   "url": "https://www.amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027",
@@ -9055,6 +9730,23 @@
    "amazon"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Amazon",
+  "title": "Hardware Development Engineer Intern",
+  "location": "North Reading, MAHawthorne, CASunnyvale, CA",
+  "url": "https://go.vansh.nyc/1PY?s=y",
+  "posted": "Oct 13",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-03",
   "last_seen": "2026-12-27"
  },
  {
@@ -9110,6 +9802,23 @@
  },
  {
   "company": "Ambarella",
+  "title": "Physical Design Engineer Intern",
+  "location": "United States",
+  "url": "https://go.vansh.nyc/gy?s=y",
+  "posted": "Oct 21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "physical design",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Ambarella",
   "title": "Verification Engineer Intern",
   "location": "US Headquarters",
   "url": "https://ambarella.wd108.myworkdayjobs.com/Ambarella/job/US-Headquarters/Verification-Engineer-Intern_JR100364",
@@ -9123,6 +9832,23 @@
    "workday"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Ambiq",
+  "title": "Physical Design Intern",
+  "location": "Austin, TX",
+  "url": "https://go.vansh.nyc/1Vv?s=y",
+  "posted": "Dec 08",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "physical design",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-09",
   "last_seen": "2026-12-27"
  },
  {
@@ -9161,6 +9887,57 @@
  },
  {
   "company": "Analog Devices",
+  "title": "Digital Design Engineer Intern",
+  "location": "Austin, TX",
+  "url": "https://go.vansh.nyc/1LT?s=y",
+  "posted": "Nov 17",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "digital design",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Analog Devices",
+  "title": "Mixed Signal Engineer Intern",
+  "location": "Durham, NC, USA",
+  "url": "https://www.linkedin.com/jobs/view/4454163998",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "mixed signal",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-10-02",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Analog Devices",
+  "title": "Product Applications Intern",
+  "location": "Greater Colorado Springs Area",
+  "url": "https://www.linkedin.com/jobs/view/4495435722",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Analog Devices",
   "title": "Test Engineering Intern",
   "location": "Wilmington, MA, USA; Durham, NC, USA",
   "url": "https://simplify.jobs/jobs/click/83127520-9aed-4eb4-a7c5-63d711f65e1f",
@@ -9174,6 +9951,91 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Anduril",
+  "title": "Firmware Engineer Intern",
+  "location": "Costa Mesa, CA",
+  "url": "https://go.vansh.nyc/Cl?s=y",
+  "posted": "Oct 13",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Antunes",
+  "title": "Firmware Engineering Intern",
+  "location": "Carol Stream, IL",
+  "url": "https://go.vansh.nyc/23K?s=y",
+  "posted": "Dec 16",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Apex Technology, Inc.",
+  "title": "Software Engineering Intern, FPGA",
+  "location": "Los Angeles, CA",
+  "url": "https://go.vansh.nyc/25o?s=y",
+  "posted": "Dec 18",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "fpga",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Apple",
+  "title": "Hardware Engineering Intern",
+  "location": "United States",
+  "url": "https://go.vansh.nyc/1tl?s=y",
+  "posted": "May 21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-11",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Apple",
+  "title": "Hardware Technologies Engineering Intern",
+  "location": "United States",
+  "url": "https://go.vansh.nyc/1tk?s=y",
+  "posted": "May 21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-11",
   "last_seen": "2026-12-27"
  },
  {
@@ -9191,6 +10053,40 @@
    "github:sndsh404"
   ],
   "first_seen": "2026-09-17",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Applied Visions & Software Design Solutions",
+  "title": "Embedded Systems Engineering Intern",
+  "location": "Pittsburgh, PA",
+  "url": "https://go.vansh.nyc/25U?s=y",
+  "posted": "Dec 17",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Arista Networks",
+  "title": "Hardware Engineering Intern",
+  "location": "Nashua, NH",
+  "url": "https://go.vansh.nyc/1tu?s=y",
+  "posted": "Sep 24",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-11",
   "last_seen": "2026-12-27"
  },
  {
@@ -9225,6 +10121,160 @@
    "smartrecruiters"
   ],
   "first_seen": "2026-09-24",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Astera Labs",
+  "title": "Advanced Design Verification Engineer Intern",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/Fb?s=y",
+  "posted": "Oct 05",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "design verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Astera Labs",
+  "title": "Applied AI Engineer Intern, Silicon Engineering",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/Fd?s=y",
+  "posted": "Oct 05",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "silicon",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Astera Labs",
+  "title": "Design Verification Engineer Intern",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/C9?s=y",
+  "posted": "Oct 13",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "design verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Astera Labs",
+  "title": "Digital Design Intern",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/Fm?s=y",
+  "posted": "Oct 05",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "digital design",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Astera Labs",
+  "title": "Digital RTL Design Engineer Intern",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/C8?s=y",
+  "posted": "Oct 13",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "rtl",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Astera Labs",
+  "title": "Emulation Engineer Intern",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/Fl?s=y",
+  "posted": "Oct 05",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "emulation",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Astera Labs",
+  "title": "Firmware Engineer Intern, Optical",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/Fn?s=y",
+  "posted": "Oct 05",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Astera Labs",
+  "title": "Physical Design Engineer Intern",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/Fp?s=y",
+  "posted": "Oct 05",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "physical design",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Astranis",
+  "title": "FPGA Intern",
+  "location": "San Francisco, CA",
+  "url": "https://go.vansh.nyc/Jv?s=z",
+  "posted": "Sep 23",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "fpga",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason",
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
   "last_seen": "2026-12-27"
  },
  {
@@ -9313,6 +10363,23 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Badger Meter",
+  "title": "Firmware Test Engineer Intern",
+  "location": "Milwaukee, WI",
+  "url": "https://go.vansh.nyc/1hi?s=y",
+  "posted": "Nov 04",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "test engineer",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-05",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Base Power",
   "title": "Electrical Engineering Intern",
   "location": "Austin, TX, USA",
@@ -9364,6 +10431,40 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Bask Health",
+  "title": "Product Engineering Intern",
+  "location": "RemoteUnited States",
+  "url": "https://go.vansh.nyc/1vy?s=y",
+  "posted": "Nov 11",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "product engineering",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-12",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Bloom Energy",
+  "title": "System Test Engineering Software Intern",
+  "location": "Fremont, CA",
+  "url": "https://go.vansh.nyc/29t?s=y",
+  "posted": "Dec 24",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "test engineering",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Blue Origin",
   "title": "Materials & Process Engineer 2 Intern",
   "location": "Washington, USA",
@@ -9381,20 +10482,54 @@
   "last_seen": "2026-12-27"
  },
  {
-  "company": "BorgWarner",
-  "title": "Advanced Inverter Electrical Engineering Intern",
-  "location": "Kokomo, IN, USA",
-  "url": "https://www.linkedin.com/jobs/view/4481157884",
-  "posted": "2026-12-25",
+  "company": "Blueprint AI (Mental Health)",
+  "title": "Product Engineering Intern",
+  "location": "RemoteUnited States",
+  "url": "https://go.vansh.nyc/20y?s=y",
+  "posted": "Nov 23",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
-  "hw": "electrical engineering",
+  "hw": "product engineering",
   "tier": "",
   "sources": [
-   "jobspy:linkedin"
+   "github:vanshb03-summer"
   ],
-  "first_seen": "2026-11-12",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Booz Allen Hamilton",
+  "title": "Electronic Warfare FPGA Engineer Intern",
+  "location": "Beavercreek, OH",
+  "url": "https://go.vansh.nyc/M1?s=z",
+  "posted": "Sep 02",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electronic,fpga",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Booz Allen Hamilton",
+  "title": "Hardware Test Engineer Intern",
+  "location": "Rome, NY",
+  "url": "https://go.vansh.nyc/29C?s=y",
+  "posted": "Dec 22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware,test engineer",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-25",
   "last_seen": "2026-12-27"
  },
  {
@@ -9432,6 +10567,23 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Brookhaven Lab",
+  "title": "Student Assistant Intern, High-Frequency ASIC Design",
+  "location": "Upton, NY",
+  "url": "https://go.vansh.nyc/251?s=z",
+  "posted": "Dec 17",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "asic",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "ByteDance",
   "title": "ASIC Design Engineer Intern (Video Silicon IP) - 2027 Summer",
   "location": "San Jose, CA, USA",
@@ -9449,6 +10601,23 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "ByteDance",
+  "title": "ASIC Design Engineer Intern, Video Silicon IP",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/14u?s=y",
+  "posted": "Nov 01",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "asic,silicon",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-01",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "CF Industries",
   "title": "Instrumentation and Electrical Engineer Intern",
   "location": "Claremore, OK, USA",
@@ -9463,6 +10632,57 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Cadence",
+  "title": "CST Application Engineer Intern, Silicon",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/Sz?s=y",
+  "posted": "Oct 26",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "silicon",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Cadence",
+  "title": "Software Engineering Intern, Circuit Simulation Infrastructure",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/1EP?s=y",
+  "posted": "Nov 20",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "circuit",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-21",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Caesars Entertainment",
+  "title": "SOC Cybersecurity Intern",
+  "location": "Las Vegas, NV",
+  "url": "https://go.vansh.nyc/1QQ?s=y",
+  "posted": "Nov 19",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "soc",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-03",
   "last_seen": "2026-12-27"
  },
  {
@@ -9517,20 +10737,54 @@
   "last_seen": "2026-12-27"
  },
  {
-  "company": "Coherent Corp.",
-  "title": "Electrical Engineer Intern",
-  "location": "Fremont, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4496140745",
-  "posted": "2026-12-26",
+  "company": "Cantor Fitzgerald",
+  "title": "FPGA Technology Intern",
+  "location": "New York, NY",
+  "url": "https://go.vansh.nyc/1YL?s=y",
+  "posted": "Dec 03",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
-  "hw": "electrical engineer",
+  "hw": "fpga",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Celestica",
+  "title": "Student Intern, Software & Hardware Engineer",
+  "location": "Austin, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4481910544",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
   "tier": "",
   "sources": [
    "jobspy:linkedin"
   ],
-  "first_seen": "2026-12-05",
+  "first_seen": "2026-10-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Corsair",
+  "title": "Test Automation Engineer Intern",
+  "location": "Milpitas, CA",
+  "url": "https://go.vansh.nyc/24w?s=y",
+  "posted": "Dec 17",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "test automation engineer",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-18",
   "last_seen": "2026-12-27"
  },
  {
@@ -9548,6 +10802,23 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "DRW",
+  "title": "FPGA Intern",
+  "location": "Chicago, IL",
+  "url": "https://go.vansh.nyc/5n?s=y",
+  "posted": "Jul 31",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "fpga",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
   "last_seen": "2026-12-27"
  },
  {
@@ -9619,6 +10890,23 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Element Biosciences",
+  "title": "Embedded System Intern",
+  "location": "San Diego, CA",
+  "url": "https://go.vansh.nyc/27N?s=y",
+  "posted": "Dec 22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Emerson Electric",
   "title": "Analog Hardware Engineer Intern",
   "location": "Austin, TX, USA",
@@ -9633,6 +10921,74 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Emerson Electric",
+  "title": "Hardware Engineering Intern, Digital",
+  "location": "Austin, TX",
+  "url": "https://go.vansh.nyc/1Pi?s=y",
+  "posted": "Dec 01",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "EquipmentShare",
+  "title": "Engineering Intern, Embedded",
+  "location": "Columbia, MO",
+  "url": "https://go.vansh.nyc/1q3?s=y",
+  "posted": "Nov 03",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Ericsson",
+  "title": "Verification Intern",
+  "location": "Austin, TX",
+  "url": "https://go.vansh.nyc/21e?s=y",
+  "posted": "Dec 14",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Esri",
+  "title": "ArcGIS Product Engineering Intern",
+  "location": "Redlands, CA",
+  "url": "https://go.vansh.nyc/1OV?s=y",
+  "posted": "Dec 01",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "product engineering",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-02",
   "last_seen": "2026-12-27"
  },
  {
@@ -9755,6 +11111,108 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Evolv Technologies",
+  "title": "Applied Scientist Intern, CV & Sensor Fusion",
+  "location": "Waltham, MA",
+  "url": "https://go.vansh.nyc/298?s=y",
+  "posted": "Dec 24",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "sensor",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Evolve Technology",
+  "title": "Applied Scientist Intern, CV and Sensor Fusion",
+  "location": "Waltham, MA",
+  "url": "https://go.vansh.nyc/28Q?s=y",
+  "posted": "Dec 24",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "sensor",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Falcomm",
+  "title": "AI/ML Software Engineer Undergraduate Intern, AI/CAD Integration",
+  "location": "Atlanta, GA",
+  "url": "https://go.vansh.nyc/1Bn?s=z",
+  "posted": "Nov 17",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "cad",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-11-17",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Falcomm",
+  "title": "Undergraduate AI/ML Software Engineer Intern, AI/CAD Integration",
+  "location": "Atlanta, GA",
+  "url": "https://go.vansh.nyc/1BO?s=z",
+  "posted": "Nov 17",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "cad",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-11-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "First Solar (US)",
+  "title": "Data Science Intern, Device Characterization",
+  "location": "Perrysburg, OH",
+  "url": "https://go.vansh.nyc/H7?s=z",
+  "posted": "Oct 05",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "characterization",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "FormFactor",
+  "title": "Electrical Design Automation Intern, AI & EDA Automation",
+  "location": "Livermore, CA",
+  "url": "https://go.vansh.nyc/Y8?s=y",
+  "posted": "Oct 27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "eda,electrical",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-05",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "GHD",
   "title": "Electrical/Instrumentation Drafter Intern",
   "location": "Buffalo, NY, USA",
@@ -9769,6 +11227,108 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-22",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "General Dynamics Mission Systems",
+  "title": "Linux Automation Intern, Linux Integration and Test Engineer",
+  "location": "San Antonio, TX",
+  "url": "https://go.vansh.nyc/1qr?s=y",
+  "posted": "Nov 09",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "test engineer",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "General Dynamics Mission Systems",
+  "title": "Ontology Data Analysis and Validation Intern",
+  "location": "Chantilly, VAPittsfield, MAScottsdale, AZ",
+  "url": "https://go.vansh.nyc/1pQ?s=y",
+  "posted": "Nov 09",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "validation",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "General Motors",
+  "title": "AI & Hardware Analytics Intern",
+  "location": "Milford, MIWarren, MI",
+  "url": "https://go.vansh.nyc/EF?s=y",
+  "posted": "Oct 04",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "General Motors",
+  "title": "Software Verification Engineer Intern, AV/AI Platform",
+  "location": "Warren, MI",
+  "url": "https://go.vansh.nyc/1Ir?s=y",
+  "posted": "Nov 24",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "GlobalFoundries",
+  "title": "Design Verification Engineer Intern",
+  "location": "Richardson, TX",
+  "url": "https://go.vansh.nyc/1ba?s=y",
+  "posted": "Nov 01",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "design verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "GlobalFoundries",
+  "title": "Foundation IP Design Verification Intern",
+  "location": "Santa Clara, CA",
+  "url": "https://go.vansh.nyc/CM?s=y",
+  "posted": "Oct 15",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "design verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
   "last_seen": "2026-12-27"
  },
  {
@@ -9789,6 +11349,40 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "HCSC",
+  "title": "Product Engineer Intern",
+  "location": "Chicago, ILRichardson, TX",
+  "url": "https://go.vansh.nyc/T7?s=y",
+  "posted": "Oct 25",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "product engineer",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "HPR",
+  "title": "FPGA Engineering Intern",
+  "location": "Needham, MA",
+  "url": "https://go.vansh.nyc/6R?s=y",
+  "posted": "Aug 21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "fpga",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Heidelberg Materials",
   "title": "Electrical Engineer Intern",
   "location": "Mitchell, IN, USA",
@@ -9806,6 +11400,329 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Hermeus",
+  "title": "Flight Software Engineering Intern, Simulation/Hardware-In-The-Loop",
+  "location": "Los Angeles, CA",
+  "url": "https://go.vansh.nyc/fR?s=y",
+  "posted": "Sep 28",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Hewlett Packard Enterprise",
+  "title": "ASIC Design Engineer Intern",
+  "location": "Sunnyvale, CA",
+  "url": "https://go.vansh.nyc/FM?s=y",
+  "posted": "Oct 06",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "asic",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Hewlett Packard Enterprise",
+  "title": "ASIC Engineer Intern",
+  "location": "Sunnyvale, CA",
+  "url": "https://go.vansh.nyc/Gm?s=y",
+  "posted": "Oct 08",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "asic",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Hewlett Packard Enterprise",
+  "title": "ASIC Engineer Intern",
+  "location": "Durham, NC",
+  "url": "https://go.vansh.nyc/Er?s=y",
+  "posted": "Oct 01",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "asic",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Hewlett Packard Enterprise",
+  "title": "ASIC Intern",
+  "location": "Sunnyvale, CA",
+  "url": "https://go.vansh.nyc/GQ?s=y",
+  "posted": "Oct 11",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "asic",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Hewlett Packard Enterprise",
+  "title": "ASIC Verification Engineering Intern",
+  "location": "Roseville, CA",
+  "url": "https://go.vansh.nyc/Zt?s=y",
+  "posted": "Oct 29",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "asic,verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-29",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Hewlett Packard Enterprise",
+  "title": "Hardware Engineer Intern",
+  "location": "Sunnyvale, CA",
+  "url": "https://go.vansh.nyc/1nA?s=y",
+  "posted": "Oct 05",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-09",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Hewlett Packard Enterprise",
+  "title": "Hardware Engineering Design Intern",
+  "location": "Roseville, CA",
+  "url": "https://go.vansh.nyc/c3?s=y",
+  "posted": "Oct 18",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Hewlett Packard Enterprise",
+  "title": "Hardware Engineering Intern",
+  "location": "Westford, MA",
+  "url": "https://go.vansh.nyc/1ed?s=y",
+  "posted": "Nov 03",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Hewlett Packard Enterprise",
+  "title": "Pre-Silicon Diagnostics Intern",
+  "location": "Fort Collins, CO",
+  "url": "https://go.vansh.nyc/M4?s=y",
+  "posted": "Sep 02",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "pre-silicon",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Hewlett Packard Enterprise",
+  "title": "Product Line Manager Intern, Photonics & Optical Networking",
+  "location": "Westford, MA",
+  "url": "https://go.vansh.nyc/25S?s=y",
+  "posted": "Nov 18",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "photonics",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Hewlett Packard Enterprise",
+  "title": "VLSI Design Verification Intern",
+  "location": "Fort Collins, CO",
+  "url": "https://go.vansh.nyc/GS?s=y",
+  "posted": "Oct 11",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "design verification,vlsi",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Hewlett Packard Enterprise",
+  "title": "VLSI Logic Design Intern",
+  "location": "Chippewa Falls, WI",
+  "url": "https://go.vansh.nyc/GR?s=y",
+  "posted": "Oct 11",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "logic design,vlsi",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Hewlett Packard Enterprise",
+  "title": "VLSI Logic Design Intern",
+  "location": "Fort Collins, CO",
+  "url": "https://go.vansh.nyc/GT?s=y",
+  "posted": "Oct 11",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "logic design,vlsi",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Honeywell",
+  "title": "Embedded Engineer Intern",
+  "location": "United States",
+  "url": "https://go.vansh.nyc/Ou?s=y",
+  "posted": "Aug 25",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Honeywell Aerospace",
+  "title": "Embedded Engineering Intern",
+  "location": "United States",
+  "url": "https://go.vansh.nyc/1ws?s=y",
+  "posted": "Aug 27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-12",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Honeywell Aerospace",
+  "title": "Semiconductor Engineer Intern",
+  "location": "United States",
+  "url": "https://go.vansh.nyc/1E3?s=y",
+  "posted": "Nov 19",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "semiconductor",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-20",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Hudson River Trading",
+  "title": "FPGA Verification and Developer Intern",
+  "location": "New York, NY",
+  "url": "https://go.vansh.nyc/QI?s=y",
+  "posted": "Oct 01",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "fpga,verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "IBM",
+  "title": "Microarchitecture / Software Intern 2027 - AI Accelerators Research",
+  "location": "Yorktown Heights, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4463932655",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "microarchitecture",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-10-02",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Impulse Space",
   "title": "General Application \u2013 Engineering (Full-Time + Internships)",
   "location": "San Francisco",
@@ -9820,6 +11737,91 @@
    "ashby"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Indie",
+  "title": "Design Verification Engineer Intern",
+  "location": "Aliso Viejo, CA",
+  "url": "https://go.vansh.nyc/1td?s=y",
+  "posted": "Oct 14",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "design verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-11",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Integration Innovation (i3)",
+  "title": "Embedded Systems Reverse Engineer Intern",
+  "location": "Washington, DC",
+  "url": "https://go.vansh.nyc/1AB?s=y",
+  "posted": "Nov 16",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-17",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Intel",
+  "title": "Design Verification Engineer Intern",
+  "location": "**4 locations**Austin, TXSanta Clara, CAHillsboro, ORFort Collins, CO",
+  "url": "https://go.vansh.nyc/1M3?s=y",
+  "posted": "Nov 23",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "design verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Intel",
+  "title": "Firmware Development Undergraduate Engineer Intern",
+  "location": "Santa Clara, CAHillsboro, ORFolsom, CA",
+  "url": "https://go.vansh.nyc/20J?s=y",
+  "posted": "Dec 13",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Intel",
+  "title": "Intel Foundry/PCC Semiconductor Manufacturing Student Technician \u2013 ICE Program",
+  "location": "Hillsboro, OR, USA",
+  "url": "https://www.linkedin.com/jobs/view/4481642130",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "semiconductor",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-27",
   "last_seen": "2026-12-27"
  },
  {
@@ -9857,6 +11859,91 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Ixana",
+  "title": "Embedded Hardware Engineer Intern, FPGA Design",
+  "location": "West Lafayette, IN",
+  "url": "https://go.vansh.nyc/1qS?s=y",
+  "posted": "Nov 10",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "fpga,hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "John Deere",
+  "title": "Product Engineering Student Intern",
+  "location": "Urbandale, IA",
+  "url": "https://go.vansh.nyc/1hv?s=y",
+  "posted": "Nov 04",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "product engineering",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-05",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "John Deere",
+  "title": "Software Engineer Intern, Product Engineering",
+  "location": "Waterloo, IACary, NC",
+  "url": "https://go.vansh.nyc/1mU?s=y",
+  "posted": "Oct 23",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "product engineering",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-08",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "John Deere",
+  "title": "Software Engineer Student Intern, Product Engineering",
+  "location": "Cary, NC",
+  "url": "https://go.vansh.nyc/dW?s=y",
+  "posted": "Oct 21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "product engineering",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Johns Hopkins Applied Physics Laboratory",
+  "title": "Electrical & Computer Engineer Intern, Miniature Device Technologies",
+  "location": "United States",
+  "url": "https://go.vansh.nyc/1YK?s=y",
+  "posted": "Dec 10",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electrical",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Johns Hopkins Applied Physics Laboratory",
   "title": "Electrical Engineer Internship",
   "location": "Laurel, MD, USA",
@@ -9871,6 +11958,23 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Juniper Networks",
+  "title": "HPC/AI System Admin HW/SW Service Engineer Intern",
+  "location": "All, TN",
+  "url": "https://go.vansh.nyc/8f?s=y",
+  "posted": "Oct 12",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hw",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
   "last_seen": "2026-12-27"
  },
  {
@@ -9892,6 +11996,23 @@
  },
  {
   "company": "KLA",
+  "title": "Firmware Intern",
+  "location": "Milpitas, CA",
+  "url": "https://go.vansh.nyc/1AJ?s=y",
+  "posted": "Nov 16",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "KLA",
   "title": "Optical Engineer Intern",
   "location": "Milpitas, CA, USA",
   "url": "https://simplify.jobs/jobs/click/9750e606-5a81-4a74-9492-ca1a93b10e38",
@@ -9905,6 +12026,23 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-10-01",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Keysight Technologies",
+  "title": "FPGA Design Intern",
+  "location": "Calabasas, CA",
+  "url": "https://go.vansh.nyc/hE?s=y",
+  "posted": "Oct 23",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "fpga",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
   "last_seen": "2026-12-27"
  },
  {
@@ -9956,6 +12094,23 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-10-02",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Keysight Technologies",
+  "title": "R&D Hardware Engineer Intern",
+  "location": "Santa Clara, CA",
+  "url": "https://go.vansh.nyc/ce?s=y",
+  "posted": "Oct 19",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
   "last_seen": "2026-12-27"
  },
  {
@@ -10027,6 +12182,23 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Keysight Technologies",
+  "title": "Software Verification Engineering Intern",
+  "location": "Santa Rosa, CA",
+  "url": "https://go.vansh.nyc/21G?s=y",
+  "posted": "Dec 15",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Kodiak",
   "title": "Hardware Internships - General Application",
   "location": "Mountain View, CA",
@@ -10041,6 +12213,159 @@
    "greenhouse"
   ],
   "first_seen": "2026-12-22",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "L3Harris Technologies",
+  "title": "Electrical Engineer Intern",
+  "location": "Clifton, NJ, USA",
+  "url": "https://www.linkedin.com/jobs/view/4474193134",
+  "posted": "2026-12-25",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electrical engineer",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Lanteris Space",
+  "title": "Electrical Hardware Engineering Intern, Digital",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/24T?s=y",
+  "posted": "Dec 16",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electrical,hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Legrand",
+  "title": "Firmware Engineering Intern",
+  "location": "Reno, NV",
+  "url": "https://go.vansh.nyc/1iV?s=y",
+  "posted": "Nov 04",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-05",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Lockheed Martin",
+  "title": "FPGA Engineer Intern, Security Focus",
+  "location": "Owego, NY",
+  "url": "https://go.vansh.nyc/1Ke?s=y",
+  "posted": "Nov 25",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "fpga",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Lucid Motors",
+  "title": "Infotainment SW Validation Automation Intern",
+  "location": "Newark, CA",
+  "url": "https://go.vansh.nyc/1E2?s=y",
+  "posted": "Nov 19",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "validation",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-20",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Lucid Motors",
+  "title": "OTA Test and Validation Automation Intern",
+  "location": "Newark, CA",
+  "url": "https://go.vansh.nyc/1DJ?s=y",
+  "posted": "Nov 19",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "validation",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-20",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "MACOM",
+  "title": "Linear Photonics Software Engineering Intern",
+  "location": "Hamilton Township, NJ",
+  "url": "https://go.vansh.nyc/28r?s=y",
+  "posted": "Dec 21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "photonics",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "MIT Lincoln Laboratory",
+  "title": "Research Program Intern, Homeland Sensors and Analytics",
+  "location": "Lexington, MA",
+  "url": "https://go.vansh.nyc/2ae?s=y",
+  "posted": "Dec 26",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "sensors",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "MITRE",
+  "title": "Embedded Security Intern, Electronics Prototype",
+  "location": "Bedford, MA",
+  "url": "https://go.vansh.nyc/1GA?s=y",
+  "posted": "Nov 21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electronics",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-23",
   "last_seen": "2026-12-27"
  },
  {
@@ -10096,6 +12421,57 @@
  },
  {
   "company": "Marvell",
+  "title": "Firmware Engineer Intern",
+  "location": "Santa Clara, CAWestlake Village, CA",
+  "url": "https://go.vansh.nyc/E1?s=y",
+  "posted": "Sep 29",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Marvell",
+  "title": "Functional Validation Intern",
+  "location": "Santa Clara, CABoise, IDWestborough, MA",
+  "url": "https://go.vansh.nyc/Mb?s=y",
+  "posted": "Sep 03",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "validation",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Marvell",
+  "title": "Hardware Engineer Intern",
+  "location": "Santa Clara, CA",
+  "url": "https://go.vansh.nyc/EK?s=y",
+  "posted": "Oct 04",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Marvell",
   "title": "Ph.D. Intern",
   "location": "Morrisville, NC, USA; Austin, TX, USA; Irvine, CA, USA",
   "url": "https://simplify.jobs/jobs/click/9c3c759c-4a1c-4b6f-8f1c-51e5c4fdb90d",
@@ -10109,6 +12485,40 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Marvell",
+  "title": "RTL Design Intern",
+  "location": "Santa Clara, CA",
+  "url": "https://go.vansh.nyc/1Uq?s=y",
+  "posted": "Dec 06",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "rtl",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Marvell",
+  "title": "Security Verification/Validation Engineer Intern",
+  "location": "Chandler, AZ",
+  "url": "https://go.vansh.nyc/1dy?s=y",
+  "posted": "Nov 02",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-03",
   "last_seen": "2026-12-27"
  },
  {
@@ -10129,10 +12539,27 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Marvell",
+  "title": "Synthesis and STA Intern",
+  "location": "Santa Clara, CA",
+  "url": "https://go.vansh.nyc/1Uo?s=y",
+  "posted": "Dec 06",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "sta,synthesis",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Marvell Technology",
   "title": "Ph.D. Intern - AI/ML & Design Automation",
-  "location": "Boise, ID, USA",
-  "url": "https://www.linkedin.com/jobs/view/4463931042",
+  "location": "Austin, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4463911968",
   "posted": "2026-12-26",
   "deadline": "",
   "term": "unspecified",
@@ -10142,7 +12569,41 @@
   "sources": [
    "jobspy:linkedin"
   ],
-  "first_seen": "2026-11-15",
+  "first_seen": "2026-10-02",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Marvell Technology",
+  "title": "Ph.D. Intern - AI/ML & Design Automation",
+  "location": "Westlake Village, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4463953113",
+  "posted": "2026-12-26",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-10-04",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Marvell Technology",
+  "title": "Ph.D. Intern - Advanced Packaging & Physical Integration",
+  "location": "Irvine, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4463911972",
+  "posted": "2026-12-26",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-27",
   "last_seen": "2026-12-27"
  },
  {
@@ -10197,20 +12658,37 @@
   "last_seen": "2026-12-27"
  },
  {
-  "company": "Meta",
-  "title": "Research Intern \u2014 Neural Network Training and Hardware\u2013Software Co-Design",
-  "location": "Burlingame, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4488248124",
-  "posted": "2026-12-24",
+  "company": "Microchip Technology",
+  "title": "ASIC Verification Engineer Intern",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/1F9?s=y",
+  "posted": "Nov 19",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
-  "hw": "hardware",
+  "hw": "asic,verification",
   "tier": "",
   "sources": [
-   "jobspy:linkedin"
+   "github:vanshb03-summer"
   ],
-  "first_seen": "2026-11-11",
+  "first_seen": "2026-11-21",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Micron Technology",
+  "title": "ASIC Digital Design Intern",
+  "location": "Minneapolis, MN",
+  "url": "https://go.vansh.nyc/Z8?s=y",
+  "posted": "Oct 28",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "asic,digital design",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-29",
   "last_seen": "2026-12-27"
  },
  {
@@ -10266,36 +12744,36 @@
  },
  {
   "company": "Micron Technology",
-  "title": "Intern - AI Hardware and Memory Systems",
-  "location": "Folsom, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504983947",
-  "posted": "2026-12-24",
+  "title": "HBM Memory Design Engineer Intern",
+  "location": "Richardson, TX",
+  "url": "https://go.vansh.nyc/Ev?s=y",
+  "posted": "Oct 03",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
-  "hw": "hardware",
+  "hw": "memory design",
   "tier": "",
   "sources": [
-   "jobspy:linkedin"
+   "github:vanshb03-summer"
   ],
-  "first_seen": "2026-12-24",
+  "first_seen": "2026-10-26",
   "last_seen": "2026-12-27"
  },
  {
   "company": "Micron Technology",
-  "title": "Intern - DRAM and Emerging Memory Test Development Engineer",
-  "location": "Boise, ID, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504987766",
-  "posted": "2026-12-24",
+  "title": "Intern - Design Engineer, HBM",
+  "location": "Richardson, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4480464449",
+  "posted": "2026-12-25",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
-  "hw": "test development",
+  "hw": "maybe",
   "tier": "",
   "sources": [
    "jobspy:linkedin"
   ],
-  "first_seen": "2026-12-24",
+  "first_seen": "2026-12-06",
   "last_seen": "2026-12-27"
  },
  {
@@ -10316,20 +12794,54 @@
   "last_seen": "2026-12-27"
  },
  {
-  "company": "Microsoft",
-  "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
-  "location": "Redmond, WA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4497666484",
-  "posted": "2026-12-24",
+  "company": "Micron Technology",
+  "title": "SSD Firmware Intern, CICD",
+  "location": "Longmont, CO",
+  "url": "https://go.vansh.nyc/1d7?s=y",
+  "posted": "Nov 02",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Micron Technology",
+  "title": "SSD Hardware Engineering Intern",
+  "location": "Longmont, CO",
+  "url": "https://go.vansh.nyc/1QH?s=y",
+  "posted": "Nov 16",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
   "hw": "hardware",
   "tier": "",
   "sources": [
-   "jobspy:linkedin"
+   "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Microsoft",
+  "title": "Research Intern, Firmware Security",
+  "location": "Redmond, WA",
+  "url": "https://go.vansh.nyc/1BR?s=y",
+  "posted": "Nov 17",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-18",
   "last_seen": "2026-12-27"
  },
  {
@@ -10367,6 +12879,23 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Moog",
+  "title": "Design Engineer Intern, Embedded Systems",
+  "location": "Blacksburg, VA",
+  "url": "https://go.vansh.nyc/25h?s=y",
+  "posted": "Dec 17",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Morph Labs",
   "title": "Electrical Engineer Intern",
   "location": "New York, NY, USA",
@@ -10381,6 +12910,74 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-11-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Motorola",
+  "title": "SOC Analyst Intern",
+  "location": "San Antonio, TX",
+  "url": "https://go.vansh.nyc/1Oc?s=y",
+  "posted": "Dec 01",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "soc",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Murata",
+  "title": "Test Engineering Software Development Intern",
+  "location": "United States",
+  "url": "https://go.vansh.nyc/28o?s=y",
+  "posted": "Dec 15",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "test engineering",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "Deep Learning Computer Architecture Intern",
+  "location": "Santa Clara, CA",
+  "url": "https://go.vansh.nyc/Rn?s=y",
+  "posted": "Oct 18",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "computer architecture",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "NVIDIA",
+  "title": "NVIDIA 2027 Internships: Computer Architecture",
+  "location": "Santa Clara, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4455487157",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "computer architecture",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-10-02",
   "last_seen": "2026-12-27"
  },
  {
@@ -10469,6 +13066,40 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "NVIDIA",
+  "title": "NVIDIA 2027 Internships: Hardware Verification",
+  "location": "Santa Clara, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4455474235",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware,verification",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-10-02",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "NXP",
+  "title": "HW/SW System and Application Engineer Intern",
+  "location": "Chandler, AZ",
+  "url": "https://go.vansh.nyc/19K?s=y",
+  "posted": "Nov 02",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hw",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-03",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "National Laboratory of the Rockies",
   "title": "Post Undergraduate Electrical Engineering Intern",
   "location": "Boulder, CO, USA",
@@ -10500,6 +13131,74 @@
    "smartrecruiters"
   ],
   "first_seen": "2026-10-13",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Neogen",
+  "title": "Embedded Systems Engineer Intern",
+  "location": "Oakdale, MN",
+  "url": "https://go.vansh.nyc/1Gp?s=y",
+  "posted": "Nov 22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-22",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Neuralink",
+  "title": "Firmware Engineer Intern, Robotics and Surgery Engineering",
+  "location": "South San Francisco, CA",
+  "url": "https://go.vansh.nyc/QH?s=y",
+  "posted": "Sep 24",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Nissan",
+  "title": "AI Autonomous Driving Verification & Validation Intern",
+  "location": "Santa Clara, CA",
+  "url": "https://go.vansh.nyc/bp?s=y",
+  "posted": "Oct 19",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Noblis",
+  "title": "Computer Hardware Integration Intern",
+  "location": "Virginia Beach, VASan Diego, CA",
+  "url": "https://go.vansh.nyc/1UU?s=z",
+  "posted": "Dec 08",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-12-08",
   "last_seen": "2026-12-27"
  },
  {
@@ -10571,20 +13270,140 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Nowadays",
+  "title": "Product Engineer Intern",
+  "location": "San Francisco, CA",
+  "url": "https://go.vansh.nyc/282?s=z",
+  "posted": "Dec 22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "product engineer",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "OCLC",
+  "title": "Test Engineer Intern",
+  "location": "Dublin, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4498828506",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "test engineer",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Oceaneering",
+  "title": "Cybersecurity SOC Intern",
+  "location": "Houston, TX",
+  "url": "https://go.vansh.nyc/GZ?s=y",
+  "posted": "Sep 29",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "soc",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Odys Aviation",
   "title": "Robotics & Embedded Systems Intern",
-  "location": "Long Beach, CA, USA",
-  "url": "https://simplify.jobs/jobs/click/a201939d-a1a1-491e-a0dc-18779905da32",
-  "posted": "2026-07-04",
+  "location": "Long Beach, CA",
+  "url": "https://go.vansh.nyc/1ev?s=y",
+  "posted": "Mar 26",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
   "hw": "embedded",
   "tier": "",
   "sources": [
+   "github:vanshb03-summer",
    "internlist:winter-spring"
   ],
-  "first_seen": "2026-09-18",
+  "first_seen": "2026-11-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Overview Energy",
+  "title": "Embedded Systems Intern",
+  "location": "Ashburn, VA",
+  "url": "https://go.vansh.nyc/28h?s=y",
+  "posted": "Dec 22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "PTC",
+  "title": "Full-Stack Engineering Intern, Cloud Data Management (CAD)",
+  "location": "Boston, MA",
+  "url": "https://go.vansh.nyc/1EX?s=y",
+  "posted": "Nov 19",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "cad",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-21",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Passive Logic",
+  "title": "Embedded System Engineer Intern, Wireless Product",
+  "location": "Holladay, UT",
+  "url": "https://go.vansh.nyc/1Zs?s=y",
+  "posted": "Dec 12",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Passive Logic",
+  "title": "Embedded Systems Engineer Intern, Wireless Product",
+  "location": "Holladay, UT",
+  "url": "https://go.vansh.nyc/1Yc?s=y",
+  "posted": "Dec 11",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-11",
   "last_seen": "2026-12-27"
  },
  {
@@ -10758,6 +13577,40 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Qualcomm",
+  "title": "Embedded Engineering Intern",
+  "location": "San Diego, CABoxborough, MASanta Clara, CA",
+  "url": "https://go.vansh.nyc/Rq?s=y",
+  "posted": "Oct 18",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Qualcomm",
+  "title": "Hardware Engineering Intern, CPU, GPU, SoC, Digital Design, DV",
+  "location": "**5 locations**San Diego, CAAustin, TXBoxborough, MATempe, AZSanta Clara, CA",
+  "url": "https://go.vansh.nyc/Ru?s=y",
+  "posted": "Oct 18",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "digital design,dv,hardware,soc",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Quantinuum",
   "title": "Photonic Integrated Circuit Design Intern",
   "location": "Broomfield, CO, USA",
@@ -10775,6 +13628,74 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Qube Research and Technologies",
+  "title": "FPGA Engineering Intern",
+  "location": "New York, NY",
+  "url": "https://go.vansh.nyc/1Q2?s=y",
+  "posted": "Oct 06",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "fpga",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "RTX",
+  "title": "Systems Engineer Intern, Mission Sensor Manager",
+  "location": "Cedar Rapids, IA",
+  "url": "https://go.vansh.nyc/1cT?s=y",
+  "posted": "Nov 02",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "sensor",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Ralliant",
+  "title": "System Level Verification Engineer Intern",
+  "location": "RemoteUnited States",
+  "url": "https://go.vansh.nyc/1QM?s=y",
+  "posted": "Nov 19",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Rambus",
+  "title": "System Validation Engineering Intern",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/20z?s=y",
+  "posted": "Nov 29",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "validation",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Reflect Orbital",
   "title": "Embedded Firmware Engineer Intern",
   "location": "Hawthorne, CA, USA",
@@ -10789,6 +13710,23 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Reliable Robotics Corporation",
+  "title": "FPGA Engineering Intern",
+  "location": "Mountain View, CA",
+  "url": "https://go.vansh.nyc/1za?s=y",
+  "posted": "Nov 12",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "fpga",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-14",
   "last_seen": "2026-12-27"
  },
  {
@@ -10826,6 +13764,40 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Rivian",
+  "title": "Electrical & Software Systems Intern",
+  "location": "Palo Alto, CAIrvine, CATorrance, CA",
+  "url": "https://go.vansh.nyc/1Q3?s=y",
+  "posted": "Oct 18",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electrical",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Rivian",
+  "title": "FPGA Design Intern",
+  "location": "Champaign, IL",
+  "url": "https://go.vansh.nyc/1OF?s=y",
+  "posted": "Dec 01",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "fpga",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "RoboNex 88 Technologies",
   "title": "Electrical Engineering Intern",
   "location": "New York, NY, USA",
@@ -10843,11 +13815,147 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Rockwell Automation",
+  "title": "Firmware Engineer Intern",
+  "location": "Mequon, WIEden Prairie, MN",
+  "url": "https://go.vansh.nyc/gA?s=y",
+  "posted": "Oct 21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Rockwell Automation",
+  "title": "Firmware Engineering Intern",
+  "location": "Milwaukee, WI",
+  "url": "https://go.vansh.nyc/1Ey?s=y",
+  "posted": "Nov 20",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-21",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Rockwell Automation",
+  "title": "Hardware Development Engineer Intern",
+  "location": "Mayfield Heights, OH",
+  "url": "https://go.vansh.nyc/d1?s=y",
+  "posted": "Oct 19",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "RosaicLabs",
+  "title": "CPU Design Verification Engineer Intern",
+  "location": "Austin, TXSanta Clara, CA",
+  "url": "https://go.vansh.nyc/Xn?s=y",
+  "posted": "Oct 28",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "design verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-28",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "SK Hynix Memory Solution",
+  "title": "SSD Firmware Development Engineer Intern",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/OS?s=z",
+  "posted": "Aug 30",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "STMicroelectronics",
+  "title": "ASIC Design Verification Intern, Mixed Verification Engineering",
+  "location": "Coppell, TX",
+  "url": "https://go.vansh.nyc/2aK?s=y",
+  "posted": "Dec 26",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "asic,design verification,verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "STMicroelectronics",
+  "title": "Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer",
+  "location": "Santa Clara, CA",
+  "url": "https://go.vansh.nyc/2aL?s=y",
+  "posted": "Dec 26",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "sensor",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "STMicroelectronics",
+  "title": "Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer",
+  "location": "Santa Clara, CA",
+  "url": "https://go.vansh.nyc/2aH?s=y",
+  "posted": "Dec 26",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "sensor",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "STMicroelectronics",
   "title": "Preamp Validation Engineer Intern",
   "location": "Santa Clara, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4473577246",
-  "posted": "2026-12-24",
+  "url": "https://www.linkedin.com/jobs/view/4473578169",
+  "posted": "2026-12-26",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -10857,6 +13965,125 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-09-30",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "SambaNova",
+  "title": "DFT Engineer Intern",
+  "location": "Austin, TXSan Jose, CA",
+  "url": "https://go.vansh.nyc/1JL?s=y",
+  "posted": "Nov 25",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "dft",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "SambaNova",
+  "title": "Physical Design Engineer Intern",
+  "location": "Austin, TXSan Jose, CA",
+  "url": "https://go.vansh.nyc/1JK?s=y",
+  "posted": "Nov 25",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "physical design",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "SambaNova",
+  "title": "Post-Silicon Validation Engineer Intern",
+  "location": "Austin, TXSan Jose, CA",
+  "url": "https://go.vansh.nyc/1JJ?s=y",
+  "posted": "Nov 25",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "post-silicon",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Samsung Semiconductor",
+  "title": "Architecture Research Engineer Intern, Agentic AI Workload Characterization",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/1QJ?s=y",
+  "posted": "Nov 18",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "characterization",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Samsung Semiconductor",
+  "title": "SSD Firmware Development Intern",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/1z0?s=y",
+  "posted": "Nov 13",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-14",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Samsung Semiconductor",
+  "title": "SSD Firmware Engineer Intern",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/1Cu?s=y",
+  "posted": "Nov 18",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-19",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Sandia National Laboratories",
+  "title": "Intern, R&D Graduate Year Round - Formal Verification",
+  "location": "Livermore, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503351165",
+  "posted": "2026-12-24",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "verification",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-19",
   "last_seen": "2026-12-27"
  },
  {
@@ -11183,6 +14410,142 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "SharkNinja",
+  "title": "Firmware Engineering Intern, Advanced Development",
+  "location": "Needham, MA",
+  "url": "https://go.vansh.nyc/1HJ?s=y",
+  "posted": "Nov 23",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-24",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Shield",
+  "title": "Perception Software Engineering Intern, Hardware Test",
+  "location": "Seattle, WA",
+  "url": "https://go.vansh.nyc/1Ou?s=y",
+  "posted": "Nov 05",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Siemens",
+  "title": "Infrastructure & Security Software Engineer Intern, Electronic Board Systems",
+  "location": "RemoteUnited States",
+  "url": "https://go.vansh.nyc/29m?s=y",
+  "posted": "Dec 25",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electronic",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Siemens",
+  "title": "Physical Design & Product Engineering Intern, EDA",
+  "location": "Santa Clara, CA",
+  "url": "https://go.vansh.nyc/29p?s=y",
+  "posted": "Dec 25",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "eda,physical design,product engineering",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Siemens",
+  "title": "Software Development Intern, EDA",
+  "location": "Burlington, MA",
+  "url": "https://go.vansh.nyc/29o?s=y",
+  "posted": "Dec 25",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "eda",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Siemens",
+  "title": "Software Engineer Intern, Product Engineering Software",
+  "location": "Costa Mesa, CA",
+  "url": "https://go.vansh.nyc/29k?s=y",
+  "posted": "Dec 25",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "product engineering",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Siemens Digital Industries Software",
+  "title": "Strategic Student Program Software Development Intern, Eda",
+  "location": "Burlington, MA",
+  "url": "https://go.vansh.nyc/1Zk?s=y",
+  "posted": "Dec 13",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "eda",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Siemens Digital Industries Software",
+  "title": "Strategic Student Program Software Development Intern, Eda Hav",
+  "location": "Burlington, MA",
+  "url": "https://go.vansh.nyc/1Zh?s=y",
+  "posted": "Dec 13",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "eda",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Sierra Lobo",
   "title": "Electrical Engineer Intern",
   "location": "Milan, OH, USA",
@@ -11320,6 +14683,23 @@
  },
  {
   "company": "Skydio",
+  "title": "Hardware In Loop (HIL) Software Engineer Intern",
+  "location": "San Mateo, CA",
+  "url": "https://go.vansh.nyc/1rH?s=z",
+  "posted": "Nov 10",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Skydio",
   "title": "Image Quality Intern",
   "location": "FI Tampere",
   "url": "https://jobs.ashbyhq.com/skydio/273efaaf-3425-460b-b5ec-8b8739d9a06a",
@@ -11418,6 +14798,23 @@
    "ashby"
   ],
   "first_seen": "2026-11-06",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Skydio",
+  "title": "Wireless Hardware Engineer Intern",
+  "location": "San Mateo, CA",
+  "url": "https://go.vansh.nyc/i?s=y",
+  "posted": "Oct 25",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
   "last_seen": "2026-12-27"
  },
  {
@@ -11593,23 +14990,6 @@
  {
   "company": "Skyworks",
   "title": "Product Engineering Intern",
-  "location": "Hillsboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Product-Engineering-Intern/78779-en_US",
-  "posted": "2026-10-28",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "product engineering",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-10-28",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "Skyworks",
-  "title": "Product Engineering Intern",
   "location": "Greensboro, USA    ",
   "url": "https://careers.skyworksinc.com/job/Product-Engineering-Intern/78778-en_US",
   "posted": "2026-10-28",
@@ -11622,6 +15002,23 @@
    "successfactors"
   ],
   "first_seen": "2026-10-29",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Skyworks",
+  "title": "Product Engineering Intern",
+  "location": "Hillsboro, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Product-Engineering-Intern/78779-en_US",
+  "posted": "2026-10-28",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "product engineering",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-10-28",
   "last_seen": "2026-12-27"
  },
  {
@@ -11746,23 +15143,6 @@
  {
   "company": "Skyworks",
   "title": "Test Engineering Intern",
-  "location": "Greensboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78746-en_US",
-  "posted": "2026-10-28",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "test engineering",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-10-28",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "Skyworks",
-  "title": "Test Engineering Intern",
   "location": "Richardson, USA    ",
   "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/79036-en_US",
   "posted": "2026-11-04",
@@ -11779,6 +15159,23 @@
  },
  {
   "company": "Skyworks",
+  "title": "Test Engineering Intern",
+  "location": "Greensboro, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78712-en_US",
+  "posted": "2026-10-27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "test engineering",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-10-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Skyworks",
   "title": "Validation Automation Intern",
   "location": "Hillsboro, OR, USA    ",
   "url": "https://careers.skyworksinc.com/job/Validation-Automation-Intern/79237-en_US",
@@ -11789,9 +15186,113 @@
   "hw": "validation",
   "tier": "big",
   "sources": [
+   "github:vanshb03-summer",
    "successfactors"
   ],
   "first_seen": "2026-12-10",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Solar Turbines",
+  "title": "2027 Gas Turbine Product Engineering Internship",
+  "location": "San Diego, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4441426827",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "product engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Synopsys",
+  "title": "GPU-Accelerated Design Analysis & Verification Intern",
+  "location": "Sunnyvale, CA",
+  "url": "https://go.vansh.nyc/1YF?s=y",
+  "posted": "Dec 11",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Synopsys",
+  "title": "Hardware-Assisted Verification & Agentic AI Intern",
+  "location": "Sunnyvale, CA",
+  "url": "https://go.vansh.nyc/1Xw?s=y",
+  "posted": "Dec 10",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware,verification",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "TASI Measurement",
+  "title": "Embedded Engineer Intern",
+  "location": "Kent, WA",
+  "url": "https://go.vansh.nyc/1Fr?s=y",
+  "posted": "Nov 20",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-21",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Tacit",
+  "title": "RF Hardware Intern",
+  "location": "San Francisco, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4449426328",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware,rf",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Tactile Medical",
+  "title": "Digital Firmware Engineer Intern",
+  "location": "Minneapolis, MN",
+  "url": "https://go.vansh.nyc/1SK?s=y",
+  "posted": "Dec 04",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer",
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-05",
   "last_seen": "2026-12-27"
  },
  {
@@ -11813,6 +15314,23 @@
  },
  {
   "company": "Tenstorrent",
+  "title": "Hardware Intern, Architecture, AI HW & SoC",
+  "location": "**4 locations**Austin, TXBoston, MAFort Collins, COSanta Clara, CA",
+  "url": "https://go.vansh.nyc/1qf?s=y",
+  "posted": "Oct 09",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware,hw,soc",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Tenstorrent",
   "title": "Silicon Intern",
   "location": "Boston, MA, USA; Austin, TX, USA; Santa Clara, CA, USA",
   "url": "https://simplify.jobs/jobs/click/866cf0e8-c261-4b80-aa53-fa02a597d1b3",
@@ -11826,6 +15344,193 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-10-31",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Terranova",
+  "title": "Embedded Systems Engineer Intern",
+  "location": "Berkeley, CA",
+  "url": "https://go.vansh.nyc/1YW?s=y",
+  "posted": "Dec 11",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Terranova",
+  "title": "Embedded Systems Intern",
+  "location": "Berkeley, CA",
+  "url": "https://go.vansh.nyc/1lu?s=z",
+  "posted": "Sep 25",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-11-06",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Tesla",
+  "title": "Content Integration Engineer Intern, Vehicle Firmware",
+  "location": "Palo Alto, CA",
+  "url": "https://go.vansh.nyc/1aA?s=z",
+  "posted": "Nov 02",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-11-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Tesla",
+  "title": "Embedded Software Engineer Intern, Silicon Development",
+  "location": "Palo Alto, CA",
+  "url": "https://go.vansh.nyc/1b4?s=z",
+  "posted": "Nov 02",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "silicon",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-11-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Tesla",
+  "title": "Firmware Engineer Intern, New Programs Engineering",
+  "location": "Fremont, CA",
+  "url": "https://go.vansh.nyc/1aY?s=z",
+  "posted": "Nov 02",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-11-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Tesla",
+  "title": "SI Hardware Design Verification Engineer Intern, SI Hardware",
+  "location": "Palo Alto, CA",
+  "url": "https://go.vansh.nyc/1ak?s=z",
+  "posted": "Nov 02",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "design verification,hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-11-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Tesla",
+  "title": "SI Hardware Physical Design Engineer Intern, SI Hardware",
+  "location": "Palo Alto, CA",
+  "url": "https://go.vansh.nyc/1aW?s=z",
+  "posted": "Nov 02",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware,physical design",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-11-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Tesla",
+  "title": "SI Hardware RTL Design Engineer Intern, SI Hardware",
+  "location": "Palo Alto, CA",
+  "url": "https://go.vansh.nyc/1aj?s=z",
+  "posted": "Nov 02",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware,rtl",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-11-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Tesla",
+  "title": "SI Hardware Silicon Validation Engineer Intern, SI Hardware",
+  "location": "Palo Alto, CA",
+  "url": "https://go.vansh.nyc/1am?s=z",
+  "posted": "Nov 02",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware,silicon",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-11-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Tesla",
+  "title": "SoC Firmware Engineer Intern, SI Hardware Infrastructure",
+  "location": "Austin, TX",
+  "url": "https://go.vansh.nyc/1a8?s=z",
+  "posted": "Nov 02",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware,soc",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-11-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Tesla",
+  "title": "Software Engineer Intern, SI Hardware Infrastructure",
+  "location": "Palo Alto, CA",
+  "url": "https://go.vansh.nyc/1b3?s=z",
+  "posted": "Nov 02",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-offseason"
+  ],
+  "first_seen": "2026-11-03",
   "last_seen": "2026-12-27"
  },
  {
@@ -12016,6 +15721,23 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "The Toro Company",
+  "title": "Hardware and Software Engineering Intern",
+  "location": "Perry, OK",
+  "url": "https://go.vansh.nyc/MD?s=y",
+  "posted": "Sep 09",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Thermo Fisher Scientific",
   "title": "Intern - Operations Engineering \u2013 Hardware & Software",
   "location": "Brno, Czechia",
@@ -12067,6 +15789,74 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Toshiba America Electronic Components",
+  "title": "Firmware Engineer Intern",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/1Kk?s=y",
+  "posted": "Nov 23",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Trace Labs",
+  "title": "Robotics Engineer Intern, Hardware & Software",
+  "location": "New York, NY",
+  "url": "https://go.vansh.nyc/hp?s=y",
+  "posted": "Oct 22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-25",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Trimble",
+  "title": "Firmware Engineering Intern",
+  "location": "Dayton, OH",
+  "url": "https://go.vansh.nyc/1Mn?s=y",
+  "posted": "Nov 30",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Two Sigma",
+  "title": "Hardware Engineering Intern",
+  "location": "New York, NY",
+  "url": "https://go.vansh.nyc/Jg?s=y",
+  "posted": "Sep 22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Ursa Major",
   "title": "2027 Summer Combustion Devices Intern",
   "location": "Berthoud, Colorado",
@@ -12081,6 +15871,23 @@
    "greenhouse"
   ],
   "first_seen": "2026-10-19",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Valmont",
+  "title": "Embedded Systems Engineer Intern",
+  "location": "Valley, NE",
+  "url": "https://go.vansh.nyc/1br?s=y",
+  "posted": "Nov 01",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-03",
   "last_seen": "2026-12-27"
  },
  {
@@ -12118,6 +15925,40 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "ViaSat",
+  "title": "System Test Automation Engineer Intern",
+  "location": "Germantown, MD",
+  "url": "https://go.vansh.nyc/1XJ?s=y",
+  "posted": "Dec 10",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "test automation engineer",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Viavi Solutions",
+  "title": "Digital Hardware Engineering Intern",
+  "location": "Lenexa, KS",
+  "url": "https://go.vansh.nyc/1oU?s=y",
+  "posted": "Nov 09",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Wabtec",
   "title": "Controls Engineer Intern",
   "location": "Oak Creek, WI, USA",
@@ -12132,6 +15973,23 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-10-09",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Western Digital",
+  "title": "Hardware Engineering Intern",
+  "location": "San Jose, CA",
+  "url": "https://go.vansh.nyc/1sa?s=y",
+  "posted": "Nov 10",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-10",
   "last_seen": "2026-12-27"
  },
  {
@@ -12152,6 +16010,23 @@
   "last_seen": "2026-12-27"
  },
  {
+  "company": "Xscape Photonics",
+  "title": "Firmware Development Intern",
+  "location": "Santa Clara, CA",
+  "url": "https://go.vansh.nyc/20m?s=y",
+  "posted": "Dec 14",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "firmware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-27"
+ },
+ {
   "company": "Zoox",
   "title": "Contract Student Worker  \u2013 Firmware Engineer (FW Core System Services)",
   "location": "Foster City, CA",
@@ -12169,20 +16044,105 @@
   "last_seen": "2026-12-27"
  },
  {
-  "company": "sambanova",
-  "title": "Physical Design Engineer Intern",
-  "location": "San Jose, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4506396106",
-  "posted": "2026-12-26",
+  "company": "Zoox",
+  "title": "Firmware Engineer Intern, FW Core System Services",
+  "location": "Foster City, CASan Diego, CASeattle, WA",
+  "url": "https://go.vansh.nyc/1QB?s=y",
+  "posted": "Nov 11",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
-  "hw": "physical design",
+  "hw": "firmware",
   "tier": "",
   "sources": [
-   "jobspy:linkedin"
+   "github:vanshb03-summer"
   ],
-  "first_seen": "2026-12-26",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "Zurn Elkay Water Solutions",
+  "title": "Embedded Hardware Intern",
+  "location": "Milwaukee, WI",
+  "url": "https://go.vansh.nyc/MW?s=y",
+  "posted": "Sep 24",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "hardware",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-26",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "fab2",
+  "title": "Rust Software Engineering Intern, Chip Design Tools",
+  "location": "Austin, TXSan Francisco, CA",
+  "url": "https://go.vansh.nyc/1lo?s=y",
+  "posted": "Sep 05",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "chip",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "i3",
+  "title": "Embedded Systems Reverse Engineer Intern",
+  "location": "Washington, DC",
+  "url": "https://go.vansh.nyc/1Af?s=y",
+  "posted": "Nov 16",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "embedded",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-17",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "onsemi",
+  "title": "Validation Engineer Intern",
+  "location": "Nampa, ID",
+  "url": "https://go.vansh.nyc/1nW?s=y",
+  "posted": "Sep 25",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "validation",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-11-09",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "company": "stealth-startup-community",
+  "title": "Embedded Firmware and Controls Engineer Intern",
+  "location": "Austin, TX",
+  "url": "https://go.vansh.nyc/X4?s=y",
+  "posted": "Oct 26",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "controls engineer",
+  "tier": "",
+  "sources": [
+   "github:vanshb03-summer"
+  ],
+  "first_seen": "2026-10-28",
   "last_seen": "2026-12-27"
  }
 ]
