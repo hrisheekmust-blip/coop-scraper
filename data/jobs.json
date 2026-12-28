@@ -1,5 +1,22 @@
 [
  {
+  "company": "AMETEK",
+  "title": "Electrical Engineering Intern - Summer 2027",
+  "location": "Kent, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4483100210",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-28"
+ },
+ {
   "company": "AbbVie",
   "title": "Validation Engineer Co-op",
   "location": "Worcester, MA, USA",
@@ -14,7 +31,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Advanced Energy",
@@ -31,24 +48,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "AeroFlux Innovations",
-  "title": "Hardware Engineering Intern",
-  "location": "Mayfield Heights, OH, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504751153",
-  "posted": "2026-12-27",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "hardware",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Amazon",
@@ -218,7 +218,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Anduril",
@@ -232,6 +232,7 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -249,6 +250,7 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-20",
@@ -266,6 +268,7 @@
   "hw": "firmware",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-14",
@@ -283,6 +286,7 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-15",
@@ -317,6 +321,7 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-07",
@@ -354,7 +359,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Anduril",
@@ -371,7 +376,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-08",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Anduril",
@@ -385,6 +390,7 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -402,6 +408,7 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-06",
@@ -439,7 +446,41 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
+ },
+ {
+  "company": "Applied Materials",
+  "title": "2027 Summer Electrical Engineering Intern - BS or MS (Gloucester, MA)",
+  "location": "Gloucester, MA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4484384351",
+  "posted": "2026-12-26",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "company": "Applied Materials",
+  "title": "Summer 2027 Systems Engineering Intern - Optics (Santa Clara, CA)",
+  "location": "Santa Clara, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4496180136",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "optics",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Astranis",
@@ -932,7 +973,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-09-23",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Axelera AI",
@@ -1139,40 +1180,6 @@
   "last_seen": "2026-12-28"
  },
  {
-  "company": "BAE Systems, Inc.",
-  "title": "Embedded Software Engineering Co-Op II (Summer/Fall 2027) , Navigation and Sensor Systems",
-  "location": "Cedar Rapids, IA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4463047391",
-  "posted": "2026-12-26",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "sensor",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-11-16",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "BAE Systems, Inc.",
-  "title": "Embedded Software Engineering Co-Op III (Summer/Fall 2027) , Navigation and Sensor Systems",
-  "location": "Cedar Rapids, IA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4463055339",
-  "posted": "2026-12-27",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "sensor",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-11-14",
-  "last_seen": "2026-12-27"
- },
- {
   "company": "Barry-Wehmiller",
   "title": "Validation Engineer Intern Co-op",
   "location": "Raleigh, NC, USA",
@@ -1187,7 +1194,24 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
+ },
+ {
+  "company": "BorgWarner",
+  "title": "Advanced Inverter Electrical Engineering Intern",
+  "location": "Kokomo, IN, USA",
+  "url": "https://www.linkedin.com/jobs/view/4481157884",
+  "posted": "2026-12-25",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-12",
+  "last_seen": "2026-12-28"
  },
  {
   "company": "CenterPoint Energy",
@@ -1204,7 +1228,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Charter Casting",
@@ -1221,7 +1245,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Chemours",
@@ -1238,7 +1262,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Coherent Corp.",
@@ -1255,7 +1279,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Commonwealth Fusion Systems",
@@ -1306,24 +1330,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "CrowdPlat",
-  "title": "Technical Review Intern, Aerospace and Electrical Engineering",
-  "location": "USA",
-  "url": "https://www.linkedin.com/jobs/view/4505226250",
-  "posted": "2026-12-24",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "electrical engineering",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Cummins",
@@ -1340,7 +1347,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Cummins",
@@ -1358,7 +1365,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Cummins",
@@ -1375,7 +1382,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Danfoss",
@@ -1392,7 +1399,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Emerson",
@@ -1426,7 +1433,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Empower Semiconductor",
@@ -1868,7 +1875,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Genentech",
@@ -1885,24 +1892,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "Georgia-Pacific LLC",
-  "title": "Georgia-Pacific Electrical Engineering Internship - Summer 2027 - Brewton, AL",
-  "location": "Brewton, AL, USA",
-  "url": "https://www.linkedin.com/jobs/view/4488556051",
-  "posted": "2026-12-26",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "electrical engineering",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hermeus",
@@ -2378,7 +2368,7 @@
    "github:sndsh404"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Ingredion",
@@ -2395,7 +2385,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Ingredion",
@@ -2412,7 +2402,41 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
+ },
+ {
+  "company": "KLA",
+  "title": "Chemistry R&D Intern",
+  "location": "Totowa, NJ, USA",
+  "url": "https://www.linkedin.com/jobs/view/4480687916",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "company": "Lightmatter",
+  "title": "Analog Engineering Intern - Summer 2027",
+  "location": "Mountain View, CA",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008",
+  "posted": "2026-11-19",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analog",
+  "tier": "startup",
+  "sources": [
+   "greenhouse"
+  ],
+  "first_seen": "2026-11-19",
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Lightmatter",
@@ -2429,23 +2453,6 @@
    "greenhouse"
   ],
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-28"
- },
- {
-  "company": "Lightmatter",
-  "title": "Analog Engineering Intern - Summer 2027",
-  "location": "Mountain View, CA",
-  "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
-  "posted": "2026-11-19",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "analog",
-  "tier": "startup",
-  "sources": [
-   "greenhouse"
-  ],
-  "first_seen": "2026-11-20",
   "last_seen": "2026-12-28"
  },
  {
@@ -2596,7 +2603,8 @@
   "hw": "layout",
   "tier": "startup",
   "sources": [
-   "greenhouse"
+   "greenhouse",
+   "jobspy:linkedin"
   ],
   "first_seen": "2026-11-12",
   "last_seen": "2026-12-28"
@@ -2616,7 +2624,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Lightmatter",
@@ -2667,7 +2675,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Lightmatter",
@@ -2803,7 +2811,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Mach Industries",
@@ -2908,6 +2916,23 @@
   "last_seen": "2026-12-28"
  },
  {
+  "company": "Micron Technology",
+  "title": "Physical Failure Analysis Technician - 6 Month Intern 2027",
+  "location": "Boise, ID, USA",
+  "url": "https://www.linkedin.com/jobs/view/4489575415",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "spring",
+  "rank": "A",
+  "hw": "failure analysis",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-16",
+  "last_seen": "2026-12-28"
+ },
+ {
   "company": "Midmark",
   "title": "Firmware Engineering Co-op (Spring 2027)",
   "location": "Versailles, OH",
@@ -2922,7 +2947,7 @@
    "github:sndsh404"
   ],
   "first_seen": "2026-09-17",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Muon Space",
@@ -3092,7 +3117,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-19",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nokia",
@@ -3194,7 +3219,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Pennsylvania State University",
@@ -3211,7 +3236,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Pennsylvania State University",
@@ -3229,7 +3254,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Peter Basso Associates",
@@ -3246,7 +3271,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Planet Labs",
@@ -3348,7 +3373,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-08",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Rivian",
@@ -3365,7 +3390,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Rivian and Volkswagen Group Technologies",
@@ -3382,7 +3407,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Rocket Lab",
@@ -3487,23 +3512,6 @@
   "last_seen": "2026-12-28"
  },
  {
-  "company": "SIG SAUER, Inc.",
-  "title": "Intern, Electrical/Computer Engineering, Uncrewed Systems",
-  "location": "Sanford, NC, USA",
-  "url": "https://www.linkedin.com/jobs/view/4462969618",
-  "posted": "2026-12-27",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "electrical",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-09-21",
-  "last_seen": "2026-12-27"
- },
- {
   "company": "SambaNova",
   "title": "AI Performance Engineer Intern ",
   "location": "Austin, Texas, United States; San Jose, California, United States",
@@ -3515,6 +3523,7 @@
   "hw": "maybe",
   "tier": "startup",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-25",
@@ -3671,7 +3680,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Seagate",
@@ -3841,7 +3850,7 @@
    "github:sndsh404"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Shield",
@@ -3858,7 +3867,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skydio",
@@ -4079,7 +4088,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4147,7 +4156,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4215,7 +4224,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4232,7 +4241,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4249,7 +4258,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4266,7 +4275,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4283,7 +4292,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4436,7 +4445,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4453,7 +4462,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4504,7 +4513,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4589,7 +4598,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4657,7 +4666,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4674,7 +4683,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4691,7 +4700,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4708,7 +4717,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4827,7 +4836,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4861,7 +4870,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4929,7 +4938,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4946,7 +4955,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4963,7 +4972,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -4980,7 +4989,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -5031,7 +5040,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -5218,7 +5227,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "SpaceX",
@@ -5235,7 +5244,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "SpaceX",
@@ -5283,6 +5292,7 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -5300,6 +5310,7 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
+   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
@@ -5320,7 +5331,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "TTM Technologies",
@@ -5337,24 +5348,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "TTM Technologies",
-  "title": "RF/Microwave Engineering Intern",
-  "location": "Syracuse, NY, USA",
-  "url": "https://www.linkedin.com/jobs/view/4465084697",
-  "posted": "2026-12-25",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "rf",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-10-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Teradyne",
@@ -5371,7 +5365,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "The Campbell's Company",
@@ -5389,24 +5383,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "VAA LLC",
-  "title": "Electrical Engineering Intern \u2013 Summer",
-  "location": "Minneapolis, MN, USA",
-  "url": "https://www.linkedin.com/jobs/view/4464888396",
-  "posted": "2026-12-27",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "electrical engineering",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Vannevar Labs",
@@ -5627,7 +5604,24 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
+ },
+ {
+  "company": "Vertiv",
+  "title": "Electrical Engineering Intern \u2013 Product Architecture (Summer 2027)",
+  "location": "Delaware, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4475035409",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Vertiv",
@@ -5644,7 +5638,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Western Digital",
@@ -5883,7 +5877,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "onsemi",
@@ -5938,40 +5932,6 @@
  },
  {
   "company": "sambanova",
-  "title": "Physical Design Engineer Intern",
-  "location": "San Jose, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4506396106",
-  "posted": "2026-12-26",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "physical design",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "sambanova",
-  "title": "Post-Silicon Validation Engineer Intern",
-  "location": "Austin, TX, USA",
-  "url": "https://www.linkedin.com/jobs/view/4506363668",
-  "posted": "2026-12-26",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "post-silicon",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "sambanova",
   "title": "Post-Silicon Validation Engineer Intern",
   "location": "San Jose, CA, USA",
   "url": "https://www.linkedin.com/jobs/view/4506371573",
@@ -5985,7 +5945,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "ABB",
@@ -6002,7 +5962,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "AMETEK",
@@ -6019,7 +5979,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "ASML",
@@ -6037,7 +5997,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Alliance Laundry Systems",
@@ -6054,7 +6014,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-09",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Alliance Laundry Systems",
@@ -6071,7 +6031,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-08",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Amazon",
@@ -6088,7 +6048,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-16",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Amazon",
@@ -6156,7 +6116,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Ameren",
@@ -6173,7 +6133,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-04",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Ameren",
@@ -6190,7 +6150,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Analog Devices",
@@ -6207,7 +6167,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Anduril",
@@ -6241,7 +6201,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Arconic",
@@ -6259,7 +6219,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Astera Labs",
@@ -6276,7 +6236,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "BAE Systems",
@@ -6311,7 +6271,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "BlueScope",
@@ -6328,7 +6288,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Bose",
@@ -6345,7 +6305,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Boston Dynamics",
@@ -6362,7 +6322,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Boston Dynamics",
@@ -6380,7 +6340,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Boston Dynamics",
@@ -6397,7 +6357,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Bracco",
@@ -6414,7 +6374,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Bristol Myers Squibb",
@@ -6431,7 +6391,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "CAE",
@@ -6448,7 +6408,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "CAE",
@@ -6466,7 +6426,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "CDM Smith",
@@ -6483,7 +6443,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "CLAAS",
@@ -6500,7 +6460,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "CMTA",
@@ -6517,7 +6477,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "CMTA",
@@ -6534,7 +6494,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "ChampionX",
@@ -6551,7 +6511,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Colgate-Palmolive",
@@ -6568,7 +6528,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Constellation Energy",
@@ -6585,7 +6545,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Constellation Energy",
@@ -6602,7 +6562,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "ControlTouch Systems",
@@ -6619,7 +6579,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "DGL Consulting Engineers",
@@ -6636,7 +6596,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "DMC Engineering",
@@ -6653,7 +6613,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Dana",
@@ -6670,7 +6630,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Danaher",
@@ -6687,7 +6647,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Danaher",
@@ -6705,7 +6665,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Danaher Corporation",
@@ -6722,7 +6682,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Dell Technologies",
@@ -6739,7 +6699,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-09",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Draper",
@@ -6756,7 +6716,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Draper",
@@ -6773,7 +6733,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Emerson",
@@ -6807,7 +6767,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Entrust",
@@ -6824,7 +6784,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Entrust",
@@ -6841,7 +6801,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-09",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "First Quality",
@@ -6858,7 +6818,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Framatome",
@@ -6875,7 +6835,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Franklin Electric",
@@ -6892,7 +6852,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "GAF",
@@ -6909,7 +6869,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "General Dynamics Mission Systems",
@@ -6926,7 +6886,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "General Motors",
@@ -6943,7 +6903,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Globus Medical",
@@ -6960,7 +6920,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Gorbel",
@@ -6978,7 +6938,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-22",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Green Bay Packaging",
@@ -6995,7 +6955,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hargrove",
@@ -7012,7 +6972,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hargrove",
@@ -7029,7 +6989,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hargrove",
@@ -7046,7 +7006,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hendrickson",
@@ -7063,7 +7023,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hendrickson",
@@ -7080,7 +7040,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hendrickson",
@@ -7097,7 +7057,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hershey",
@@ -7114,7 +7074,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hitachi Energy",
@@ -7131,7 +7091,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hitachi Energy",
@@ -7148,7 +7108,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-07",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hologic",
@@ -7165,7 +7125,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Honeywell",
@@ -7199,7 +7159,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-16",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Ingredion",
@@ -7216,7 +7176,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Ingredion",
@@ -7233,7 +7193,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-13",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "KION Group",
@@ -7250,7 +7210,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Keenfinity Group",
@@ -7268,7 +7228,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-24",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Kleinfelder",
@@ -7285,7 +7245,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Koch Industries",
@@ -7302,7 +7262,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-08",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Koch Industries",
@@ -7319,7 +7279,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Laminar",
@@ -7336,7 +7296,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-21",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Landis+Gyr",
@@ -7353,7 +7313,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Legence",
@@ -7370,7 +7330,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Legence",
@@ -7387,7 +7347,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "MIT Lincoln Laboratory",
@@ -7404,7 +7364,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "MIT Lincoln Laboratory",
@@ -7421,7 +7381,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "MIT Lincoln Laboratory",
@@ -7438,7 +7398,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marathon Petroleum",
@@ -7455,7 +7415,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marmon Holdings",
@@ -7472,7 +7432,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "McClure Engineering",
@@ -7489,7 +7449,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Mercury Systems",
@@ -7506,7 +7466,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Mesh Optical Technologies",
@@ -7523,7 +7483,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Muon Space",
@@ -7557,7 +7517,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Neptune Medical",
@@ -7575,7 +7535,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nexus Engineering Group",
@@ -7592,7 +7552,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nexus Engineering Group",
@@ -7609,7 +7569,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nexus Engineering Group",
@@ -7626,7 +7586,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nexus Engineering Group",
@@ -7643,7 +7603,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nidec",
@@ -7660,7 +7620,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nidec",
@@ -7677,7 +7637,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nokia",
@@ -7728,7 +7688,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nokia",
@@ -7762,7 +7722,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nokia",
@@ -7779,7 +7739,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nokia",
@@ -7796,7 +7756,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nokia",
@@ -7813,7 +7773,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nokia",
@@ -7864,7 +7824,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nokia",
@@ -7898,7 +7858,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nokia",
@@ -7915,7 +7875,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nowadays",
@@ -7932,7 +7892,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "PM Group",
@@ -7949,7 +7909,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Parsons",
@@ -7966,7 +7926,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Parsons",
@@ -7983,7 +7943,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Pella",
@@ -8000,7 +7960,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Peter Basso Associates",
@@ -8017,7 +7977,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-22",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Printpack",
@@ -8035,7 +7995,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Procter & Gamble",
@@ -8052,7 +8012,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Promega",
@@ -8069,7 +8029,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "QuEra",
@@ -8103,7 +8063,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Ralliant",
@@ -8120,7 +8080,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Ralliant",
@@ -8137,7 +8097,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Ralliant",
@@ -8154,7 +8114,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Regal Rexnord",
@@ -8171,7 +8131,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Regal Rexnord",
@@ -8188,7 +8148,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Regeneron Pharmaceuticals",
@@ -8205,7 +8165,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Rehlko",
@@ -8222,7 +8182,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-19",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Rockwell Automation",
@@ -8239,7 +8199,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Rockwell Automation",
@@ -8256,7 +8216,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Rolls-Royce Motorcars",
@@ -8273,7 +8233,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Rugged Robotics",
@@ -8290,7 +8250,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-13",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "SRI International",
@@ -8307,7 +8267,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "SSOE Group",
@@ -8324,7 +8284,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Salas O'Brien",
@@ -8341,7 +8301,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Salas O'Brien",
@@ -8358,7 +8318,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Schneider Electric",
@@ -8375,7 +8335,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Sehlhorst Equipment Services",
@@ -8392,7 +8352,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "SetPoint Medical",
@@ -8409,7 +8369,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "SharkNinja",
@@ -8426,7 +8386,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "SharkNinja",
@@ -8443,7 +8403,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Shield",
@@ -8460,7 +8420,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Shield",
@@ -8477,7 +8437,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Shield",
@@ -8494,7 +8454,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Shield AI",
@@ -8511,7 +8471,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Shield AI",
@@ -8528,7 +8488,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Shield AI",
@@ -8545,7 +8505,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8562,7 +8522,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8579,7 +8539,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8596,7 +8556,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8613,7 +8573,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8647,7 +8607,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8664,7 +8624,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8681,7 +8641,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8715,7 +8675,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8749,7 +8709,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8766,7 +8726,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8783,7 +8743,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8800,7 +8760,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8817,7 +8777,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8834,7 +8794,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8851,7 +8811,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8885,7 +8845,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8902,7 +8862,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8919,7 +8879,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -8936,7 +8896,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Sortation Labs",
@@ -8953,7 +8913,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Southern States, LLC",
@@ -8970,7 +8930,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Specter Aerospace",
@@ -8987,7 +8947,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Specter Aerospace",
@@ -9004,7 +8964,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Symbotic",
@@ -9021,7 +8981,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-09-24",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "TPC Packaging Solutions",
@@ -9038,7 +8998,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "TPC Packaging Solutions",
@@ -9055,7 +9015,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "The Vollrath Company",
@@ -9072,7 +9032,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Thermo Fisher Scientific",
@@ -9158,7 +9118,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Thermo Fisher Scientific",
@@ -9209,7 +9169,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "TreeHouse Foods",
@@ -9226,7 +9186,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "ZOLL Medical",
@@ -9243,7 +9203,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "iRhythm Technologies",
@@ -9260,7 +9220,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "nVent",
@@ -9277,7 +9237,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-10-04",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "nVent",
@@ -9294,7 +9254,7 @@
    "internlist:coop"
   ],
   "first_seen": "2026-10-07",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "ADT",
@@ -9311,7 +9271,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "AMETEK",
@@ -9328,7 +9288,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "ASML",
@@ -9345,7 +9305,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "ASML",
@@ -9362,7 +9322,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "ASML",
@@ -9379,7 +9339,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Advanced Energy",
@@ -9396,7 +9356,24 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
+ },
+ {
+  "company": "AeroFlux Innovations",
+  "title": "Electrical Engineering Intern",
+  "location": "Chelmsford, MA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504745596",
+  "posted": "2026-12-28",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
  },
  {
   "company": "AeroVironment",
@@ -9413,7 +9390,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Aerospace Corporation",
@@ -9430,7 +9407,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Aerospace Corporation",
@@ -9447,7 +9424,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Amazon",
@@ -9464,7 +9441,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Amazon",
@@ -9481,7 +9458,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Amazon",
@@ -9515,7 +9492,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Amazon",
@@ -9532,7 +9509,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Amazon",
@@ -9566,7 +9543,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Ambarella",
@@ -9634,7 +9611,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Ambarella",
@@ -9668,7 +9645,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "American Electric Power",
@@ -9685,7 +9662,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Analog Devices",
@@ -9702,7 +9679,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Analog Devices",
@@ -9719,7 +9696,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Analog Devices",
@@ -9736,7 +9713,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-10-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Analog Devices",
@@ -9753,7 +9730,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Anduril",
@@ -9770,7 +9747,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Antunes",
@@ -9787,7 +9764,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Apex Technology, Inc.",
@@ -9804,7 +9781,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Apple",
@@ -9821,7 +9798,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Apple",
@@ -9838,7 +9815,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Apple",
@@ -9855,7 +9832,7 @@
    "github:sndsh404"
   ],
   "first_seen": "2026-09-17",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Applied Visions & Software Design Solutions",
@@ -9872,7 +9849,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Arista Networks",
@@ -9889,7 +9866,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Arista Networks",
@@ -9906,7 +9883,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Arista Networks",
@@ -9940,7 +9917,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Astera Labs",
@@ -9957,7 +9934,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Astera Labs",
@@ -9974,7 +9951,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Astera Labs",
@@ -9991,7 +9968,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Astera Labs",
@@ -10008,7 +9985,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Astera Labs",
@@ -10025,7 +10002,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Astera Labs",
@@ -10042,7 +10019,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Astera Labs",
@@ -10059,7 +10036,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Astranis",
@@ -10077,7 +10054,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "BAE Systems",
@@ -10111,7 +10088,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-10-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "BGE",
@@ -10128,7 +10105,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-10-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "BRPH",
@@ -10145,7 +10122,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Badger Meter",
@@ -10162,7 +10139,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-10-24",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Badger Meter",
@@ -10179,7 +10156,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Base Power",
@@ -10196,7 +10173,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Base Power",
@@ -10213,7 +10190,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Base Power",
@@ -10230,7 +10207,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Bask Health",
@@ -10247,7 +10224,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Bloom Energy",
@@ -10264,7 +10241,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Blue Origin",
@@ -10281,7 +10258,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Blueprint AI (Mental Health)",
@@ -10298,7 +10275,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Booz Allen Hamilton",
@@ -10315,7 +10292,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Booz Allen Hamilton",
@@ -10332,24 +10309,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "BorgWarner",
-  "title": "Advanced Inverter Electrical Engineering Intern",
-  "location": "Kokomo, IN, USA",
-  "url": "https://www.linkedin.com/jobs/view/4481157884",
-  "posted": "2026-12-25",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "electrical engineering",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Bosch Home Comfort",
@@ -10366,7 +10326,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Bosch Home Comfort",
@@ -10383,7 +10343,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Brookhaven Lab",
@@ -10400,7 +10360,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "ByteDance",
@@ -10417,7 +10377,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "ByteDance",
@@ -10434,7 +10394,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-01",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "CF Industries",
@@ -10451,7 +10411,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Cadence",
@@ -10468,7 +10428,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Cadence",
@@ -10485,7 +10445,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Caesars Entertainment",
@@ -10502,7 +10462,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Canadian Solar",
@@ -10519,7 +10479,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "CannonDesign",
@@ -10536,7 +10496,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-30",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "CannonDesign",
@@ -10553,7 +10513,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-30",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Cantor Fitzgerald",
@@ -10570,24 +10530,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "Celestica",
-  "title": "Student Intern, Software & Hardware Engineer",
-  "location": "Austin, TX, USA",
-  "url": "https://www.linkedin.com/jobs/view/4481910544",
-  "posted": "2026-12-27",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "hardware",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Corsair",
@@ -10604,7 +10547,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "DPR Family of Companies",
@@ -10621,7 +10564,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "DRW",
@@ -10638,7 +10581,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "DZYNE Technologies",
@@ -10655,7 +10598,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Danaher",
@@ -10672,7 +10615,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Deft AI",
@@ -10689,7 +10632,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Element Biosciences",
@@ -10706,7 +10649,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Emerson Electric",
@@ -10723,7 +10666,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Emerson Electric",
@@ -10740,7 +10683,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "EquipmentShare",
@@ -10757,7 +10700,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Ericsson",
@@ -10774,7 +10717,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Esri",
@@ -10791,7 +10734,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Etched",
@@ -10927,7 +10870,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Evolve Technology",
@@ -10944,7 +10887,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Falcomm",
@@ -10961,7 +10904,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Falcomm",
@@ -10978,7 +10921,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "First Solar (US)",
@@ -10995,7 +10938,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "FormFactor",
@@ -11012,7 +10955,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "GHD",
@@ -11029,7 +10972,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-22",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "General Dynamics Mission Systems",
@@ -11046,7 +10989,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "General Dynamics Mission Systems",
@@ -11063,7 +11006,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "General Motors",
@@ -11080,7 +11023,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "General Motors",
@@ -11097,7 +11040,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "GlobalFoundries",
@@ -11114,7 +11057,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "GlobalFoundries",
@@ -11131,7 +11074,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Graco",
@@ -11148,7 +11091,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "HCSC",
@@ -11165,7 +11108,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "HPR",
@@ -11182,7 +11125,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Heidelberg Materials",
@@ -11199,7 +11142,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hermeus",
@@ -11216,7 +11159,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hewlett Packard Enterprise",
@@ -11233,7 +11176,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hewlett Packard Enterprise",
@@ -11250,7 +11193,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hewlett Packard Enterprise",
@@ -11267,7 +11210,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hewlett Packard Enterprise",
@@ -11284,7 +11227,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hewlett Packard Enterprise",
@@ -11301,7 +11244,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hewlett Packard Enterprise",
@@ -11318,7 +11261,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-09",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hewlett Packard Enterprise",
@@ -11335,7 +11278,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hewlett Packard Enterprise",
@@ -11352,7 +11295,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hewlett Packard Enterprise",
@@ -11369,7 +11312,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hewlett Packard Enterprise",
@@ -11386,7 +11329,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hewlett Packard Enterprise",
@@ -11403,7 +11346,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hewlett Packard Enterprise",
@@ -11420,7 +11363,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hewlett Packard Enterprise",
@@ -11437,7 +11380,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Honeywell",
@@ -11454,7 +11397,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Honeywell Aerospace",
@@ -11471,7 +11414,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Honeywell Aerospace",
@@ -11488,7 +11431,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Hudson River Trading",
@@ -11505,41 +11448,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "IBM",
-  "title": "Microarchitecture / Software Intern 2027 - AI Accelerators Research",
-  "location": "Yorktown Heights, NY, USA",
-  "url": "https://www.linkedin.com/jobs/view/4463932655",
-  "posted": "2026-12-27",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "microarchitecture",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-10-02",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "IBM",
-  "title": "Quantum Hardware Test Engineering Intern 2027",
-  "location": "Poughkeepsie, NY, USA",
-  "url": "https://www.linkedin.com/jobs/view/4471764764",
-  "posted": "2026-12-25",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "quantum hardware,test engineering",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-11-12",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Impulse Space",
@@ -11573,7 +11482,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Integration Innovation (i3)",
@@ -11590,7 +11499,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Intel",
@@ -11607,7 +11516,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Intel",
@@ -11624,7 +11533,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Intel",
@@ -11641,7 +11550,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Intel",
@@ -11658,7 +11567,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Interstates",
@@ -11675,7 +11584,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Ixana",
@@ -11692,7 +11601,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "John Deere",
@@ -11709,7 +11618,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "John Deere",
@@ -11726,7 +11635,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "John Deere",
@@ -11743,7 +11652,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Johns Hopkins Applied Physics Laboratory",
@@ -11760,7 +11669,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Johns Hopkins Applied Physics Laboratory",
@@ -11777,7 +11686,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Juniper Networks",
@@ -11794,7 +11703,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "KLA",
@@ -11811,7 +11720,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "KLA",
@@ -11828,7 +11737,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "KLA",
@@ -11842,10 +11751,11 @@
   "hw": "optical engineer",
   "tier": "",
   "sources": [
-   "internlist:winter-spring"
+   "internlist:winter-spring",
+   "jobspy:linkedin"
   ],
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Keysight Technologies",
@@ -11862,7 +11772,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Keysight Technologies",
@@ -11879,7 +11789,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Keysight Technologies",
@@ -11896,7 +11806,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-10-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Keysight Technologies",
@@ -11913,7 +11823,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-10-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Keysight Technologies",
@@ -11930,7 +11840,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Keysight Technologies",
@@ -11947,7 +11857,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-10-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Keysight Technologies",
@@ -11964,7 +11874,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Keysight Technologies",
@@ -11981,7 +11891,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-22",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Keysight Technologies",
@@ -11998,7 +11908,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-23",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Keysight Technologies",
@@ -12015,7 +11925,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Kodiak",
@@ -12049,7 +11959,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "L3Harris Technologies",
@@ -12066,7 +11976,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Lanteris Space",
@@ -12083,7 +11993,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Legrand",
@@ -12100,7 +12010,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Lockheed Martin",
@@ -12117,7 +12027,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Lucid Motors",
@@ -12134,7 +12044,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Lucid Motors",
@@ -12151,7 +12061,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "MACOM",
@@ -12168,7 +12078,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "MIT Lincoln Laboratory",
@@ -12185,7 +12095,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "MITRE",
@@ -12202,7 +12112,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marvell",
@@ -12219,7 +12129,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marvell",
@@ -12236,7 +12146,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marvell",
@@ -12253,7 +12163,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marvell",
@@ -12270,7 +12180,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marvell",
@@ -12287,7 +12197,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marvell",
@@ -12304,7 +12214,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marvell",
@@ -12321,7 +12231,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marvell",
@@ -12338,7 +12248,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marvell",
@@ -12355,7 +12265,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marvell",
@@ -12372,7 +12282,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marvell",
@@ -12389,24 +12299,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "Marvell Technology",
-  "title": "Ph.D. Intern - AI/ML & Design Automation",
-  "location": "Westborough, MA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4463933024",
-  "posted": "2026-12-27",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "maybe",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-10-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marvell Technology",
@@ -12423,13 +12316,13 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-10-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marvell Technology",
   "title": "Ph.D. Intern - AI/ML & Design Automation",
-  "location": "Irvine, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4463928066",
+  "location": "Westborough, MA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4463933024",
   "posted": "2026-12-27",
   "deadline": "",
   "term": "unspecified",
@@ -12439,14 +12332,14 @@
   "sources": [
    "jobspy:linkedin"
   ],
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "first_seen": "2026-10-02",
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Marvell Technology",
   "title": "Ph.D. Intern - Advanced Packaging & Physical Integration",
-  "location": "Burlington, VT, USA",
-  "url": "https://www.linkedin.com/jobs/view/4463926086",
+  "location": "Austin, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4463933027",
   "posted": "2026-12-27",
   "deadline": "",
   "term": "unspecified",
@@ -12456,8 +12349,8 @@
   "sources": [
    "jobspy:linkedin"
   ],
-  "first_seen": "2026-10-05",
-  "last_seen": "2026-12-27"
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
  },
  {
   "company": "MatX",
@@ -12491,7 +12384,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "MediaTek",
@@ -12508,7 +12401,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Microchip Technology",
@@ -12525,7 +12418,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Micron Technology",
@@ -12542,7 +12435,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Micron Technology",
@@ -12559,7 +12452,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-22",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Micron Technology",
@@ -12576,7 +12469,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-22",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Micron Technology",
@@ -12593,7 +12486,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Micron Technology",
@@ -12610,24 +12503,24 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Micron Technology",
-  "title": "Intern - Design Engineer, HBM",
-  "location": "Richardson, TX, USA",
-  "url": "https://www.linkedin.com/jobs/view/4480464449",
+  "title": "Intern - Semiconductor Global Category Supplier Management",
+  "location": "San Jose, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4481110656",
   "posted": "2026-12-25",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
-  "hw": "maybe",
+  "hw": "semiconductor",
   "tier": "",
   "sources": [
    "jobspy:linkedin"
   ],
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "first_seen": "2026-10-21",
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Micron Technology",
@@ -12644,7 +12537,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-24",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Micron Technology",
@@ -12661,7 +12554,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Micron Technology",
@@ -12678,7 +12571,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Microsoft",
@@ -12695,7 +12588,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Mill",
@@ -12712,7 +12605,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Monolithic Power Systems",
@@ -12746,7 +12639,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Morph Labs",
@@ -12763,7 +12656,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Motorola",
@@ -12780,7 +12673,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Murata",
@@ -12797,7 +12690,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "NVIDIA",
@@ -12814,7 +12707,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "NVIDIA",
@@ -12831,7 +12724,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-10-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "NVIDIA",
@@ -12848,7 +12741,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-10-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "NVIDIA",
@@ -12865,7 +12758,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-10-01",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "NVIDIA",
@@ -12882,7 +12775,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "NVIDIA",
@@ -12899,7 +12792,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-10-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "NVIDIA",
@@ -12916,7 +12809,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-10-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "NXP",
@@ -12933,7 +12826,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "National Laboratory of the Rockies",
@@ -12950,7 +12843,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Navitas Semiconductor",
@@ -12984,7 +12877,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-22",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Neuralink",
@@ -13001,7 +12894,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nissan",
@@ -13018,7 +12911,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Noblis",
@@ -13035,7 +12928,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Nokia",
@@ -13120,24 +13013,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-27"
- },
- {
-  "company": "OCLC",
-  "title": "Test Engineer Intern",
-  "location": "Dublin, OH, USA",
-  "url": "https://www.linkedin.com/jobs/view/4498828506",
-  "posted": "2026-12-27",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "test engineer",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Oceaneering",
@@ -13154,7 +13030,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Odys Aviation",
@@ -13172,7 +13048,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Overview Energy",
@@ -13189,7 +13065,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "PTC",
@@ -13206,7 +13082,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Passive Logic",
@@ -13223,7 +13099,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Passive Logic",
@@ -13240,7 +13116,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Pennsylvania State University",
@@ -13257,7 +13133,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Periodic Labs",
@@ -13274,7 +13150,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Prosidian Consulting",
@@ -13291,7 +13167,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "PsiQuantum",
@@ -13427,7 +13303,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Qualcomm",
@@ -13444,7 +13320,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Quantinuum",
@@ -13461,7 +13337,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Qube Research and Technologies",
@@ -13478,7 +13354,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "RTX",
@@ -13495,7 +13371,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Ralliant",
@@ -13512,7 +13388,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Rambus",
@@ -13529,7 +13405,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Reflect Orbital",
@@ -13546,7 +13422,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Reliable Robotics Corporation",
@@ -13563,7 +13439,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Renesas",
@@ -13614,7 +13490,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Rivian",
@@ -13631,14 +13507,14 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "RoboNex 88 Technologies",
-  "title": "Electrical Engineer Intern",
+  "title": "Electrical Engineer Interns",
   "location": "New York, NY, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504741570",
-  "posted": "2026-12-27",
+  "url": "https://www.linkedin.com/jobs/view/4504751344",
+  "posted": "2026-12-28",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
@@ -13647,8 +13523,8 @@
   "sources": [
    "jobspy:linkedin"
   ],
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Rockwell Automation",
@@ -13665,7 +13541,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Rockwell Automation",
@@ -13682,7 +13558,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Rockwell Automation",
@@ -13699,7 +13575,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "RosaicLabs",
@@ -13716,7 +13592,24 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
+ },
+ {
+  "company": "SIG SAUER, Inc.",
+  "title": "Intern, Electrical/Computer Engineering, Uncrewed Systems",
+  "location": "Sanford, NC, USA",
+  "url": "https://www.linkedin.com/jobs/view/4462969618",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electrical",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-09-21",
+  "last_seen": "2026-12-28"
  },
  {
   "company": "SK Hynix Memory Solution",
@@ -13733,7 +13626,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "STMicroelectronics",
@@ -13750,7 +13643,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "STMicroelectronics",
@@ -13767,7 +13660,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "STMicroelectronics",
@@ -13784,7 +13677,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "STMicroelectronics",
@@ -13801,7 +13694,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-09-30",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "SambaNova",
@@ -13818,7 +13711,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "SambaNova",
@@ -13835,7 +13728,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "SambaNova",
@@ -13852,7 +13745,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Samsung Semiconductor",
@@ -13869,7 +13762,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Samsung Semiconductor",
@@ -13886,7 +13779,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Samsung Semiconductor",
@@ -13903,7 +13796,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Schweitzer Engineering Laboratories",
@@ -13920,7 +13813,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-23",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Seagate",
@@ -14243,7 +14136,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Shield",
@@ -14260,7 +14153,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Siemens",
@@ -14277,7 +14170,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Siemens",
@@ -14294,7 +14187,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Siemens",
@@ -14311,7 +14204,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Siemens",
@@ -14328,7 +14221,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Siemens Digital Industries Software",
@@ -14345,7 +14238,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Siemens Digital Industries Software",
@@ -14362,7 +14255,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Sierra Lobo",
@@ -14379,7 +14272,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skydio",
@@ -14515,7 +14408,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skydio",
@@ -14634,7 +14527,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Skyworks",
@@ -14809,23 +14702,6 @@
  {
   "company": "Skyworks",
   "title": "Product Engineering Intern",
-  "location": "Greensboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Product-Engineering-Intern/78778-en_US",
-  "posted": "2026-10-28",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "product engineering",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-10-29",
-  "last_seen": "2026-12-28"
- },
- {
-  "company": "Skyworks",
-  "title": "Product Engineering Intern",
   "location": "Hillsboro, USA    ",
   "url": "https://careers.skyworksinc.com/job/Product-Engineering-Intern/78779-en_US",
   "posted": "2026-10-28",
@@ -14838,6 +14714,23 @@
    "successfactors"
   ],
   "first_seen": "2026-10-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "company": "Skyworks",
+  "title": "Product Engineering Intern",
+  "location": "Greensboro, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Product-Engineering-Intern/78778-en_US",
+  "posted": "2026-10-28",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "product engineering",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-10-29",
   "last_seen": "2026-12-28"
  },
  {
@@ -14962,6 +14855,23 @@
  {
   "company": "Skyworks",
   "title": "Test Engineering Intern",
+  "location": "Greensboro, USA    ",
+  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78746-en_US",
+  "posted": "2026-10-28",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "test engineering",
+  "tier": "big",
+  "sources": [
+   "successfactors"
+  ],
+  "first_seen": "2026-10-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "company": "Skyworks",
+  "title": "Test Engineering Intern",
   "location": "Richardson, USA    ",
   "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/79036-en_US",
   "posted": "2026-11-04",
@@ -14978,23 +14888,6 @@
  },
  {
   "company": "Skyworks",
-  "title": "Test Engineering Intern",
-  "location": "Greensboro, USA    ",
-  "url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78712-en_US",
-  "posted": "2026-10-27",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "test engineering",
-  "tier": "big",
-  "sources": [
-   "successfactors"
-  ],
-  "first_seen": "2026-10-27",
-  "last_seen": "2026-12-28"
- },
- {
-  "company": "Skyworks",
   "title": "Validation Automation Intern",
   "location": "Hillsboro, OR, USA    ",
   "url": "https://careers.skyworksinc.com/job/Validation-Automation-Intern/79237-en_US",
@@ -15005,9 +14898,27 @@
   "hw": "validation",
   "tier": "big",
   "sources": [
+   "github:vanshb03-summer",
    "successfactors"
   ],
   "first_seen": "2026-12-10",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "company": "Structavia Consulting Engineers",
+  "title": "Electrical Engineer Intern",
+  "location": "Chelmsford, MA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504753205",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electrical engineer",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-28",
   "last_seen": "2026-12-28"
  },
  {
@@ -15025,7 +14936,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Synopsys",
@@ -15042,7 +14953,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "TASI Measurement",
@@ -15059,7 +14970,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Tacit",
@@ -15076,7 +14987,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Tactile Medical",
@@ -15094,7 +15005,7 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Tenstorrent",
@@ -15111,7 +15022,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Tenstorrent",
@@ -15128,7 +15039,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Tenstorrent",
@@ -15145,7 +15056,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Terranova",
@@ -15162,7 +15073,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Terranova",
@@ -15179,7 +15090,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Tesla",
@@ -15196,7 +15107,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Tesla",
@@ -15213,7 +15124,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Tesla",
@@ -15230,7 +15141,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Tesla",
@@ -15247,7 +15158,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Tesla",
@@ -15264,7 +15175,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Tesla",
@@ -15281,7 +15192,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Tesla",
@@ -15298,7 +15209,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Tesla",
@@ -15315,7 +15226,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Tesla",
@@ -15332,7 +15243,7 @@
    "github:vanshb03-offseason"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Texas Instruments",
@@ -15468,7 +15379,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Texas Instruments",
@@ -15485,7 +15396,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-09-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Texas Instruments",
@@ -15519,7 +15430,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-10-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "The Toro Company",
@@ -15536,7 +15447,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Thermo Fisher Scientific",
@@ -15604,7 +15515,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Trace Labs",
@@ -15621,7 +15532,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Trimble",
@@ -15638,7 +15549,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Two Sigma",
@@ -15655,7 +15566,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Ursa Major",
@@ -15675,6 +15586,23 @@
   "last_seen": "2026-12-28"
  },
  {
+  "company": "VAA LLC",
+  "title": "Electrical Engineering Intern \u2013 Summer",
+  "location": "Minneapolis, MN, USA",
+  "url": "https://www.linkedin.com/jobs/view/4464888396",
+  "posted": "2026-12-27",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "electrical engineering",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-28"
+ },
+ {
   "company": "Valmont",
   "title": "Embedded Systems Engineer Intern",
   "location": "Valley, NE",
@@ -15689,7 +15617,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Vast",
@@ -15740,7 +15668,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Viavi Solutions",
@@ -15757,7 +15685,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Wabtec",
@@ -15774,7 +15702,7 @@
    "internlist:winter-spring"
   ],
   "first_seen": "2026-10-09",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Western Digital",
@@ -15791,7 +15719,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Western Digital",
@@ -15825,7 +15753,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Zoox",
@@ -15859,7 +15787,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "Zurn Elkay Water Solutions",
@@ -15876,7 +15804,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "fab2",
@@ -15893,7 +15821,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "i3",
@@ -15910,7 +15838,7 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "company": "onsemi",
@@ -15927,7 +15855,24 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-11-09",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
+ },
+ {
+  "company": "sambanova",
+  "title": "Physical Design Engineer Intern",
+  "location": "San Jose, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4506396106",
+  "posted": "2026-12-26",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "physical design",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-28"
  },
  {
   "company": "sambanova",
@@ -15944,7 +15889,24 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
+ },
+ {
+  "company": "sambanova",
+  "title": "Post-Silicon Validation Engineer Intern",
+  "location": "Austin, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4506363668",
+  "posted": "2026-12-26",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "post-silicon",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-28"
  },
  {
   "company": "stealth-startup-community",
@@ -15961,6 +15923,6 @@
    "github:vanshb03-summer"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  }
 ]
