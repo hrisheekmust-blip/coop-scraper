@@ -232,7 +232,6 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -250,7 +249,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-20",
@@ -268,7 +266,6 @@
   "hw": "firmware",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-14",
@@ -286,7 +283,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-15",
@@ -321,7 +317,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-07",
@@ -390,7 +385,6 @@
   "hw": "electrical engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -408,7 +402,6 @@
   "hw": "test engineer",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-10-06",
@@ -2049,12 +2042,12 @@
  },
  {
   "company": "Hermeus",
-  "title": "Mission Systems Engineering Intern - Spring/Summer 2027",
+  "title": "Mission Systems Engineering Intern - Summer 2027",
   "location": "Atlanta, GA",
   "url": "https://jobs.lever.co/hermeus/9229aa88-f54d-4ecd-85ee-b31f53b4207d",
   "posted": "1788453301",
   "deadline": "",
-  "term": "spring",
+  "term": "summer",
   "rank": "A",
   "hw": "maybe",
   "tier": "startup",
@@ -2105,7 +2098,7 @@
   "url": "https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796",
   "posted": "1788401279",
   "deadline": "",
-  "term": "spring",
+  "term": "summer",
   "rank": "A",
   "hw": "maybe",
   "tier": "startup",
@@ -2151,7 +2144,7 @@
  },
  {
   "company": "Hermeus",
-  "title": "Structures Engineering Intern - Spring/Summer/Fall 2027",
+  "title": "Structures Engineering Intern - Spring/Fall 2027",
   "location": "Los Angeles, CA",
   "url": "https://jobs.lever.co/hermeus/6b65768c-a8b2-4c77-8d5f-f407e32bb878",
   "posted": "1788310249",
@@ -2168,7 +2161,7 @@
  },
  {
   "company": "Hermeus",
-  "title": "Structures/Mechanical Engineering Intern - Spring/Fall 2027",
+  "title": "Structures/Mechanical Engineering Intern - Fall 2027",
   "location": "Atlanta, GA",
   "url": "https://jobs.lever.co/hermeus/60b5d40a-1065-4bd2-8c72-6b2fb69d4761",
   "posted": "1788311076",
@@ -2185,7 +2178,7 @@
  },
  {
   "company": "Hermeus",
-  "title": "Subsystem Test Engineering Intern - Spring/Summer 2027",
+  "title": "Subsystem Test Engineering Intern - Summer 2027",
   "location": "Atlanta, GA",
   "url": "https://jobs.lever.co/hermeus/643fd7b7-9015-43a1-aa2b-a54f117b403c",
   "posted": "1788277568",
@@ -3479,8 +3472,8 @@
  {
   "company": "Rocket Lab",
   "title": "Electrical Engineering Intern Summer 2027",
-  "location": "Pasadena, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
+  "location": "Long Beach, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
   "posted": "2026-12-29",
   "deadline": "",
   "term": "summer",
@@ -3496,8 +3489,8 @@
  {
   "company": "Rocket Lab",
   "title": "Electrical Engineering Intern Summer 2027",
-  "location": "Long Beach, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990683003",
+  "location": "Pasadena, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7998598003",
   "posted": "2026-12-29",
   "deadline": "",
   "term": "summer",
@@ -3573,7 +3566,6 @@
   "hw": "maybe",
   "tier": "startup",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-25",
@@ -5012,8 +5004,8 @@
   "company": "Skyworks",
   "title": "RFIC Design | 6-month Summer/Fall Co-op (June '27 - Dec '27)",
   "location": "Andover, MA, USA    ",
-  "url": "https://careers.skyworksinc.com/job/RFIC-Design-6-month-SummerFall-Co-op-%28June-&apos;27-Dec-&apos;27%29/78472-en_US",
-  "posted": "2026-09-22",
+  "url": "https://careers.skyworksinc.com/job/RFIC-Design-6-month-SummerFall-Co-op-%28June-&apos;27-Dec-&apos;27%29/79239-en_US",
+  "posted": "2026-12-11",
   "deadline": "",
   "term": "spring",
   "rank": "A",
@@ -5022,7 +5014,7 @@
   "sources": [
    "successfactors"
   ],
-  "first_seen": "2026-09-22",
+  "first_seen": "2026-12-30",
   "last_seen": "2026-12-30"
  },
  {
@@ -5411,7 +5403,6 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-09-17",
@@ -5429,7 +5420,6 @@
   "hw": "silicon",
   "tier": "big",
   "sources": [
-   "github:hardware-internships-2027",
    "greenhouse"
   ],
   "first_seen": "2026-11-05",
@@ -10448,57 +10438,6 @@
  },
  {
   "company": "Blue Origin",
-  "title": "2026 Intern Conversion - Electronics/Electrical Systems Engineer I",
-  "location": "9 Locations",
-  "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Electronics-Electrical-Systems-Engineer-I_R70292",
-  "posted": "Posted 30+ Days Ago",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "electrical,electronics",
-  "tier": "big",
-  "sources": [
-   "workday"
-  ],
-  "first_seen": "2026-09-18",
-  "last_seen": "2026-12-30"
- },
- {
-  "company": "Blue Origin",
-  "title": "2026 Intern Conversion - Materials and Process Engineer I",
-  "location": "9 Locations",
-  "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Materials-and-Process-Engineer-I_R70281",
-  "posted": "Posted 30+ Days Ago",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "process engineer",
-  "tier": "big",
-  "sources": [
-   "workday"
-  ],
-  "first_seen": "2026-09-18",
-  "last_seen": "2026-12-30"
- },
- {
-  "company": "Blue Origin",
-  "title": "2026 Intern Conversion - Test Engineer I",
-  "location": "9 Locations",
-  "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/XMLNAME-2026-Intern-Conversion---Test-Engineer-I_R70271",
-  "posted": "Posted 30+ Days Ago",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "test engineer",
-  "tier": "big",
-  "sources": [
-   "workday"
-  ],
-  "first_seen": "2026-09-18",
-  "last_seen": "2026-12-30"
- },
- {
-  "company": "Blue Origin",
   "title": "Materials & Process Engineer 2 Intern",
   "location": "Washington, USA",
   "url": "https://simplify.jobs/jobs/click/e510c48f-d226-46d7-8a6d-ced7c2714f6d",
@@ -10510,23 +10449,6 @@
   "tier": "",
   "sources": [
    "internlist:winter-spring"
-  ],
-  "first_seen": "2026-09-18",
-  "last_seen": "2026-12-30"
- },
- {
-  "company": "Blue Origin",
-  "title": "Materials & Process Engineer II - 2026 Intern Conversion",
-  "location": "Greater Seattle Area",
-  "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Greater-Seattle-Area/Materials---Process-Engineer-II---2026-Intern-Conversion_R72376-1",
-  "posted": "Posted 30+ Days Ago",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "process engineer",
-  "tier": "big",
-  "sources": [
-   "workday"
   ],
   "first_seen": "2026-09-18",
   "last_seen": "2026-12-30"
@@ -15135,7 +15057,6 @@
   "hw": "validation",
   "tier": "big",
   "sources": [
-   "github:vanshb03-summer",
    "successfactors"
   ],
   "first_seen": "2026-12-10",

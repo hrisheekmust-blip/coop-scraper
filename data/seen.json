@@ -294,7 +294,7 @@
 },
 "https://jobs.lever.co/hermeus/643fd7b7-9015-43a1-aa2b-a54f117b403c": {
 "first_seen": "2026-09-17",
-"title": "Subsystem Test Engineering Intern - Spring/Summer 2027",
+"title": "Subsystem Test Engineering Intern - Summer 2027",
 "company": "Hermeus",
 "desc": ""
 },
@@ -1396,7 +1396,7 @@
 },
 "https://jobs.lever.co/hermeus/9229aa88-f54d-4ecd-85ee-b31f53b4207d": {
 "first_seen": "2026-09-18",
-"title": "Mission Systems Engineering Intern - Spring/Summer 2027",
+"title": "Mission Systems Engineering Intern - Summer 2027",
 "company": "Hermeus",
 "desc": ""
 },
@@ -1414,7 +1414,7 @@
 },
 "https://jobs.lever.co/hermeus/6b65768c-a8b2-4c77-8d5f-f407e32bb878": {
 "first_seen": "2026-09-18",
-"title": "Structures Engineering Intern - Spring/Summer/Fall 2027",
+"title": "Structures Engineering Intern - Spring/Fall 2027",
 "company": "Hermeus",
 "desc": ""
 },
@@ -3952,7 +3952,7 @@
 },
 "https://jobs.lever.co/hermeus/60b5d40a-1065-4bd2-8c72-6b2fb69d4761": {
 "first_seen": "2026-09-18",
-"title": "Structures/Mechanical Engineering Intern - Spring/Fall 2027",
+"title": "Structures/Mechanical Engineering Intern - Fall 2027",
 "company": "Hermeus",
 "desc": ""
 },
@@ -33606,6 +33606,12 @@
 "first_seen": "2026-12-30",
 "title": "Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)",
 "company": "Woven by Toyota",
+"desc": ""
+},
+"https://careers.skyworksinc.com/job/RFIC-Design-6-month-SummerFall-Co-op-%28June-&apos;27-Dec-&apos;27%29/79239-en_US": {
+"first_seen": "2026-12-30",
+"title": "RFIC Design | 6-month Summer/Fall Co-op (June '27 - Dec '27)",
+"company": "Skyworks",
 "desc": ""
 }
 }
