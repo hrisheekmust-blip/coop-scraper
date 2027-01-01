@@ -1,15 +1,8 @@
 # New postings — 2027-01-01
 
-6 new of 926 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
+0 new of 926 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
 
-| Rank | Term | Company | Role | Location | Posted | Link |
-|---|---|---|---|---|---|---|
-| B | coop-unspecified | Nutrien | Electrical/Instrumentation Co-op | Aurora, NC, USA | 2026-12-28 | [apply](https://simplify.jobs/jobs/click/f5d4ac68-767c-4148-92ca-c9fd827405d9) |
-| B | coop-unspecified | Boehringer Ingelheim | Maintenance Reliability Co-op | Gainesville, GA, USA | 2026-12-28 | [apply](https://simplify.jobs/jobs/click/fec4514c-cbf4-4620-94f2-83983357dd4d) |
-| B | coop-unspecified | CNH Industrial | Test Engineer Co-op |  | 2026-12-31 | [apply](https://simplify.jobs/jobs/click/7cb52a4b-ac6f-424c-b699-3725e71dad87) |
-| B | coop-unspecified | Boston Dynamics | Systems Test Engineer Co-Op | Waltham, MA, USA | 2026-12-31 | [apply](https://www.linkedin.com/jobs/view/4507853144) |
-| B | coop-unspecified | Precision Castpart | Product Engineering Co-Op | California, IN, USA | 2026-12-31 | [apply](https://www.linkedin.com/jobs/view/4505767333) |
-| A | spring | Ekergy Energy | Electronics Intern - Winter/Spring 2027 | Irvine, CA, USA | 2027-01-01 | [apply](https://www.linkedin.com/jobs/view/4506553779) |
+_nothing new today_
 
 ## All tracked
 
@@ -866,8 +859,8 @@
 | C | unspecified | Skydio | Systems Engineering Intern | San Mateo, California, United States | 2026-12-11 | [apply](https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a) |
 | C | unspecified | Skydio | UX Product Design Intern | San Mateo, California, United States | 2026-11-06 | [apply](https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1) |
 | C | unspecified | Skydio | Wireless Hardware Engineer Intern | San Mateo, CA | Oct 25 | [apply](https://go.vansh.nyc/i?s=y) |
-| C | unspecified | Skyworks | Analog Design Engineering Intern | Apopka, USA     | 2026-10-27 | [apply](https://careers.skyworksinc.com/job/Analog-Design-Engineering-Intern/78736-en_US) |
 | C | unspecified | Skyworks | Analog Design Engineering Intern | San Jose, USA     | 2026-10-29 | [apply](https://careers.skyworksinc.com/job/Analog-Design-Engineering-Intern/78771-en_US) |
+| C | unspecified | Skyworks | Analog Design Engineering Intern | Apopka, USA     | 2026-10-27 | [apply](https://careers.skyworksinc.com/job/Analog-Design-Engineering-Intern/78736-en_US) |
 | C | unspecified | Skyworks | Analog Design Intern | Austin, TX, USA     | 2026-08-18 | [apply](https://careers.skyworksinc.com/job/Analog-Design-Intern/78173-en_US) |
 | C | unspecified | Skyworks | Analog Design Intern | Chandler, USA     | 2026-10-27 | [apply](https://careers.skyworksinc.com/job/Analog-Design-Intern/78718-en_US) |
 | C | unspecified | Skyworks | Analog/Mixed-Signal Intern | Nashua, NH, USA     | 2026-09-30 | [apply](https://careers.skyworksinc.com/job/AnalogMixed-Signal-Intern/78414-en_US) |
