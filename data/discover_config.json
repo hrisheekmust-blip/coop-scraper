@@ -6,12 +6,6 @@
   "tier": "big"
  },
  {
-  "name": "Cirrus Logic",
-  "ats": "greenhouse",
-  "token": "cirruslogic",
-  "tier": "big"
- },
- {
   "name": "Lattice Semiconductor",
   "ats": "greenhouse",
   "token": "lattice",
@@ -33,12 +27,6 @@
   "name": "BAE Systems",
   "ats": "phenom",
   "base": "https://jobs.baesystems.com",
-  "tier": "big"
- },
- {
-  "name": "General Dynamics Mission Systems",
-  "ats": "icims",
-  "base": "https://careers-gdms.icims.com",
   "tier": "big"
  },
  {
@@ -172,6 +160,12 @@
   "ats": "lever",
   "token": "eliyan",
   "tier": "startup"
+ },
+ {
+  "name": "Credo",
+  "ats": "ashby",
+  "token": "credo",
+  "tier": "big"
  },
  {
   "name": "Lumotive",

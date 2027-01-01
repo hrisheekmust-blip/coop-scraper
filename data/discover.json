@@ -121,19 +121,19 @@
     "ats": "phenom",
     "tried": "https://jobs.keysight.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "IncompleteRead: IncompleteRead(0 bytes read)"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://jobs.keysight.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "IncompleteRead: IncompleteRead(0 bytes read)"
    },
    {
     "ats": "eightfold",
     "tried": "https://jobs.keysight.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "HTTPError: HTTP Error 403: Forbidden"
    }
   ]
  },
@@ -190,19 +190,19 @@
     "ats": "phenom",
     "tried": "https://careers.amd.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "URLError: <urlopen error timed out>"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://careers.amd.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "URLError: <urlopen error timed out>"
    },
    {
     "ats": "eightfold",
     "tried": "https://careers.amd.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "URLError: <urlopen error timed out>"
    }
   ]
  },
@@ -211,7 +211,7 @@
    {
     "ats": "successfactors_csb",
     "base": "https://careers.skyworksinc.com",
-    "n": 271
+    "n": 236
    }
   ],
   "tried": [
@@ -224,7 +224,7 @@
    {
     "ats": "successfactors_csb",
     "base": "https://careers.skyworksinc.com",
-    "n": 271
+    "n": 236
    }
   ]
  },
@@ -275,18 +275,25 @@
   ]
  },
  "Cirrus Logic": {
-  "ok": [
-   {
-    "ats": "greenhouse",
-    "token": "cirruslogic",
-    "n": 14
-   }
-  ],
+  "ok": [],
   "tried": [
    {
-    "ats": "greenhouse",
-    "token": "cirruslogic",
-    "n": 14
+    "ats": "phenom",
+    "tried": "https://careers.cirrus.com",
+    "n": -1,
+    "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
+   },
+   {
+    "ats": "successfactors_csb",
+    "tried": "https://careers.cirrus.com",
+    "n": -1,
+    "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
+   },
+   {
+    "ats": "eightfold",
+    "tried": "https://careers.cirrus.com",
+    "n": -1,
+    "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
    }
   ]
  },
@@ -326,13 +333,13 @@
     "ats": "successfactors_csb",
     "tried": "https://gf.com/careers",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "HTTPError: HTTP Error 504: Gateway Timeout"
    },
    {
     "ats": "eightfold",
     "tried": "https://gf.com/careers",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "HTTPError: HTTP Error 504: Gateway Timeout"
    }
   ]
  },
@@ -355,7 +362,7 @@
     "ats": "eightfold",
     "tried": "https://careers.tsmc.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 403: Forbidden"
+    "err": "HTTPError: HTTP Error 404: Not Found"
    }
   ]
  },
@@ -410,14 +417,14 @@
    {
     "ats": "greenhouse",
     "token": "lattice",
-    "n": 2
+    "n": 14
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "lattice",
-    "n": 2
+    "n": 14
    }
   ]
  },
@@ -564,14 +571,14 @@
    {
     "ats": "smartrecruiters",
     "slug": "westerndigital",
-    "n": 348
+    "n": 352
    }
   ],
   "tried": [
    {
     "ats": "smartrecruiters",
     "slug": "westerndigital",
-    "n": 348
+    "n": 352
    }
   ]
  },
@@ -580,7 +587,7 @@
    {
     "ats": "successfactors_csb",
     "base": "https://seagatecareers.com",
-    "n": 202
+    "n": 201
    }
   ],
   "tried": [
@@ -593,7 +600,7 @@
    {
     "ats": "successfactors_csb",
     "base": "https://seagatecareers.com",
-    "n": 202
+    "n": 201
    }
   ]
  },
@@ -673,19 +680,19 @@
     "ats": "phenom",
     "tried": "https://jobs.mks.com",
     "n": -1,
-    "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    "err": "HTTPError: HTTP Error 403: Forbidden"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://jobs.mks.com",
     "n": -1,
-    "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    "err": "HTTPError: HTTP Error 403: Forbidden"
    },
    {
     "ats": "eightfold",
     "tried": "https://jobs.mks.com",
     "n": -1,
-    "err": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
    }
   ]
  },
@@ -924,30 +931,37 @@
    {
     "ats": "phenom",
     "base": "https://jobs.baesystems.com",
-    "n": 351
+    "n": 333
    }
   ],
   "tried": [
    {
     "ats": "phenom",
     "base": "https://jobs.baesystems.com",
-    "n": 351
+    "n": 333
    }
   ]
  },
  "General Dynamics Mission Systems": {
-  "ok": [
-   {
-    "ats": "icims",
-    "base": "https://careers-gdms.icims.com",
-    "n": 52
-   }
-  ],
+  "ok": [],
   "tried": [
    {
-    "ats": "icims",
-    "base": "https://careers-gdms.icims.com",
-    "n": 52
+    "ats": "phenom",
+    "tried": "https://gdmissionsystems.com/careers",
+    "n": -1,
+    "err": "HTTPError: HTTP Error 410: Gone"
+   },
+   {
+    "ats": "successfactors_csb",
+    "tried": "https://gdmissionsystems.com/careers",
+    "n": -1,
+    "err": "HTTPError: HTTP Error 410: Gone"
+   },
+   {
+    "ats": "eightfold",
+    "tried": "https://gdmissionsystems.com/careers",
+    "n": -1,
+    "err": "HTTPError: HTTP Error 404: Not Found"
    }
   ]
  },
@@ -1096,19 +1110,19 @@
     "ats": "phenom",
     "tried": "https://jobs.dell.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 500: Internal Server Error"
+    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://jobs.dell.com",
     "n": -1,
-    "err": "TimeoutError: The read operation timed out"
+    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
    },
    {
     "ats": "eightfold",
     "tried": "https://jobs.dell.com",
     "n": -1,
-    "err": "TimeoutError: The read operation timed out"
+    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
    }
   ]
  },
@@ -1117,14 +1131,14 @@
    {
     "ats": "greenhouse",
     "token": "hp",
-    "n": 27
+    "n": 26
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "hp",
-    "n": 27
+    "n": 26
    }
   ]
  },
@@ -1317,14 +1331,14 @@
    {
     "ats": "smartrecruiters",
     "slug": "navitas",
-    "n": 53
+    "n": 35
    }
   ],
   "tried": [
    {
     "ats": "smartrecruiters",
     "slug": "navitas",
-    "n": 53
+    "n": 35
    }
   ]
  },
@@ -1485,7 +1499,7 @@
     "ats": "eightfold",
     "tried": "https://www.nokia.com/about-us/careers",
     "n": -1,
-    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "err": "HTTPError: HTTP Error 404: Not Found"
    }
   ]
  },
@@ -1540,14 +1554,14 @@
    {
     "ats": "smartrecruiters",
     "slug": "aristanetworks",
-    "n": 220
+    "n": 185
    }
   ],
   "tried": [
    {
     "ats": "smartrecruiters",
     "slug": "aristanetworks",
-    "n": 220
+    "n": 185
    }
   ]
  },
@@ -1558,19 +1572,19 @@
     "ats": "phenom",
     "tried": "https://careers.garmin.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "HTTPError: HTTP Error 405: Method Not Allowed"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://careers.garmin.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "HTTPError: HTTP Error 405: Method Not Allowed"
    },
    {
     "ats": "eightfold",
     "tried": "https://careers.garmin.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
    }
   ]
  },
@@ -1687,14 +1701,14 @@
    {
     "ats": "smartrecruiters",
     "slug": "wabtec",
-    "n": 697
+    "n": 630
    }
   ],
   "tried": [
    {
     "ats": "smartrecruiters",
     "slug": "wabtec",
-    "n": 697
+    "n": 630
    }
   ]
  },
@@ -1703,14 +1717,14 @@
    {
     "ats": "greenhouse",
     "token": "formlabs",
-    "n": 286
+    "n": 300
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "formlabs",
-    "n": 286
+    "n": 300
    }
   ]
  },
@@ -1723,14 +1737,14 @@
    {
     "ats": "greenhouse",
     "token": "markforged",
-    "n": 1
+    "n": 5
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "markforged",
-    "n": 1
+    "n": 5
    }
   ]
  },
@@ -1766,14 +1780,14 @@
    {
     "ats": "phenom",
     "base": "https://jobs.thermofisher.com",
-    "n": 155
+    "n": 132
    }
   ],
   "tried": [
    {
     "ats": "phenom",
     "base": "https://jobs.thermofisher.com",
-    "n": 155
+    "n": 132
    }
   ]
  },
@@ -1790,14 +1804,14 @@
    {
     "ats": "greenhouse",
     "token": "toast",
-    "n": 282
+    "n": 283
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "toast",
-    "n": 282
+    "n": 283
    }
   ]
  },
@@ -1810,14 +1824,14 @@
    {
     "ats": "greenhouse",
     "token": "lightmatter",
-    "n": 89
+    "n": 76
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "lightmatter",
-    "n": 89
+    "n": 76
    }
   ]
  },
@@ -1869,14 +1883,14 @@
    {
     "ats": "ashby",
     "token": "whoop",
-    "n": 105
+    "n": 66
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "whoop",
-    "n": 105
+    "n": 66
    }
   ]
  },
@@ -1889,14 +1903,14 @@
    {
     "ats": "lever",
     "token": "rapidmicrobio",
-    "n": 9
+    "n": 7
    }
   ],
   "tried": [
    {
     "ats": "lever",
     "token": "rapidmicrobio",
-    "n": 9
+    "n": 7
    }
   ]
  },
@@ -1913,14 +1927,14 @@
    {
     "ats": "ashby",
     "token": "cerebras",
-    "n": 108
+    "n": 109
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "cerebras",
-    "n": 108
+    "n": 109
    }
   ]
  },
@@ -1933,14 +1947,14 @@
    {
     "ats": "ashby",
     "token": "etched",
-    "n": 118
+    "n": 129
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "etched",
-    "n": 118
+    "n": 129
    }
   ]
  },
@@ -1949,14 +1963,14 @@
    {
     "ats": "ashby",
     "token": "d-matrix",
-    "n": 38
+    "n": 39
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "d-matrix",
-    "n": 38
+    "n": 39
    }
   ]
  },
@@ -1965,14 +1979,14 @@
    {
     "ats": "ashby",
     "token": "matx",
-    "n": 38
+    "n": 54
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "matx",
-    "n": 38
+    "n": 54
    }
   ]
  },
@@ -1981,14 +1995,14 @@
    {
     "ats": "greenhouse",
     "token": "tenstorrent",
-    "n": 144
+    "n": 140
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "tenstorrent",
-    "n": 144
+    "n": 140
    }
   ]
  },
@@ -2021,14 +2035,14 @@
    {
     "ats": "ashby",
     "token": "axelera",
-    "n": 16
+    "n": 29
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "axelera",
-    "n": 16
+    "n": 29
    }
   ]
  },
@@ -2037,14 +2051,14 @@
    {
     "ats": "ashby",
     "token": "fractile",
-    "n": 20
+    "n": 19
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "fractile",
-    "n": 20
+    "n": 19
    }
   ]
  },
@@ -2077,14 +2091,14 @@
    {
     "ats": "ashby",
     "token": "normalcomputing",
-    "n": 37
+    "n": 32
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "normalcomputing",
-    "n": 37
+    "n": 32
    }
   ]
  },
@@ -2105,20 +2119,32 @@
    {
     "ats": "lever",
     "token": "eliyan",
-    "n": 23
+    "n": 20
    }
   ],
   "tried": [
    {
     "ats": "lever",
     "token": "eliyan",
-    "n": 23
+    "n": 20
    }
   ]
  },
  "Credo": {
-  "ok": [],
-  "tried": []
+  "ok": [
+   {
+    "ats": "ashby",
+    "token": "credo",
+    "n": 25
+   }
+  ],
+  "tried": [
+   {
+    "ats": "ashby",
+    "token": "credo",
+    "n": 25
+   }
+  ]
  },
  "Ranovus": {
   "ok": [],
@@ -2133,14 +2159,14 @@
    {
     "ats": "lever",
     "token": "lumotive",
-    "n": 9
+    "n": 14
    }
   ],
   "tried": [
    {
     "ats": "lever",
     "token": "lumotive",
-    "n": 9
+    "n": 14
    }
   ]
  },
@@ -2245,14 +2271,14 @@
    {
     "ats": "smartrecruiters",
     "slug": "kioxia",
-    "n": 33
+    "n": 30
    }
   ],
   "tried": [
    {
     "ats": "smartrecruiters",
     "slug": "kioxia",
-    "n": 33
+    "n": 30
    }
   ]
  },
@@ -2369,14 +2395,14 @@
    {
     "ats": "ashby",
     "token": "rain",
-    "n": 47
+    "n": 46
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "rain",
-    "n": 47
+    "n": 46
    }
   ]
  },
@@ -2465,14 +2491,14 @@
    {
     "ats": "greenhouse",
     "token": "epirus",
-    "n": 46
+    "n": 43
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "epirus",
-    "n": 46
+    "n": 43
    }
   ]
  },
@@ -2491,19 +2517,19 @@
     "ats": "phenom",
     "tried": "https://careers.jhuapl.edu",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "URLError: <urlopen error timed out>"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://careers.jhuapl.edu",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "URLError: <urlopen error timed out>"
    },
    {
     "ats": "eightfold",
     "tried": "https://careers.jhuapl.edu",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "URLError: <urlopen error timed out>"
    }
   ]
  },
@@ -2526,7 +2552,7 @@
     "ats": "eightfold",
     "tried": "https://sandia.jobs",
     "n": -1,
-    "err": "HTTPError: HTTP Error 504: Gateway Time-out"
+    "err": "HTTPError: HTTP Error 404: NOT FOUND"
    }
   ]
  },
@@ -2558,14 +2584,14 @@
    {
     "ats": "smartrecruiters",
     "slug": "llnl",
-    "n": 180
+    "n": 205
    }
   ],
   "tried": [
    {
     "ats": "smartrecruiters",
     "slug": "llnl",
-    "n": 180
+    "n": 205
    }
   ]
  },
@@ -2574,14 +2600,14 @@
    {
     "ats": "phenom",
     "base": "https://www.jpl.jobs",
-    "n": 16
+    "n": 13
    }
   ],
   "tried": [
    {
     "ats": "phenom",
     "base": "https://www.jpl.jobs",
-    "n": 16
+    "n": 13
    }
   ]
  },
@@ -2592,19 +2618,19 @@
     "ats": "phenom",
     "tried": "https://careers.leidos.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 403: Forbidden"
+    "err": "HTTPError: HTTP Error 404: Not Found"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://careers.leidos.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 403: Forbidden"
+    "err": "JSONDecodeError: Expecting value: line 2 column 1 (char 2)"
    },
    {
     "ats": "eightfold",
     "tried": "https://careers.leidos.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 403: Forbidden"
+    "err": "JSONDecodeError: Expecting value: line 2 column 1 (char 2)"
    }
   ]
  },
@@ -2627,7 +2653,7 @@
     "ats": "eightfold",
     "tried": "https://careers.textron.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "HTTPError: HTTP Error 404: NOT FOUND"
    }
   ]
  },
@@ -2644,14 +2670,14 @@
    {
     "ats": "ashby",
     "token": "ultra",
-    "n": 3
+    "n": 4
    }
   ],
   "tried": [
    {
     "ats": "ashby",
     "token": "ultra",
-    "n": 3
+    "n": 4
    }
   ]
  },
@@ -2699,14 +2725,14 @@
    {
     "ats": "lever",
     "token": "palantir",
-    "n": 303
+    "n": 315
    }
   ],
   "tried": [
    {
     "ats": "lever",
     "token": "palantir",
-    "n": 303
+    "n": 315
    }
   ]
  },
@@ -2715,14 +2741,14 @@
    {
     "ats": "lever",
     "token": "hermeus",
-    "n": 78
+    "n": 79
    }
   ],
   "tried": [
    {
     "ats": "lever",
     "token": "hermeus",
-    "n": 78
+    "n": 79
    }
   ]
  },
@@ -2739,14 +2765,14 @@
    {
     "ats": "greenhouse",
     "token": "machindustries",
-    "n": 188
+    "n": 202
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "machindustries",
-    "n": 188
+    "n": 202
    }
   ]
  }
