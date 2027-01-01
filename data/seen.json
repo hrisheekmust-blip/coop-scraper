@@ -635,8 +635,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-09-18",
-"title": "Hardware Development Engineer Intern, Summer 2027",
-"company": "Amazon.com",
+"title": "Design and Verification Engineering Co-Op, Spring 2027,",
+"company": "Teradyne",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4468697840": {
@@ -33852,6 +33852,36 @@
 "first_seen": "2027-01-01",
 "title": "Electronics Intern - Winter/Spring 2027",
 "company": "Ekergy Energy",
+"desc": ""
+},
+"https://go.vansh.nyc/2dZ": {
+"first_seen": "2027-01-01",
+"title": "Software Engineer Intern, Power Electronics",
+"company": "Jabil",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507874086": {
+"first_seen": "2027-01-01",
+"title": "Design Verification Engineer Intern",
+"company": "sambanova",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507866375": {
+"first_seen": "2027-01-01",
+"title": "DFT Engineer Intern",
+"company": "sambanova",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507840888": {
+"first_seen": "2027-01-01",
+"title": "Cloud Hardware Development Engineer intern, Summer 2027",
+"company": "Amazon Web Services (AWS)",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507869272": {
+"first_seen": "2027-01-01",
+"title": "DFT Engineer Intern",
+"company": "sambanova",
 "desc": ""
 }
 }
