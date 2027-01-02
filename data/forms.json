@@ -33142,7 +33142,7 @@
 "company": "Formlabs",
 "role": "Manufacturing Engineering Intern (Winter/Spring 2027)",
 "link": "https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817",
-"attempted": 1798848311,
+"attempted": 1798851015,
 "apply_url": "https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -40667,7 +40667,7 @@
 "company": "Quantinuum",
 "role": "Photonic Integrated Circuit Design Intern",
 "link": "https://simplify.jobs/jobs/click/7c5b5c68-c8bb-439a-8e46-f121d04eec2a",
-"attempted": 1798848311,
+"attempted": 1798851015,
 "apply_url": "https://jobs.eu.lever.co/quantinuum/ef4b4db2-4ce1-47f5-bfd1-12dfc8a90107/apply?lever-source=Simplify",
 "portal": "lever",
 "error": "ValueError: no company/id in url",
@@ -68814,7 +68814,7 @@
 "company": "Hermeus",
 "role": "Loads & Dynamics Engineering Intern - Summer 2027",
 "link": "https://jobs.lever.co/hermeus/29c10a11-aa02-4d64-83d0-00001cbd3ac0",
-"attempted": 1798590844,
+"attempted": 1798851015,
 "apply_url": "https://jobs.lever.co/hermeus/29c10a11-aa02-4d64-83d0-00001cbd3ac0/apply",
 "portal": "lever",
 "fields": [
@@ -69372,7 +69372,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T00:34Z"
+"fetched": "2027-01-02T00:50Z"
 },
 "ec102b89e4c0b8e7": {
 "company": "onsemi",
@@ -74688,7 +74688,7 @@
 "company": "Micron Technology",
 "role": "Intern - Design Engineer, HBM",
 "link": "https://www.linkedin.com/jobs/view/4474268526",
-"attempted": 1793294237,
+"attempted": 1798851015,
 "apply_url": "https://www.linkedin.com/jobs/view/4474268526",
 "portal": "linkedin",
 "fields": null,
@@ -74929,7 +74929,7 @@
 "company": "Figure AI",
 "role": "Special Projects Intern [Winter 2027]",
 "link": "https://job-boards.greenhouse.io/figureai/jobs/4694889006",
-"attempted": 1798590844,
+"attempted": 1798851015,
 "apply_url": "https://boards.greenhouse.io/figureai/jobs/4694889006",
 "portal": "greenhouse",
 "fields": [
@@ -75034,7 +75034,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T00:34Z"
+"fetched": "2027-01-02T00:50Z"
 },
 "9cd85967ead6527e": {
 "company": "RTX",
@@ -75327,7 +75327,7 @@
 "company": "Figure AI",
 "role": "Mechanical Engineer Intern [Winter 2027]",
 "link": "https://job-boards.greenhouse.io/figureai/jobs/4303098006",
-"attempted": 1798590844,
+"attempted": 1798851015,
 "apply_url": "https://boards.greenhouse.io/figureai/jobs/4303098006",
 "portal": "greenhouse",
 "fields": [
@@ -75400,7 +75400,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T00:34Z"
+"fetched": "2027-01-02T00:50Z"
 },
 "a3d4ce43191df6d5": {
 "company": "Figure AI",
@@ -76294,7 +76294,7 @@
 "company": "Anduril Industries",
 "role": "Winter 2027 Electrical Engineer Co-op",
 "link": "https://www.linkedin.com/jobs/view/4467907026",
-"attempted": 1798743128,
+"attempted": 1798851015,
 "apply_url": "https://www.linkedin.com/jobs/view/4467907026",
 "portal": "linkedin",
 "fields": null,
@@ -97589,7 +97589,7 @@
 "company": "TTM Technologies",
 "role": "Electrical Engineering Internship",
 "link": "https://www.linkedin.com/jobs/view/4466354393",
-"attempted": 1798743128,
+"attempted": 1798851015,
 "apply_url": "https://www.linkedin.com/jobs/view/4466354393",
 "portal": "linkedin",
 "fields": null,
@@ -112936,7 +112936,7 @@
 "company": "Formlabs",
 "role": "Hardware Systems Integration Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
-"attempted": 1798848311,
+"attempted": 1798851015,
 "apply_url": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -134577,7 +134577,7 @@
 "company": "Vannevar Labs",
 "role": "MBA Intern Summer 2027 (Mission Lead - Clearance Required)",
 "link": "https://job-boards.greenhouse.io/vannevarlabs/jobs/5240982007",
-"attempted": 1798590844,
+"attempted": 1798851015,
 "apply_url": "https://boards.greenhouse.io/vannevarlabs/jobs/5240982007",
 "portal": "greenhouse",
 "fields": [
@@ -134718,7 +134718,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T00:34Z"
+"fetched": "2027-01-02T00:50Z"
 },
 "72ead51c9043296a": {
 "company": "Saronic",
@@ -150415,7 +150415,7 @@
 "company": "Formlabs",
 "role": "Electrical Engineering Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
-"attempted": 1798848311,
+"attempted": 1798851015,
 "apply_url": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150425,7 +150425,7 @@
 "company": "Formlabs",
 "role": "Hardware R&D Engineering Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
-"attempted": 1798848311,
+"attempted": 1798851015,
 "apply_url": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150435,7 +150435,7 @@
 "company": "Formlabs",
 "role": "Hardware Reliability Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
-"attempted": 1798848311,
+"attempted": 1798851015,
 "apply_url": "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -193750,7 +193750,7 @@
 "company": "sambanova",
 "role": "Physical Design Engineer Intern",
 "link": "https://www.linkedin.com/jobs/view/4506396106",
-"attempted": 1798492561,
+"attempted": 1798851015,
 "apply_url": "https://www.linkedin.com/jobs/view/4506396106",
 "portal": "linkedin",
 "fields": null,
@@ -195397,7 +195397,7 @@
 "company": "Zimmer Biomet",
 "role": "2027 Spring Co-Op, Surgical Development Engineer (Hardware/Electrical Engineering Focus)",
 "link": "https://www.linkedin.com/jobs/view/4499057545",
-"attempted": 1798760511,
+"attempted": 1798851015,
 "apply_url": "https://www.linkedin.com/jobs/view/4499057545",
 "portal": "linkedin",
 "fields": null,
@@ -195673,7 +195673,7 @@
 "company": "CNH Industrial",
 "role": "Test Engineer Co-op",
 "link": "https://simplify.jobs/jobs/click/7cb52a4b-ac6f-424c-b699-3725e71dad87",
-"attempted": 1798763031,
+"attempted": 1798851015,
 "apply_url": "https://join.cnh.com/job/Wichita-Test-Engineer-Co-Op-KS-67201/5504-en_US/?ats=successfactors&utm_source=Simplify",
 "portal": "successfactors",
 "fields": null,
@@ -195683,7 +195683,7 @@
 "company": "Nutrien",
 "role": "Electrical/Instrumentation Co-op",
 "link": "https://simplify.jobs/jobs/click/f5d4ac68-767c-4148-92ca-c9fd827405d9",
-"attempted": 1798763031,
+"attempted": 1798851015,
 "apply_url": "https://jobs.nutrien.com/North-America/job/Aurora-Co-op-Student,-ElectricalInstrumentation-NC-27806/33319-en_US/?ats=successfactors&utm_source=Simplify",
 "portal": "successfactors",
 "fields": null,
@@ -195786,5 +195786,75 @@
 "fields": null,
 "error": "form not public for this portal",
 "li_checked": true
+},
+"d5bb23f27b78d3b4": {
+"company": "sambanova",
+"role": "Design Verification Engineer Intern",
+"link": "https://www.linkedin.com/jobs/view/4507866373",
+"attempted": 1798851015,
+"apply_url": "https://www.linkedin.com/jobs/view/4507866373",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"32d72f9bd0f2d410": {
+"company": "Chick-fil-A Western Center Blvd",
+"role": "Intern - Electrical Engineering",
+"link": "https://www.linkedin.com/jobs/view/4507936090",
+"attempted": 1798851015,
+"apply_url": "https://www.linkedin.com/jobs/view/4507936090",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"5030b7125223b0b7": {
+"company": "Chick-fil-A Western Center Blvd",
+"role": "Intern - Electrical Engineering",
+"link": "https://www.linkedin.com/jobs/view/4507921788",
+"attempted": 1798851015,
+"apply_url": "https://www.linkedin.com/jobs/view/4507921788",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"c6f7692c222f6397": {
+"company": "IBM",
+"role": "AI Native Hardware & Software Codesign internship 2027",
+"link": "https://www.linkedin.com/jobs/view/4505759735",
+"attempted": 1798851015,
+"apply_url": "https://www.linkedin.com/jobs/view/4505759735",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"0587fc64cb07934c": {
+"company": "IBM",
+"role": "AI Native Hardware & Software Codesign internship 2027",
+"link": "https://www.linkedin.com/jobs/view/4505758765",
+"attempted": 1798851015,
+"apply_url": "https://www.linkedin.com/jobs/view/4505758765",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"7a4a5d432cb3741c": {
+"company": "RoboNex 88 Technologies",
+"role": "Electrical Engineering Intern",
+"link": "https://www.linkedin.com/jobs/view/4505799969",
+"attempted": 1798851015,
+"apply_url": "https://www.linkedin.com/jobs/view/4505799969",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"33b7ab819edb4742": {
+"company": "National Laboratory of the Rockies",
+"role": "Post Undergraduate (Fixed term) Intern \u2013 Electrical Engineering",
+"link": "https://www.linkedin.com/jobs/view/4467774618",
+"attempted": 1798851015,
+"apply_url": "https://www.linkedin.com/jobs/view/4467774618",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
 }
 }
