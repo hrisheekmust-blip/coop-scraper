@@ -33142,7 +33142,7 @@
 "company": "Formlabs",
 "role": "Manufacturing Engineering Intern (Winter/Spring 2027)",
 "link": "https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817",
-"attempted": 1798909996,
+"attempted": 1798911800,
 "apply_url": "https://careers.formlabs.com/job/8161817/apply/?gh_jid=8161817",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -38470,7 +38470,7 @@
 "company": "Rehlko",
 "role": "Electrical Engineering Spring/Fall Co-op 2027",
 "link": "https://www.linkedin.com/jobs/view/4468364843",
-"attempted": 1797215310,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4468364843",
 "portal": "linkedin",
 "fields": null,
@@ -40667,7 +40667,7 @@
 "company": "Quantinuum",
 "role": "Photonic Integrated Circuit Design Intern",
 "link": "https://simplify.jobs/jobs/click/7c5b5c68-c8bb-439a-8e46-f121d04eec2a",
-"attempted": 1798909996,
+"attempted": 1798911800,
 "apply_url": "https://jobs.eu.lever.co/quantinuum/ef4b4db2-4ce1-47f5-bfd1-12dfc8a90107/apply?lever-source=Simplify",
 "portal": "lever",
 "error": "ValueError: no company/id in url",
@@ -42340,7 +42340,7 @@
 "company": "Safran Defense & Space, Inc.",
 "role": "Electrical Engineering Internship",
 "link": "https://www.linkedin.com/jobs/view/4468655985",
-"attempted": 1795474069,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4468655985",
 "portal": "linkedin",
 "fields": null,
@@ -42946,7 +42946,7 @@
 "company": "Neuralink",
 "role": "Electrical Engineer Intern, Implant Embedded Systems",
 "link": "https://www.linkedin.com/jobs/view/4457624870",
-"attempted": 1797215310,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4457624870",
 "portal": "linkedin",
 "fields": null,
@@ -71603,7 +71603,7 @@
 "company": "Infineon Technologies",
 "role": "Internship - Analog Mixed-Signal Design",
 "link": "https://www.linkedin.com/jobs/view/4362974948",
-"attempted": 1797183067,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4362974948",
 "portal": "linkedin",
 "fields": null,
@@ -73326,7 +73326,7 @@
 "company": "Amazon",
 "role": "Hardware Development Engineer Intern/Co-Op, ROBOTICS - 2027",
 "link": "https://www.linkedin.com/jobs/view/4465375181",
-"attempted": 1798743128,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4465375181",
 "portal": "linkedin",
 "fields": null,
@@ -77061,11 +77061,12 @@
 "company": "Mission Technologies, a division of HII",
 "role": "Systems Test Engineer (SkillBridge Intern) - 26005",
 "link": "https://www.linkedin.com/jobs/view/4439904005",
-"attempted": 1791428366,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4439904005",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 },
 "bb1feea135afd19b": {
 "company": "Collins Aerospace",
@@ -82099,7 +82100,7 @@
 "company": "Seagate",
 "role": "Intern, Advanced Media R&D Characterization and Recording Physicist",
 "link": "https://seagatecareers.com/job/Intern%2C-Advanced-Media-R&amp;D-Characterization-and-Recording-Physicist/15300-en_US",
-"attempted": 1798802430,
+"attempted": 1798911800,
 "apply_url": "https://seagatecareers.com/job/Intern%2C-Advanced-Media-R&amp;D-Characterization-and-Recording-Physicist/15300-en_US",
 "portal": "other",
 "fields": null,
@@ -82119,7 +82120,7 @@
 "company": "Amazon",
 "role": "Hardware Development Engineer Intern, Summer 2027",
 "link": "https://www.linkedin.com/jobs/view/4479503872",
-"attempted": 1798743128,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4479503872",
 "portal": "linkedin",
 "fields": null,
@@ -82130,7 +82131,7 @@
 "company": "Amazon",
 "role": "Hardware Development Engineer Intern, Summer 2027",
 "link": "https://www.linkedin.com/jobs/view/4479521062",
-"attempted": 1798743128,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4479521062",
 "portal": "linkedin",
 "fields": null,
@@ -98058,7 +98059,7 @@
 "company": "Skyworks",
 "role": "Test Engineering Intern",
 "link": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78712-en_US",
-"attempted": 1798802430,
+"attempted": 1798911800,
 "apply_url": "https://careers.skyworksinc.com/job/Test-Engineering-Intern/78712-en_US",
 "portal": "other",
 "fields": null,
@@ -98947,7 +98948,7 @@
 "company": "Spectral AI",
 "role": "Hardware Engineering Intern",
 "link": "https://www.linkedin.com/jobs/view/4482571212",
-"attempted": 1797129782,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4482571212",
 "portal": "linkedin",
 "fields": null,
@@ -103598,7 +103599,7 @@
 "company": "Skydio",
 "role": "Product Design Engineer Intern ",
 "link": "https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f",
-"attempted": 1798628063,
+"attempted": 1798911800,
 "apply_url": "https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f/application",
 "portal": "ashby",
 "fields": [
@@ -103669,7 +103670,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T10:54Z"
+"fetched": "2027-01-02T17:43Z"
 },
 "7cc0c733ee75451e": {
 "company": "Saronic",
@@ -112936,7 +112937,7 @@
 "company": "Formlabs",
 "role": "Hardware Systems Integration Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
-"attempted": 1798909996,
+"attempted": 1798911800,
 "apply_url": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -130304,7 +130305,7 @@
 "company": "Skydio",
 "role": "Electrical Engineer Intern",
 "link": "https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4",
-"attempted": 1798628063,
+"attempted": 1798911800,
 "apply_url": "https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4/application",
 "portal": "ashby",
 "fields": [
@@ -130377,7 +130378,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T10:54Z"
+"fetched": "2027-01-02T17:43Z"
 },
 "f065f05b53e8a564": {
 "company": "Skydio",
@@ -132961,7 +132962,7 @@
 "company": "Skydio",
 "role": "Frontend Software Engineer Intern",
 "link": "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
-"attempted": 1798628063,
+"attempted": 1798911800,
 "apply_url": "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd/application",
 "portal": "ashby",
 "fields": [
@@ -133036,7 +133037,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T10:54Z"
+"fetched": "2027-01-02T17:43Z"
 },
 "b557e2e7759f2031": {
 "company": "Mach Industries",
@@ -146904,7 +146905,7 @@
 "company": "Etched",
 "role": "Core Engineering Intern",
 "link": "https://jobs.ashbyhq.com/Etched/494546ec-de37-46a2-b450-692c23b7b0c8",
-"attempted": 1798628063,
+"attempted": 1798911800,
 "apply_url": "https://jobs.ashbyhq.com/Etched/494546ec-de37-46a2-b450-692c23b7b0c8/application",
 "portal": "ashby",
 "fields": [
@@ -147089,7 +147090,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T10:54Z"
+"fetched": "2027-01-02T17:43Z"
 },
 "64af38c7b0edeaba": {
 "company": "Etched",
@@ -147493,7 +147494,7 @@
 "company": "Seagate",
 "role": "Electrical Engineering Intern - Equipment Engineering Team",
 "link": "https://seagatecareers.com/job/Electrical-Engineering-Intern-Equipment-Engineering-Team/15461-en_US",
-"attempted": 1798802430,
+"attempted": 1798911800,
 "apply_url": "https://seagatecareers.com/job/Electrical-Engineering-Intern-Equipment-Engineering-Team/15461-en_US",
 "portal": "other",
 "fields": null,
@@ -148134,7 +148135,7 @@
 "company": "Etched",
 "role": "Infrastructure Engineering & Projects Intern",
 "link": "https://jobs.ashbyhq.com/Etched/1a92048c-60e0-445b-a84e-8f008f1cf47b",
-"attempted": 1798628063,
+"attempted": 1798911800,
 "apply_url": "https://jobs.ashbyhq.com/Etched/1a92048c-60e0-445b-a84e-8f008f1cf47b/application",
 "portal": "ashby",
 "fields": [
@@ -148319,13 +148320,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T10:54Z"
+"fetched": "2027-01-02T17:43Z"
 },
 "a12e84283e989688": {
 "company": "Etched",
 "role": "IA Research Engineer Intern ",
 "link": "https://jobs.ashbyhq.com/Etched/05d67dff-a7a4-4ece-a809-3200d95e7440",
-"attempted": 1798628063,
+"attempted": 1798911800,
 "apply_url": "https://jobs.ashbyhq.com/Etched/05d67dff-a7a4-4ece-a809-3200d95e7440/application",
 "portal": "ashby",
 "fields": [
@@ -148510,7 +148511,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T10:54Z"
+"fetched": "2027-01-02T17:43Z"
 },
 "bfd1f1c3f857ce51": {
 "company": "Silicon Labs",
@@ -148590,7 +148591,7 @@
 "company": "Etched",
 "role": "People Operations Intern",
 "link": "https://jobs.ashbyhq.com/Etched/dc036272-19b8-464f-a22d-2505c14b5270",
-"attempted": 1798628063,
+"attempted": 1798911800,
 "apply_url": "https://jobs.ashbyhq.com/Etched/dc036272-19b8-464f-a22d-2505c14b5270/application",
 "portal": "ashby",
 "fields": [
@@ -148775,13 +148776,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T10:54Z"
+"fetched": "2027-01-02T17:43Z"
 },
 "f6e9a9e7c4590bca": {
 "company": "Etched",
 "role": "Lab Operations Intern",
 "link": "https://jobs.ashbyhq.com/Etched/7d400861-c124-475f-8cef-73b9fd5199cf",
-"attempted": 1798628063,
+"attempted": 1798911800,
 "apply_url": "https://jobs.ashbyhq.com/Etched/7d400861-c124-475f-8cef-73b9fd5199cf/application",
 "portal": "ashby",
 "fields": [
@@ -148966,13 +148967,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T10:54Z"
+"fetched": "2027-01-02T17:43Z"
 },
 "26b0d13c6f302da0": {
 "company": "Etched",
 "role": "Performance Tools Intern",
 "link": "https://jobs.ashbyhq.com/Etched/f02e8035-7dc9-4b0c-aab7-75bbb4e975b8",
-"attempted": 1798628063,
+"attempted": 1798911800,
 "apply_url": "https://jobs.ashbyhq.com/Etched/f02e8035-7dc9-4b0c-aab7-75bbb4e975b8/application",
 "portal": "ashby",
 "fields": [
@@ -149160,7 +149161,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T10:54Z"
+"fetched": "2027-01-02T17:43Z"
 },
 "e4fb99d60cbb1731": {
 "company": "Marvell Technology",
@@ -149566,7 +149567,7 @@
 "company": "Skydio",
 "role": "Systems Engineering Intern",
 "link": "https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a",
-"attempted": 1798628063,
+"attempted": 1798911800,
 "apply_url": "https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a/application",
 "portal": "ashby",
 "fields": [
@@ -149637,7 +149638,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T10:54Z"
+"fetched": "2027-01-02T17:43Z"
 },
 "0a7bb63fc68c2639": {
 "company": "General Dynamics Mission Systems",
@@ -150415,7 +150416,7 @@
 "company": "Formlabs",
 "role": "Electrical Engineering Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
-"attempted": 1798909996,
+"attempted": 1798911800,
 "apply_url": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150425,7 +150426,7 @@
 "company": "Formlabs",
 "role": "Hardware R&D Engineering Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
-"attempted": 1798909996,
+"attempted": 1798911800,
 "apply_url": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -150435,7 +150436,7 @@
 "company": "Formlabs",
 "role": "Hardware Reliability Intern (Summer 2027)",
 "link": "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
-"attempted": 1798909996,
+"attempted": 1798911800,
 "apply_url": "https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619",
 "portal": "greenhouse",
 "error": "ValueError: no board/job in url",
@@ -160076,7 +160077,7 @@
 "company": "Amazon",
 "role": "Hardware Development Engineer Intern/Co-Op, ROBOTICS - 2027",
 "link": "https://www.linkedin.com/jobs/view/4465359326",
-"attempted": 1798743128,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4465359326",
 "portal": "linkedin",
 "fields": null,
@@ -164519,7 +164520,7 @@
 "company": "Seagate",
 "role": "Intern - HOC Metrology Support (Materials Characterization & Data Analytics)",
 "link": "https://seagatecareers.com/job/Intern-HOC-Metrology-Support-%28Materials-Characterization-&amp;-Data-Analytics%29/15455-en_US",
-"attempted": 1798802430,
+"attempted": 1798911800,
 "apply_url": "https://seagatecareers.com/job/Intern-HOC-Metrology-Support-%28Materials-Characterization-&amp;-Data-Analytics%29/15455-en_US",
 "portal": "other",
 "fields": null,
@@ -165793,7 +165794,7 @@
 "company": "BAE Systems, Inc.",
 "role": "Hardware Engineering Intern III, Summer 2027 (Onsite)",
 "link": "https://www.linkedin.com/jobs/view/4465221784",
-"attempted": 1794966763,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4465221784",
 "portal": "linkedin",
 "fields": null,
@@ -167109,7 +167110,7 @@
 "company": "Seagate",
 "role": "Intern - Materials Analysis, Processing & Characterization",
 "link": "https://seagatecareers.com/job/Intern-Materials-Analysis%2C-Processing-&amp;-Characterization/15592-en_US",
-"attempted": 1798802430,
+"attempted": 1798911800,
 "apply_url": "https://seagatecareers.com/job/Intern-Materials-Analysis%2C-Processing-&amp;-Characterization/15592-en_US",
 "portal": "other",
 "fields": null,
@@ -168957,7 +168958,7 @@
 "company": "Draper",
 "role": "Analog ASIC Design Intern (Summer 2027)",
 "link": "https://www.linkedin.com/jobs/view/4483892325",
-"attempted": 1797215310,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4483892325",
 "portal": "linkedin",
 "fields": null,
@@ -169044,7 +169045,7 @@
 "company": "ASML",
 "role": "Internship - Electrical Engineer",
 "link": "https://www.linkedin.com/jobs/view/4492702605",
-"attempted": 1797183067,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4492702605",
 "portal": "linkedin",
 "fields": null,
@@ -169097,7 +169098,7 @@
 "company": "Lightmatter",
 "role": "Analog Engineering Intern - Summer 2027",
 "link": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
-"attempted": 1798628063,
+"attempted": 1798911800,
 "apply_url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008",
 "portal": "greenhouse",
 "fields": [
@@ -169301,7 +169302,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T10:54Z"
+"fetched": "2027-01-02T17:43Z"
 },
 "22085fc112862c8a": {
 "company": "Lucid Motors",
@@ -170010,7 +170011,7 @@
 "company": "Etched",
 "role": "Production Intern",
 "link": "https://jobs.ashbyhq.com/Etched/bd570162-4143-42ac-be87-a473075749b9",
-"attempted": 1798628063,
+"attempted": 1798911800,
 "apply_url": "https://jobs.ashbyhq.com/Etched/bd570162-4143-42ac-be87-a473075749b9/application",
 "portal": "ashby",
 "fields": [
@@ -170072,13 +170073,13 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T10:54Z"
+"fetched": "2027-01-02T17:43Z"
 },
 "aef77d92f7ba23fd": {
 "company": "QuEra",
 "role": "Intern, Quantum Calibrations, Quantum Computing Services ",
 "link": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5490107008",
-"attempted": 1798628063,
+"attempted": 1798911800,
 "apply_url": "https://boards.greenhouse.io/queracomputinginc/jobs/5490107008",
 "portal": "greenhouse",
 "fields": [
@@ -170249,7 +170250,7 @@
 ],
 "error": "",
 "closed": false,
-"fetched": "2026-12-30T10:54Z"
+"fetched": "2027-01-02T17:43Z"
 },
 "be952c578d0f1fbf": {
 "company": "AMETEK",
@@ -170266,7 +170267,7 @@
 "company": "Regal Rexnord",
 "role": "Electronics Co-Op (Summer 2027)",
 "link": "https://www.linkedin.com/jobs/view/4491677801",
-"attempted": 1797129782,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4491677801",
 "portal": "linkedin",
 "fields": null,
@@ -170277,7 +170278,7 @@
 "company": "Vertiv",
 "role": "Firmware Engineer Intern (Graduate Level) (Summer 2027)",
 "link": "https://www.linkedin.com/jobs/view/4459602356",
-"attempted": 1797129782,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4459602356",
 "portal": "linkedin",
 "fields": null,
@@ -171443,7 +171444,7 @@
 "company": "CesiumAstro",
 "role": "Summer 2027 - Electrical Engineering Internship, Hardware",
 "link": "https://www.linkedin.com/jobs/view/4467918288",
-"attempted": 1797129782,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4467918288",
 "portal": "linkedin",
 "fields": null,
@@ -172131,7 +172132,7 @@
 "company": "STMicroelectronics",
 "role": "Hardware and Software Design Intern",
 "link": "https://www.linkedin.com/jobs/view/4492990322",
-"attempted": 1797275072,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4492990322",
 "portal": "linkedin",
 "fields": null,
@@ -172219,7 +172220,7 @@
 "company": "Pacific Fusion",
 "role": "Summer 2027 Controls Electrical Engineer Internship",
 "link": "https://www.linkedin.com/jobs/view/4492847955",
-"attempted": 1797275072,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4492847955",
 "portal": "linkedin",
 "fields": null,
@@ -174330,7 +174331,7 @@
 "company": "Seagate",
 "role": "Intern - Wafer Thin Film Development (Plating Deposition)",
 "link": "https://seagatecareers.com/job/Intern-Wafer-Thin-Film-Development-%28Plating-Deposition%29/15684-en_US",
-"attempted": 1798802430,
+"attempted": 1798911800,
 "apply_url": "https://seagatecareers.com/job/Intern-Wafer-Thin-Film-Development-%28Plating-Deposition%29/15684-en_US",
 "portal": "other",
 "fields": null,
@@ -174340,7 +174341,7 @@
 "company": "Seagate",
 "role": "Intern - Wafer Thin Film Development (Vacuum Deposition)",
 "link": "https://seagatecareers.com/job/Intern-Wafer-Thin-Film-Development-%28Vacuum-Deposition%29/15683-en_US",
-"attempted": 1798802430,
+"attempted": 1798911800,
 "apply_url": "https://seagatecareers.com/job/Intern-Wafer-Thin-Film-Development-%28Vacuum-Deposition%29/15683-en_US",
 "portal": "other",
 "fields": null,
@@ -175863,7 +175864,7 @@
 "company": "Seagate",
 "role": "Intern - Advanced Signal Processing and Embedded Engineer",
 "link": "https://seagatecareers.com/job/Intern-Advanced-Signal-Processing-and-Embedded-Engineer/15587-en_US",
-"attempted": 1798802430,
+"attempted": 1798911800,
 "apply_url": "https://seagatecareers.com/job/Intern-Advanced-Signal-Processing-and-Embedded-Engineer/15587-en_US",
 "portal": "other",
 "fields": null,
@@ -178882,7 +178883,7 @@
 "company": "Seagate",
 "role": "Industrial Engineering Intern (Wafer Operations and Technology Planning)",
 "link": "https://seagatecareers.com/job/Industrial-Engineering-Intern-%28Wafer-Operations-and-Technology-Planning%29/15562-en_US",
-"attempted": 1798802430,
+"attempted": 1798911800,
 "apply_url": "https://seagatecareers.com/job/Industrial-Engineering-Intern-%28Wafer-Operations-and-Technology-Planning%29/15562-en_US",
 "portal": "other",
 "fields": null,
@@ -184854,11 +184855,12 @@
 "company": "Atoms",
 "role": "Electrical Engineering Intern",
 "link": "https://www.linkedin.com/jobs/view/4500518856",
-"attempted": 1797048340,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4500518856",
 "portal": "linkedin",
 "fields": null,
-"error": "form not public for this portal"
+"error": "form not public for this portal",
+"li_checked": true
 },
 "06d0d37d86374207": {
 "company": "Clyvra",
@@ -184886,7 +184888,7 @@
 "company": "Siemens EDA (Siemens Digital Industries Software)",
 "role": "Strategic Student Program: Physical Design & Product Engineering Intern (Summer 2027, EDA)",
 "link": "https://www.linkedin.com/jobs/view/4500539786",
-"attempted": 1797322042,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4500539786",
 "portal": "linkedin",
 "fields": null,
@@ -185003,7 +185005,7 @@
 "company": "The Chemours Company",
 "role": "Electrical Engineer Co-Op",
 "link": "https://www.linkedin.com/jobs/view/4501530879",
-"attempted": 1797215310,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4501530879",
 "portal": "linkedin",
 "fields": null,
@@ -185410,7 +185412,7 @@
 "company": "Seagate",
 "role": "Recording Head Test Engineering Intern",
 "link": "https://seagatecareers.com/job/Recording-Head-Test-Engineering-Intern/14895-en_US",
-"attempted": 1798802430,
+"attempted": 1798911800,
 "apply_url": "https://seagatecareers.com/job/Recording-Head-Test-Engineering-Intern/14895-en_US",
 "portal": "other",
 "fields": null,
@@ -195864,8 +195866,29 @@
 "company": "Micron Technology",
 "role": "Intern - Design Engineer",
 "link": "https://www.linkedin.com/jobs/view/4500143292",
-"attempted": 1798909996,
+"attempted": 1798911800,
 "apply_url": "https://www.linkedin.com/jobs/view/4500143292",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal",
+"li_checked": true
+},
+"b03edb692002fba1": {
+"company": "Thermagia Engineering",
+"role": "Electrical Engineering Intern",
+"link": "https://www.linkedin.com/jobs/view/4506044359",
+"attempted": 1798911800,
+"apply_url": "https://www.linkedin.com/jobs/view/4506044359",
+"portal": "linkedin",
+"fields": null,
+"error": "form not public for this portal"
+},
+"09786189d88eae2a": {
+"company": "Analog Devices",
+"role": "Design Evaluation Engineering Intern",
+"link": "https://www.linkedin.com/jobs/view/4499512649",
+"attempted": 1798911800,
+"apply_url": "https://www.linkedin.com/jobs/view/4499512649",
 "portal": "linkedin",
 "fields": null,
 "error": "form not public for this portal"
