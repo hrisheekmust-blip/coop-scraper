@@ -1,12 +1,8 @@
 # New postings — 2027-01-02
 
-3 new of 948 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
+0 new of 924 tracked. Rank A = spring/Jan 2027 explicit, B = co-op with term unstated, C = intern with no term stated.
 
-| Rank | Term | Company | Role | Location | Posted | Link |
-|---|---|---|---|---|---|---|
-| B | coop-unspecified | Howmet Aerospace | Electrical/Controls Engineer Intern Co-op | Whitehall, MI, USA | 2026-12-28 | [apply](https://simplify.jobs/jobs/click/f091a8aa-c53e-4e74-a013-13fa6d6b466e) |
-| C | unspecified | RoboNex 88 Technologies | Electrical Engineerings Interns | New York, NY, USA | 2027-01-02 | [apply](https://www.linkedin.com/jobs/view/4506019750) |
-| A | spring | Crosslinked | 2027 Process & Product Engineer Intern - Redondo Beach CA | Redondo Beach, CA, USA | 2027-01-02 | [apply](https://www.linkedin.com/jobs/view/4507120361) |
+_nothing new today_
 
 ## All tracked
 
@@ -231,13 +227,6 @@
 | A | summer | Saronic | Naval Architect Intern (Summer 2027) | Austin, TX | 2026-09-09 | [apply](https://jobs.ashbyhq.com/saronic/fc6124a1-85a2-4c3f-82f5-4534ae443411) |
 | A | summer | Saronic | Software Engineer Intern (Summer 2027) | Austin, TX | 2026-09-09 | [apply](https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2) |
 | A | spring | Schneider Electric | Electronics Hardware Engineer Co-op | Raleigh, NC, USA; Cedar Rapids, IA, USA | 2026-10-07 | [apply](https://simplify.jobs/jobs/click/6dfc2aa4-779b-4d0a-b6b3-f59cbb1e7581) |
-| A | summer | Seagate | Electrical Engineering Summer Intern | Shakopee, MN, USA,  | 2026-12-01 | [apply](https://seagatecareers.com/job/Electrical-Engineering-Summer-Intern/15656-en_US) |
-| A | summer | Seagate | Hardware Engineering Design Summer Internship | Shakopee, MN, USA,  | 2026-11-04 | [apply](https://seagatecareers.com/job/Hardware-Engineering-Design-Summer-Internship/15508-en_US) |
-| A | summer | Seagate | Integrated Photonics Research Intern - Advanced Degrees - Summer 2027 | Shakopee, MN, USA,  | 2026-11-23 | [apply](https://seagatecareers.com/job/Integrated-Photonics-Research-Intern-Advanced-Degrees-Summer-2027/15560-en_US) |
-| A | summer | Seagate | Magnetic Recording Head/Wafer Manufacturing Intern - Summer 2027 | Bloomington, MN, USA,  | 2026-12-02 | [apply](https://seagatecareers.com/job/Magnetic-Recording-HeadWafer-Manufacturing-Intern-Summer-2027/15581-en_US) |
-| A | summer | Seagate | Optics & Photonics Engineering Intern - Summer 2027 | Shakopee, MN, USA,  | 2026-11-24 | [apply](https://seagatecareers.com/job/Optics-&amp;-Photonics-Engineering-Intern-Summer-2027/15692-en_US) |
-| A | summer | Seagate | RF / Electromagnetic Modeling Internship - Summer 2027 | Bloomington, MN, USA,  | 2026-12-08 | [apply](https://seagatecareers.com/job/RF-Electromagnetic-Modeling-Internship-Summer-2027/15676-en_US) |
-| A | summer | Seagate | Semiconductor Equipment Engineering Summer Intern |  | 2026-12-15 | [apply](https://seagatecareers.com/job/Semiconductor-Equipment-Engineering-Summer-Intern/15705-en_US) |
 | A | summer | Second Order Effects | Electrical Engineering Intern (Summer 2027) | El Segundo, CA / Redmond, WA | 2026-07-19 | [apply](https://jobs.gem.com/soeffects/am9icG9zdDqLIuZagE8SU-HqhGf7TGYo) |
 | A | summer | Siemens EDA (Siemens Digital Industries Software) | Strategic Student Program: Software Development Intern (Summer 2027, EDA HAV) | Burlington, MA, USA | 2027-01-01 | [apply](https://www.linkedin.com/jobs/view/4500100470) |
 | A | summer | Siemens EDA (Siemens Digital Industries Software) | Strategic Student Program: Software Development Intern (Summer 2027, EDA) | Burlington, MA, USA | 2027-01-01 | [apply](https://www.linkedin.com/jobs/view/4500107393) |
@@ -844,23 +833,6 @@
 | C | unspecified | Samsung Semiconductor | SSD Firmware Development Intern | San Jose, CA | Nov 13 | [apply](https://go.vansh.nyc/1z0?s=y) |
 | C | unspecified | Samsung Semiconductor | SSD Firmware Engineer Intern | San Jose, CA | Nov 18 | [apply](https://go.vansh.nyc/1Cu?s=y) |
 | C | unspecified | Schweitzer Engineering Laboratories | Electrical Engineer Intern | Wesley Chapel, FL, USA | 2026-09-22 | [apply](https://simplify.jobs/jobs/click/b6a23c4a-198c-457c-9db0-2099e286f72a) |
-| C | unspecified | Seagate | Advanced Recording Sub-System Intern, Head Disk Electrical |  | 2026-11-27 | [apply](https://seagatecareers.com/job/Advanced-Recording-Sub-System-Intern%2C-Head-Disk-Electrical/15695-en_US) |
-| C | unspecified | Seagate | Electrical Engineering Intern - Equipment Engineering Team |  | 2026-11-06 | [apply](https://seagatecareers.com/job/Electrical-Engineering-Intern-Equipment-Engineering-Team/15461-en_US) |
-| C | unspecified | Seagate | Failure Analysis Intern III (Auto Failure Analysis & Data Analytics) | Nakhon Ratchasima, THA,  | 2026-07-09 | [apply](https://seagatecareers.com/job/Failure-Analysis-Intern-III-%28Auto-Failure-Analysis-&amp;-Data-Analytics%29/14648-en_US) |
-| C | unspecified | Seagate | Head Failure Analysis Intern |  | 2026-09-15 | [apply](https://seagatecareers.com/job/Head-Failure-Analysis-Intern/15061-en_US) |
-| C | unspecified | Seagate | Industrial Engineering Intern (Wafer Operations and Technology Planning) | Derry/Londonderry, GBR, ; Derry/Londonderry, GBR, BT48 0BF<b | 2026-12-09 | [apply](https://seagatecareers.com/job/Industrial-Engineering-Intern-%28Wafer-Operations-and-Technology-Planning%29/15562-en_US) |
-| C | unspecified | Seagate | Intern - Advanced Signal Processing and Embedded Engineer |  | 2026-12-01 | [apply](https://seagatecareers.com/job/Intern-Advanced-Signal-Processing-and-Embedded-Engineer/15587-en_US) |
-| C | unspecified | Seagate | Intern - HOC Metrology Support (Materials Characterization & Data Analytics) | Nakhon Ratchasima, THA,  | 2026-11-16 | [apply](https://seagatecareers.com/job/Intern-HOC-Metrology-Support-%28Materials-Characterization-&amp;-Data-Analytics%29/15455-en_US) |
-| C | unspecified | Seagate | Intern - Materials Analysis, Processing & Characterization |  | 2026-11-19 | [apply](https://seagatecareers.com/job/Intern-Materials-Analysis%2C-Processing-&amp;-Characterization/15592-en_US) |
-| C | unspecified | Seagate | Intern - Surface Processing & Failure Analysis |  | 2026-11-19 | [apply](https://seagatecareers.com/job/Intern-Surface-Processing-&amp;-Failure-Analysis/15589-en_US) |
-| C | unspecified | Seagate | Intern - Wafer Thin Film Development (Plating Deposition) | Bloomington, MN, USA,  | 2026-11-25 | [apply](https://seagatecareers.com/job/Intern-Wafer-Thin-Film-Development-%28Plating-Deposition%29/15684-en_US) |
-| C | unspecified | Seagate | Intern - Wafer Thin Film Development (Vacuum Deposition) | Bloomington, MN, USA,  | 2026-11-25 | [apply](https://seagatecareers.com/job/Intern-Wafer-Thin-Film-Development-%28Vacuum-Deposition%29/15683-en_US) |
-| C | unspecified | Seagate | Intern, Advanced Media R&D Characterization and Recording Physicist | Fremont, CA, USA,  | 2026-10-14 | [apply](https://seagatecareers.com/job/Intern%2C-Advanced-Media-R&amp;D-Characterization-and-Recording-Physicist/15300-en_US) |
-| C | unspecified | Seagate | Metrology maintenance engineering intern | Nakhon Ratchasima, THA,  | 2026-08-26 | [apply](https://seagatecareers.com/job/Metrology-maintenance-engineering-intern/14919-en_US) |
-| C | unspecified | Seagate | Process Engineer and Scientist Interns | Derry/Londonderry, GBR, ; Derry/Londonderry, GBR, BT48 0BF<b | 2026-12-09 | [apply](https://seagatecareers.com/job/Process-Engineer-and-Scientist-Interns/15472-en_US) |
-| C | unspecified | Seagate | Product Engineering Intern | Nakhon Ratchasima, THA,  | 2026-07-20 | [apply](https://seagatecareers.com/job/Product-Engineering-Intern/14645-en_US) |
-| C | unspecified | Seagate | Recording Head Test Engineering Intern | Samut Prakan, THA,  | 2026-12-09 | [apply](https://seagatecareers.com/job/Recording-Head-Test-Engineering-Intern/14895-en_US) |
-| C | unspecified | Seagate | Test Development Intern |  | 2026-10-21 | [apply](https://seagatecareers.com/job/Test-Development-Intern/15430-en_US) |
 | C | unspecified | SharkNinja | Firmware Engineering Intern, Advanced Development | Needham, MA | Nov 23 | [apply](https://go.vansh.nyc/1HJ?s=y) |
 | C | unspecified | Shield | Perception Software Engineering Intern, Hardware Test | Seattle, WA | Nov 05 | [apply](https://go.vansh.nyc/1Ou?s=y) |
 | C | unspecified | Siemens | Infrastructure & Security Software Engineer Intern, Electronic Board Systems | RemoteUnited States | Dec 25 | [apply](https://go.vansh.nyc/29m?s=y) |
@@ -894,8 +866,8 @@
 | C | unspecified | Skyworks | Characterization Engineering Intern | Greensboro, USA     | 2026-10-27 | [apply](https://careers.skyworksinc.com/job/Characterization-Engineering-Intern/78713-en_US) |
 | C | unspecified | Skyworks | Physical Verification Intern | Greensboro, USA     | 2026-10-26 | [apply](https://careers.skyworksinc.com/job/Physical-Verification-Intern/78759-en_US) |
 | C | unspecified | Skyworks | Product Engineer Intern | Chelmsford, USA     | 2026-10-29 | [apply](https://careers.skyworksinc.com/job/Product-Engineer-Intern/78776-en_US) |
-| C | unspecified | Skyworks | Product Engineering Intern | Greensboro, USA     | 2026-10-28 | [apply](https://careers.skyworksinc.com/job/Product-Engineering-Intern/78778-en_US) |
 | C | unspecified | Skyworks | Product Engineering Intern | Hillsboro, USA     | 2026-10-28 | [apply](https://careers.skyworksinc.com/job/Product-Engineering-Intern/78779-en_US) |
+| C | unspecified | Skyworks | Product Engineering Intern | Greensboro, USA     | 2026-10-28 | [apply](https://careers.skyworksinc.com/job/Product-Engineering-Intern/78778-en_US) |
 | C | unspecified | Skyworks | RF/Analog IC Design Intern | Fort Lauderdale, USA     | 2026-10-28 | [apply](https://careers.skyworksinc.com/job/RFAnalog-IC-Design-Intern/78750-en_US) |
 | C | unspecified | Skyworks | RFIC Design Engineering Intern | Greensboro, USA     | 2026-10-27 | [apply](https://careers.skyworksinc.com/job/RFIC-Design-Engineering-Intern/78729-en_US) |
 | C | unspecified | Skyworks | Si Mixed Signal/Digital Design Intern | Apopka, USA     | 2026-10-27 | [apply](https://careers.skyworksinc.com/job/Si-Mixed-SignalDigital-Design-Intern/78711-en_US) |
@@ -904,7 +876,7 @@
 | C | unspecified | Skyworks | Test Engineering Intern | Chelmsford, USA     | 2026-10-27 | [apply](https://careers.skyworksinc.com/job/Test-Engineering-Intern/78731-en_US) |
 | C | unspecified | Skyworks | Test Engineering Intern | Chandler, USA     | 2026-10-27 | [apply](https://careers.skyworksinc.com/job/Test-Engineering-Intern/78716-en_US) |
 | C | unspecified | Skyworks | Test Engineering Intern | Richardson, USA     | 2026-11-04 | [apply](https://careers.skyworksinc.com/job/Test-Engineering-Intern/79036-en_US) |
-| C | unspecified | Skyworks | Test Engineering Intern | Greensboro, USA     | 2026-10-27 | [apply](https://careers.skyworksinc.com/job/Test-Engineering-Intern/78712-en_US) |
+| C | unspecified | Skyworks | Test Engineering Intern | Greensboro, USA     | 2026-10-28 | [apply](https://careers.skyworksinc.com/job/Test-Engineering-Intern/78746-en_US) |
 | C | unspecified | Skyworks | Validation Automation Intern | Hillsboro, OR, USA     | 2026-12-09 | [apply](https://careers.skyworksinc.com/job/Validation-Automation-Intern/79237-en_US) |
 | C | unspecified | Synopsys | GPU-Accelerated Design Analysis & Verification Intern | Sunnyvale, CA | Dec 11 | [apply](https://go.vansh.nyc/1YF?s=y) |
 | C | unspecified | Synopsys | Hardware-Assisted Verification & Agentic AI Intern | Sunnyvale, CA | Dec 10 | [apply](https://go.vansh.nyc/1Xw?s=y) |
